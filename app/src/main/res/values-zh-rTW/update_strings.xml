@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="update_settings_title">檢查更新</string>
     <string name="update_checking">正在檢查更新…</string>
     <string name="update_available">有可用的更新</string>

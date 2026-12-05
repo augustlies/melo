@@ -1,4 +1,5 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="melo_home_eyebrow">打開音樂，關掉喧囂。</string>
     <string name="melo_home_title">你的音樂。\n僅此而已。</string>
     <string name="melo_home_subtitle">少一點喧囂，多一點音樂。</string>

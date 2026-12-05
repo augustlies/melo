@@ -1,0 +1,38 @@
+model = "gpt-6.1-sol"
+model_provider = "xingchi"
+model_reasoning_effort = "low"
+approval_policy = "never"
+sandbox_mode = "read-only"
+web_search = "disabled"
+check_for_update_on_startup = false
+
+[model_providers.xingchi]
+name = "xingchi"
+base_url = "https://api.xingchiapi.com/v1"
+env_key = "XINGCHI_API_KEY"
+wire_api = "responses"
+request_max_retries = 0
+stream_max_retries = 0
+
+[features]
+shell_tool = false
+api_key_model_discovery = false
+plugins = false
+apps = false
+image_generation = false
+multi_agent = false
+browser_use = false
+computer_use = false
+goals = false
+guardian_approval = false
+tool_suggest = false
+skill_search = false
+memories = false
+hooks = false
+remote_plugin = false
+in_app_browser = false
+shell_snapshot = false
+sleep_tool = false
+
+[history]
+persistence = "none"
