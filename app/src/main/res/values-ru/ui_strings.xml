@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Не удалось найти текст автоматически. Вы можете изменить название или исполнителя и поискать вручную.</string>
     <string name="lyrics_fetch_show_options_subtitle">Всегда открывать выбор вместо автоматического применения первого совпадения</string>
     <string name="lyrics_fetch_show_options_title">Показывать варианты текста</string>
-    <string name="lyrics_found_n_matches_format">Найдено совпадений: %d</string>
     <string name="lyrics_loading">Загрузка текста…</string>
     <string name="lyrics_strip_open">Открыть текст песни</string>
     <string name="lyrics_instrumental">Инструментальная композиция</string>
@@ -470,7 +469,6 @@
     <string name="settings_section_downloads">Загрузки</string>
     <string name="settings_section_cache">Кэш</string>
     <string name="settings_section_home_style">Стиль</string>
-    <string name="settings_section_shelves">Разделы</string>
     <string name="settings_section_links">Ссылки</string>
     <string name="settings_downloads_clear_title">Удалить все загрузки?</string>
     <string name="settings_downloads_clear_text">С этого устройства будет удалено %1$d треков (%2$s). Вы сможете скачать их снова позже.</string>

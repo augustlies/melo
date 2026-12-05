@@ -3,7 +3,6 @@
     <string name="pins_reorder">Zmień kolejność przypiętych</string>
     <string name="local_no_album">Ten plik lokalny nie ma strony albumu.</string>
     <string name="local_no_artist">Ten plik lokalny nie ma strony wykonawcy.</string>
-    <string name="local_no_favorite">Ulubione dotyczą wyłącznie utworów Spotify na zalogowanym koncie.</string>
     <string name="playlist_added">Dodano do playlisty</string>
     <string name="library_tab_local">Pliki</string>
     <string name="local_permission_title">Dostęp do muzyki na tym telefonie</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Usuń pobrany</string>
     <string name="download_started">Rozpoczęto pobieranie</string>
     <string name="download_failed">Nie udało się pobrać „%1$s”.</string>
-    <string name="download_not_allowed">To konto Spotify nie pozwala na pobieranie.</string>
     <string name="cast_local_only">Google Cast obsługuje tylko pliki lokalne: ten utwór pozostaje na telefonie.</string>
     <string name="lib_unavailable">Biblioteka jest niedostępna.</string>
     <string name="view_section">Widok</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Pliki na tym urządzeniu</string>
     <string name="settings_home_title">Ekran główny</string>
     <string name="settings_home_subtitle">Półki, kolejność, układ i rozmiar</string>
-    <string name="settings_home_description">Wybierz półki ekranu głównego, ich kolejność, układ oraz liczbę wyświetlanych elementów.</string>
-    <string name="shelf_style_carousel">Wiersz</string>
-    <string name="shelf_style_large">Duży wiersz</string>
-    <string name="shelf_style_grid">Siatka</string>
-    <string name="shelf_style_list">Lista</string>
-    <string name="shelf_style_pills">Pigułki</string>
-    <string name="shelf_style_collage">Kolaż</string>
-    <string name="shelf_style_card">Karta</string>
-    <string name="shelf_items">Elementy</string>
-    <string name="shelf_show_title">Pokazuj tytuł</string>
     <string name="shelf_move_up">Przesuń w górę</string>
     <string name="shelf_move_down">Przesuń w dół</string>
     <string name="shelf_reset">Przywróć domyślny ekran główny</string>

@@ -3,7 +3,6 @@
     <string name="pins_reorder">Vastgezette items opnieuw ordenen</string>
     <string name="local_no_album">Dit lokale bestand heeft geen albumpagina.</string>
     <string name="local_no_artist">Dit lokale bestand heeft geen artiestenpagina.</string>
-    <string name="local_no_favorite">Favorieten zijn alleen van toepassing op Spotify-nummers van een ingelogd account.</string>
     <string name="playlist_added">Toegevoegd aan afspeellijst</string>
     <string name="library_tab_local">Bestanden</string>
     <string name="local_permission_title">Toegang tot de muziek op deze telefoon</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Download verwijderen</string>
     <string name="download_started">Download gestart</string>
     <string name="download_failed">“%1$s” kon niet worden gedownload.</string>
-    <string name="download_not_allowed">Dit Spotify-account staat geen downloads toe.</string>
     <string name="cast_local_only">Google Cast ontvangt alleen lokale bestanden: dit nummer blijft op de telefoon.</string>
     <string name="lib_unavailable">Bibliotheek niet beschikbaar.</string>
     <string name="view_section">Weergave</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Bestanden op dit apparaat</string>
     <string name="settings_home_title">Home</string>
     <string name="settings_home_subtitle">Secties, volgorde, indeling en grootte</string>
-    <string name="settings_home_description">Kies de secties van het startscherm, hun volgorde, hoe ze worden ingedeeld en hoeveel items ze tonen.</string>
-    <string name="shelf_style_carousel">Rij</string>
-    <string name="shelf_style_large">Grote rij</string>
-    <string name="shelf_style_grid">Raster</string>
-    <string name="shelf_style_list">Lijst</string>
-    <string name="shelf_style_pills">Pillen</string>
-    <string name="shelf_style_collage">Collage</string>
-    <string name="shelf_style_card">Kaart</string>
-    <string name="shelf_items">Items</string>
-    <string name="shelf_show_title">Titel tonen</string>
     <string name="shelf_move_up">Omhoog verplaatsen</string>
     <string name="shelf_move_down">Omlaag verplaatsen</string>
     <string name="shelf_reset">Standaard Home herstellen</string>

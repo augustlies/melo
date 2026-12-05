@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Nu am putut găsi versurile automat. Poți edita titlul sau artistul și să încerci să cauți manual.</string>
     <string name="lyrics_fetch_show_options_subtitle">Deschide întotdeauna selectorul în loc să aplici automat prima potrivire</string>
     <string name="lyrics_fetch_show_options_title">Afișează opțiunile de versuri</string>
-    <string name="lyrics_found_n_matches_format">%d rezultate găsite</string>
     <string name="lyrics_loading">Se încarcă versurile…</string>
     <string name="lyrics_strip_open">Deschide versurile</string>
     <string name="lyrics_instrumental">Instrumental</string>
@@ -467,7 +466,6 @@
     <string name="settings_section_downloads">Descărcări</string>
     <string name="settings_section_cache">Cache</string>
     <string name="settings_section_home_style">Stil</string>
-    <string name="settings_section_shelves">Secțiuni</string>
     <string name="settings_section_links">Linkuri</string>
     <string name="settings_downloads_clear_title">Elimini toate descărcările?</string>
     <string name="settings_downloads_clear_text">%1$d piese (%2$s) vor fi șterse de pe acest dispozitiv. Le poți descărca din nou mai târziu.</string>

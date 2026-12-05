@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Text písně se nepodařilo najít automaticky. Můžete upravit název nebo interpreta a zkusit hledat ručně.</string>
     <string name="lyrics_fetch_show_options_subtitle">Vždy otevřít výběr místo automatického použití první shody</string>
     <string name="lyrics_fetch_show_options_title">Zobrazovat možnosti textu</string>
-    <string name="lyrics_found_n_matches_format">Nalezeno shod: %d</string>
     <string name="lyrics_loading">Načítání textu…</string>
     <string name="lyrics_strip_open">Otevřít text</string>
     <string name="lyrics_instrumental">Instrumentální</string>
@@ -470,7 +469,6 @@
     <string name="settings_section_downloads">Stažené</string>
     <string name="settings_section_cache">Mezipaměť</string>
     <string name="settings_section_home_style">Styl</string>
-    <string name="settings_section_shelves">Sekce</string>
     <string name="settings_section_links">Odkazy</string>
     <string name="settings_downloads_clear_title">Odebrat všechny stažené položky?</string>
     <string name="settings_downloads_clear_text">%1$d skladeb (%2$s) bude z tohoto zařízení smazáno. Můžete je později stáhnout znovu.</string>

@@ -304,6 +304,28 @@ def write_locale(loc, en, zh):
             f.unlink()
 
 
+def prune_other_locales(flat):
+    """Drop keys English no longer has from every other translation (lint: ExtraTranslation).
+
+    Upstream keeps its own languages complete, so in practice this only touches the community
+    languages carried over from upstream PR #16, which nobody updates when upstream renames keys."""
+    removed = 0
+    for d in sorted(RES.glob("values-*")):
+        if d.name[len("values-"):] in LOCALES or not d.is_dir():
+            continue
+        for f in d.glob("*strings*.xml"):
+            text = f.read_text(encoding="utf-8")
+            new = text
+            for k, e in parse(text).items():
+                if k not in flat:
+                    new = re.sub(r"\n[ \t]*" + re.escape(e["raw"]), "", new, count=1)
+                    removed += 1
+            if new != text:
+                f.write_text(new, encoding="utf-8")
+    if removed:
+        print(f"removed {removed} obsolete entries from other languages")
+
+
 def counts(en, zh):
     total = sum(len(v) for v in en.values())
     have = sum(1 for ents in en.values() for k, e in ents.items() if is_copied_array(e) or k in zh)
@@ -351,6 +373,7 @@ def cmd_sync():
         print(f"{loc}: {have}/{total} entries")
         if have != total:
             rc = 3
+    prune_other_locales(flat)
     save_state(st)
     return rc
 

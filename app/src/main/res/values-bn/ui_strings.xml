@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">আমরা স্বয়ংক্রিয়ভাবে গানের কথা খুঁজে পাইনি। আপনি শিরোনাম বা শিল্পী সম্পাদনা করে ম্যানুয়ালি খোঁজার চেষ্টা করতে পারেন।</string>
     <string name="lyrics_fetch_show_options_subtitle">প্রথম মিল স্বয়ংক্রিয়ভাবে প্রয়োগ করার বদলে সর্বদা নির্বাচক খুলুন</string>
     <string name="lyrics_fetch_show_options_title">গানের কথার বিকল্প দেখান</string>
-    <string name="lyrics_found_n_matches_format">%dটি মিল পাওয়া গেছে</string>
     <string name="lyrics_loading">গানের কথা লোড হচ্ছে…</string>
     <string name="lyrics_strip_open">গানের কথা খুলুন</string>
     <string name="lyrics_instrumental">যন্ত্রসংগীত</string>
@@ -464,7 +463,6 @@
     <string name="settings_section_downloads">ডাউনলোড</string>
     <string name="settings_section_cache">ক্যাশ</string>
     <string name="settings_section_home_style">শৈলী</string>
-    <string name="settings_section_shelves">শেলফ</string>
     <string name="settings_section_links">লিঙ্ক</string>
     <string name="settings_downloads_clear_title">সব ডাউনলোড সরাবেন?</string>
     <string name="settings_downloads_clear_text">এই ডিভাইস থেকে %1$dটি ট্র্যাক (%2$s) মুছে ফেলা হবে। আপনি পরে আবার এগুলো ডাউনলোড করতে পারবেন।</string>

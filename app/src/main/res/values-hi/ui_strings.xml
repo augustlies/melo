@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">हमें अपने आप बोल नहीं मिले। आप शीर्षक या कलाकार संपादित करके मैन्युअल रूप से खोजने का प्रयास कर सकते हैं।</string>
     <string name="lyrics_fetch_show_options_subtitle">पहला मिलान स्वतः लागू करने के बजाय हमेशा चयनकर्ता खोलें</string>
     <string name="lyrics_fetch_show_options_title">गीत के बोल के विकल्प दिखाएँ</string>
-    <string name="lyrics_found_n_matches_format">%d मिलान मिले</string>
     <string name="lyrics_loading">गीत के बोल लोड हो रहे हैं…</string>
     <string name="lyrics_strip_open">गीत के बोल खोलें</string>
     <string name="lyrics_instrumental">वाद्य संगीत</string>
@@ -464,7 +463,6 @@
     <string name="settings_section_downloads">डाउनलोड</string>
     <string name="settings_section_cache">कैश</string>
     <string name="settings_section_home_style">शैली</string>
-    <string name="settings_section_shelves">शेल्फ़</string>
     <string name="settings_section_links">लिंक</string>
     <string name="settings_downloads_clear_title">सभी डाउनलोड हटाएँ?</string>
     <string name="settings_downloads_clear_text">इस डिवाइस से %1$d ट्रैक (%2$s) हटा दिए जाएँगे। आप इन्हें बाद में फिर से डाउनलोड कर सकते हैं।</string>

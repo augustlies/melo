@@ -3,7 +3,6 @@
     <string name="pins_reorder">고정된 항목 순서 변경</string>
     <string name="local_no_album">이 로컬 파일에는 앨범 페이지가 없습니다.</string>
     <string name="local_no_artist">이 로컬 파일에는 아티스트 페이지가 없습니다.</string>
-    <string name="local_no_favorite">좋아요는 로그인된 계정의 Spotify 트랙에만 적용됩니다.</string>
     <string name="playlist_added">플레이리스트에 추가됨</string>
     <string name="library_tab_local">파일</string>
     <string name="local_permission_title">이 휴대전화의 음악에 접근</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">다운로드 제거</string>
     <string name="download_started">다운로드 시작됨</string>
     <string name="download_failed">\"%1$s\"을(를) 다운로드할 수 없습니다.</string>
-    <string name="download_not_allowed">이 Spotify 계정에서는 다운로드를 허용하지 않습니다.</string>
     <string name="cast_local_only">Google Cast는 로컬 파일만 수신하므로 이 트랙은 휴대전화에서 유지됩니다.</string>
     <string name="lib_unavailable">라이브러리를 사용할 수 없습니다.</string>
     <string name="view_section">보기</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">이 기기의 파일</string>
     <string name="settings_home_title">홈</string>
     <string name="settings_home_subtitle">선반, 순서, 레이아웃 및 크기</string>
-    <string name="settings_home_description">홈 화면의 선반, 순서, 배치 방식 및 표시할 항목 수를 선택합니다.</string>
-    <string name="shelf_style_carousel">가로 행</string>
-    <string name="shelf_style_large">큰 가로 행</string>
-    <string name="shelf_style_grid">그리드</string>
-    <string name="shelf_style_list">목록</string>
-    <string name="shelf_style_pills">알약 모양</string>
-    <string name="shelf_style_collage">콜라주</string>
-    <string name="shelf_style_card">카드</string>
-    <string name="shelf_items">항목</string>
-    <string name="shelf_show_title">제목 표시</string>
     <string name="shelf_move_up">위로 이동</string>
     <string name="shelf_move_down">아래로 이동</string>
     <string name="shelf_reset">기본 홈 복원</string>

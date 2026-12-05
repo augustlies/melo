@@ -3,7 +3,6 @@
     <string name="pins_reorder">Změnit pořadí připnutých</string>
     <string name="local_no_album">Tento místní soubor nemá stránku alba.</string>
     <string name="local_no_artist">Tento místní soubor nemá stránku interpreta.</string>
-    <string name="local_no_favorite">Oblíbené platí pouze pro skladby ze Spotify přihlášeného účtu.</string>
     <string name="playlist_added">Přidáno do playlistu</string>
     <string name="library_tab_local">Soubory</string>
     <string name="local_permission_title">Přístup k hudbě v tomto telefonu</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Odebrat stažené</string>
     <string name="download_started">Stahování spuštěno</string>
     <string name="download_failed">„%1$s“ se nepodařilo stáhnout.</string>
-    <string name="download_not_allowed">Tento účet Spotify nepovoluje stahování.</string>
     <string name="cast_local_only">Google Cast přijímá pouze místní soubory: tato skladba zůstává v telefonu.</string>
     <string name="lib_unavailable">Knihovna není dostupná.</string>
     <string name="view_section">Zobrazení</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Soubory v tomto zařízení</string>
     <string name="settings_home_title">Domů</string>
     <string name="settings_home_subtitle">Sekce, pořadí, rozložení a velikost</string>
-    <string name="settings_home_description">Vyberte sekce domovské obrazovky, jejich pořadí, rozložení a kolik položek zobrazují.</string>
-    <string name="shelf_style_carousel">Řada</string>
-    <string name="shelf_style_large">Velká řada</string>
-    <string name="shelf_style_grid">Mřížka</string>
-    <string name="shelf_style_list">Seznam</string>
-    <string name="shelf_style_pills">Štítky</string>
-    <string name="shelf_style_collage">Koláž</string>
-    <string name="shelf_style_card">Karta</string>
-    <string name="shelf_items">Položky</string>
-    <string name="shelf_show_title">Zobrazit název</string>
     <string name="shelf_move_up">Posunout nahoru</string>
     <string name="shelf_move_down">Posunout dolů</string>
     <string name="shelf_reset">Obnovit výchozí domovskou stránku</string>

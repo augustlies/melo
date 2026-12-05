@@ -3,7 +3,6 @@
     <string name="pins_reorder">ピン留め項目を並べ替え</string>
     <string name="local_no_album">このローカルファイルにはアルバムページがありません。</string>
     <string name="local_no_artist">このローカルファイルにはアーティストページがありません。</string>
-    <string name="local_no_favorite">お気に入りは、サインイン済みアカウントのSpotifyトラックにのみ適用されます。</string>
     <string name="playlist_added">プレイリストに追加しました</string>
     <string name="library_tab_local">ファイル</string>
     <string name="local_permission_title">この端末の音楽へのアクセス</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">ダウンロードを削除</string>
     <string name="download_started">ダウンロードを開始しました</string>
     <string name="download_failed">「%1$s」をダウンロードできませんでした。</string>
-    <string name="download_not_allowed">このSpotifyアカウントではダウンロードが許可されていません。</string>
     <string name="cast_local_only">Google Castが受信できるのはローカルファイルのみです。このトラックはスマートフォン上で再生されます。</string>
     <string name="lib_unavailable">ライブラリを利用できません。</string>
     <string name="view_section">表示</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">このデバイスのファイル</string>
     <string name="settings_home_title">ホーム</string>
     <string name="settings_home_subtitle">シェルフ、順序、レイアウト、サイズ</string>
-    <string name="settings_home_description">ホーム画面のシェルフ、表示順、レイアウト、表示件数を選択します。</string>
-    <string name="shelf_style_carousel">横列</string>
-    <string name="shelf_style_large">大きい横列</string>
-    <string name="shelf_style_grid">グリッド</string>
-    <string name="shelf_style_list">リスト</string>
-    <string name="shelf_style_pills">ピル</string>
-    <string name="shelf_style_collage">コラージュ</string>
-    <string name="shelf_style_card">カード</string>
-    <string name="shelf_items">項目数</string>
-    <string name="shelf_show_title">タイトルを表示</string>
     <string name="shelf_move_up">上へ移動</string>
     <string name="shelf_move_down">下へ移動</string>
     <string name="shelf_reset">デフォルトのホームに戻す</string>

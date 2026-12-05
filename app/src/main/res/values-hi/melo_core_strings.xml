@@ -3,7 +3,6 @@
     <string name="pins_reorder">पिन किए गए आइटम पुनर्व्यवस्थित करें</string>
     <string name="local_no_album">इस स्थानीय फ़ाइल का कोई एल्बम पृष्ठ नहीं है।</string>
     <string name="local_no_artist">इस स्थानीय फ़ाइल का कोई कलाकार पृष्ठ नहीं है।</string>
-    <string name="local_no_favorite">पसंदीदा केवल साइन इन किए गए खाते के Spotify ट्रैक पर लागू होते हैं।</string>
     <string name="playlist_added">प्लेलिस्ट में जोड़ा गया</string>
     <string name="library_tab_local">फ़ाइलें</string>
     <string name="local_permission_title">इस फ़ोन पर मौजूद संगीत तक पहुँच</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">डाउनलोड हटाएँ</string>
     <string name="download_started">डाउनलोड शुरू हुआ</string>
     <string name="download_failed">“%1$s” डाउनलोड नहीं हो सका।</string>
-    <string name="download_not_allowed">यह Spotify खाता डाउनलोड की अनुमति नहीं देता।</string>
     <string name="cast_local_only">Google Cast केवल स्थानीय फ़ाइलें प्राप्त करता है: यह ट्रैक फ़ोन पर ही रहता है।</string>
     <string name="lib_unavailable">लाइब्रेरी उपलब्ध नहीं है।</string>
     <string name="view_section">दृश्य</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">इस डिवाइस की फ़ाइलें</string>
     <string name="settings_home_title">होम</string>
     <string name="settings_home_subtitle">शेल्फ़, क्रम, लेआउट और आकार</string>
-    <string name="settings_home_description">होम स्क्रीन की शेल्फ़, उनका क्रम, उनका लेआउट और वे कितने आइटम दिखाती हैं, यह चुनें।</string>
-    <string name="shelf_style_carousel">पंक्ति</string>
-    <string name="shelf_style_large">बड़ी पंक्ति</string>
-    <string name="shelf_style_grid">ग्रिड</string>
-    <string name="shelf_style_list">सूची</string>
-    <string name="shelf_style_pills">पिल्स</string>
-    <string name="shelf_style_collage">कोलाज</string>
-    <string name="shelf_style_card">कार्ड</string>
-    <string name="shelf_items">आइटम</string>
-    <string name="shelf_show_title">शीर्षक दिखाएँ</string>
     <string name="shelf_move_up">ऊपर ले जाएँ</string>
     <string name="shelf_move_down">नीचे ले जाएँ</string>
     <string name="shelf_reset">डिफ़ॉल्ट होम रीस्टोर करें</string>

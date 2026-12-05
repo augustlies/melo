@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Não foi possível encontrar a letra automaticamente. Você pode editar o título ou o artista e tentar pesquisar manualmente.</string>
     <string name="lyrics_fetch_show_options_subtitle">Sempre abrir o seletor em vez de aplicar a primeira correspondência automaticamente</string>
     <string name="lyrics_fetch_show_options_title">Mostrar opções de letra</string>
-    <string name="lyrics_found_n_matches_format">%d correspondência(s) encontrada(s)</string>
     <string name="lyrics_loading">Carregando letra…</string>
     <string name="lyrics_strip_open">Abrir letra</string>
     <string name="lyrics_instrumental">Instrumental</string>
@@ -464,7 +463,6 @@
     <string name="settings_section_downloads">Downloads</string>
     <string name="settings_section_cache">Cache</string>
     <string name="settings_section_home_style">Estilo</string>
-    <string name="settings_section_shelves">Estantes</string>
     <string name="settings_section_links">Links</string>
     <string name="settings_downloads_clear_title">Remover todos os downloads?</string>
     <string name="settings_downloads_clear_text">%1$d faixas (%2$s) serão excluídas deste dispositivo. Você pode baixá-las novamente depois.</string>

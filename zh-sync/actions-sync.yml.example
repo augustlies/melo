@@ -1,0 +1,62 @@
+# Template for moving the daily sync from a server to GitHub Actions. Not active while it lives
+# in zh-sync/. To activate: copy to .github/workflows/zh-sync.yml on the default branch and add
+# the XINGCHI_API_KEY secret (see zh-sync/README.md).
+name: zh sync
+
+on:
+  schedule:
+    - cron: "0 20 * * *"   # 04:00 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: zh-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zh-main
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-37.0" "build-tools;36.0.0" > /dev/null
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Codex CLI
+        run: npm install -g @openai/codex@0.172.0
+      - name: Merge upstream, translate, test, push
+        env:
+          XINGCHI_API_KEY: ${{ secrets.XINGCHI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git remote add upstream https://github.com/aarush-io/melo.git
+          git config user.name "Qinen Dong"
+          git config user.email "augustdqe@gmail.com"
+          git fetch -q upstream main
+          if [ "$(git rev-list --count HEAD..upstream/main)" -gt 0 ]; then
+            git merge -q --no-edit -m "Merge upstream main into zh-main" upstream/main || {
+              git diff --name-only --diff-filter=U; git merge --abort; echo "merge conflict, nothing pushed"; exit 1; }
+          fi
+          start=$(git rev-parse origin/zh-main)
+          python3 zh-sync/zh_i18n.py sync || [ $? -eq 3 ]
+          python3 zh-sync/zh_i18n.py check
+          if [ -n "$(git status --porcelain -- app/src/main/res zh-sync)" ]; then
+            git add -A app/src/main/res zh-sync && git commit -q -m "zh: sync translations with upstream"
+          fi
+          [ "$(git rev-parse HEAD)" != "$start" ] || { echo "nothing new"; exit 0; }
+          ./gradlew --no-daemon :app:testPhoneDebugUnitTest
+          git push origin HEAD:zh-main
+          # Pushes made with GITHUB_TOKEN do not trigger other workflows; start the release check.
+          gh workflow run "zh release" --ref zh-main

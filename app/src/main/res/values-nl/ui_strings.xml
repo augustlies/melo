@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">We konden niet automatisch een songtekst vinden. Je kunt de titel of artiest bewerken en handmatig zoeken.</string>
     <string name="lyrics_fetch_show_options_subtitle">Altijd de kiezer openen in plaats van automatisch de eerste overeenkomst toe te passen</string>
     <string name="lyrics_fetch_show_options_title">Songtekstopties tonen</string>
-    <string name="lyrics_found_n_matches_format">%d overeenkomst(en) gevonden</string>
     <string name="lyrics_loading">Songtekst laden…</string>
     <string name="lyrics_strip_open">Songtekst openen</string>
     <string name="lyrics_instrumental">Instrumentaal</string>
@@ -464,7 +463,6 @@
     <string name="settings_section_downloads">Downloads</string>
     <string name="settings_section_cache">Cache</string>
     <string name="settings_section_home_style">Stijl</string>
-    <string name="settings_section_shelves">Secties</string>
     <string name="settings_section_links">Links</string>
     <string name="settings_downloads_clear_title">Alle downloads verwijderen?</string>
     <string name="settings_downloads_clear_text">%1$d nummers (%2$s) worden van dit apparaat verwijderd. Je kunt ze later opnieuw downloaden.</string>

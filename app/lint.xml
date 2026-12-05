@@ -5,4 +5,7 @@
     <issue id="UnsafeOptInUsageError">
         <ignore regexp="\(markerClass = androidx\.media3\.common\.util\.UnstableApi\.class\)" />
     </issue>
+    <!-- zh-main fork: the community languages from upstream PR #16 are not kept complete;
+         their untranslated strings fall back to English. Chinese is kept complete by zh-sync. -->
+    <issue id="MissingTranslation" severity="warning" />
 </lint>

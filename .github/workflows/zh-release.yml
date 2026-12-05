@@ -1,0 +1,156 @@
+name: zh release
+
+# Builds the signed Chinese APK from zh-main and publishes it as a GitHub Release, which the
+# app's own updater (BuildConfig.UPDATE_REPOSITORY = this repository) then offers on the phone.
+#
+#  - push to zh-main (the daily zh-sync pushes there): release only when upstream's versionName
+#    changed since the last release, so the phone follows upstream's release cadence.
+#  - workflow_dispatch: release now (force=true also when the version did not change).
+#  - schedule: watchdog only. Opens an issue when zh-main has fallen more than two days behind
+#    upstream main (merge conflict, or the daily sync machine is gone).
+#
+# Secrets: MELO_KEYSTORE_B64 (base64 of the PKCS12 keystore, alias "melo") and
+# MELO_KEYSTORE_PASSWORD (store and key password). No translation key lives here.
+
+on:
+  push:
+    branches: [zh-main]
+    paths-ignore: ["docs/**", "protocol/**", "**.md", "zh-sync/**"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Release even if the upstream version did not change"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "30 23 * * *"   # 07:30 Asia/Shanghai
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: zh-release
+  cancel-in-progress: false
+
+env:
+  # SHA-256 of the release certificate; a build signed with anything else is never published.
+  CERT_SHA256: ba3f6d0b2ac66a1f75e05e88d4cf888a700698b60bdb7e2083c78f706a458b53
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  watchdog:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zh-main
+          fetch-depth: 0
+      - name: Is zh-main behind upstream?
+        run: |
+          git remote add upstream https://github.com/aarush-io/melo.git
+          git fetch -q upstream main
+          behind=$(git rev-list --count HEAD..upstream/main)
+          oldest=$(git log --reverse --format=%ct HEAD..upstream/main | head -1)
+          title="zh-main 落后上游 aarush-io/melo"
+          existing=$(gh issue list --state open --search "in:title $title" --json number -q '.[0].number')
+          if [ "$behind" -gt 0 ] && [ $(( $(date +%s) - ${oldest:-0} )) -gt 172800 ]; then
+            body="zh-main 有 $behind 个上游提交超过 2 天没合并进来（最早的上游提交时间 $(date -u -d @$oldest '+%F %T UTC')）。
+
+          可能原因：上游改动和中文分支冲突（每日同步遇到冲突会停下，不会硬发版），或者跑每日同步的机器已经不在了。处理方法见 zh-sync/README.md。"
+            if [ -z "$existing" ]; then gh issue create --title "$title" --body "$body"; else gh issue comment "$existing" --body "$body"; fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "zh-main 已跟上上游，自动关闭。"
+          fi
+
+  release:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide version
+        id: ver
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          base=$(sed -nE 's/^\s*versionName = "([0-9.]+)".*/\1/p' app/build.gradle.kts | head -1)
+          code=$(sed -nE 's/^\s*versionCode = ([0-9]+).*/\1/p' app/build.gradle.kts | head -1)
+          [ -n "$base" ] && [ -n "$code" ] || { echo "cannot read versionName/versionCode"; exit 1; }
+          tags=$(gh release list --limit 200 --json tagName -q '.[].tagName')
+          esc=$(printf '%s' "$base" | sed 's/\./\\./g')
+          last=$(printf '%s\n' "$tags" | sed -nE "s/^v${esc}\.([0-9]+)$/\1/p" | sort -n | tail -1)
+          if [ -n "$last" ] && [ "${{ github.event_name }}" = push ]; then
+            echo "Upstream $base already released as v$base.$last; nothing to do."; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ -n "$last" ] && [ "$FORCE" != true ]; then
+            echo "v$base.$last exists; run with force=true to release again."; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          n=$(( ${last:-0} + 1 ))
+          [ "$n" -lt 100 ] || { echo "too many releases for $base"; exit 1; }
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          echo "name=$base.$n" >> "$GITHUB_OUTPUT"
+          echo "code=$(( code * 100 + n ))" >> "$GITHUB_OUTPUT"
+
+      - name: Set up JDK 21
+        if: steps.ver.outputs.skip == 'false'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Install Android SDK platform 37
+        if: steps.ver.outputs.skip == 'false'
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-37.0" "build-tools;36.0.0" > /dev/null
+
+      - name: Set up Gradle
+        if: steps.ver.outputs.skip == 'false'
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build signed APK
+        if: steps.ver.outputs.skip == 'false'
+        env:
+          KS_B64: ${{ secrets.MELO_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.MELO_KEYSTORE_PASSWORD }}
+          VNAME: ${{ steps.ver.outputs.name }}
+          VCODE: ${{ steps.ver.outputs.code }}
+        run: |
+          [ -n "$KS_B64" ] && [ -n "$KS_PASS" ] || { echo "signing secrets missing"; exit 1; }
+          # This build must not report into upstream's Firebase project.
+          rm -f app/google-services.json
+          sed -i -E "s/^(\s*versionCode = )[0-9]+/\1$VCODE/; s/^(\s*versionName = )\"[^\"]+\"/\1\"$VNAME\"/" app/build.gradle.kts
+          grep -nE '^\s*version(Code|Name) =' app/build.gradle.kts
+          mkdir -p .signing
+          printf '%s' "$KS_B64" | base64 -d > .signing/melo-release.p12
+          { echo "storeFile=.signing/melo-release.p12"; echo "storePassword=$KS_PASS"; echo "keyAlias=melo"; echo "keyPassword=$KS_PASS"; } > .signing/melo-release.properties
+          ./gradlew --no-daemon :app:assemblePhoneRelease -PmeloUpdateRepository=${{ github.repository }}
+          rm -rf .signing
+          apk=$(ls app/build/outputs/apk/phone/release/*.apk | grep -v unsigned | head -1)
+          bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$bt/apksigner" verify --print-certs "$apk" | tee certs.txt
+          grep -qi "SHA-256 digest: $CERT_SHA256" certs.txt || { echo "APK is not signed with the release key"; exit 1; }
+          "$bt/aapt2" dump badging "$apk" | head -1 | tee badging.txt
+          grep -q "versionName='$VNAME'" badging.txt
+          mkdir -p dist && cp "$apk" "dist/Melo-v$VNAME.apk"
+          sha256sum "dist/Melo-v$VNAME.apk"
+
+      - name: Publish release
+        if: steps.ver.outputs.skip == 'false'
+        env:
+          VNAME: ${{ steps.ver.outputs.name }}
+          BASE: ${{ steps.ver.outputs.base }}
+        run: |
+          cat > notes.md <<EOF
+          Melo $BASE（上游 aarush-io/melo）+ 简体中文 / 繁體中文，非官方构建。
+
+          - 基于 zh-main @ ${GITHUB_SHA::7}，已合并上游 main 至该提交。
+          - 签名与官方版不同：从官方版或其他测试版改装本版需先卸载；之后 App 内「检查更新」会自动收到本仓库的新版本。
+          - 中文由每日同步自动补译（Codex + gpt-6.1-sol），英文新词会在一天内补齐。
+          EOF
+          sed -i 's/^          //' notes.md
+          gh release create "v$VNAME" "dist/Melo-v$VNAME.apk" --target "$GITHUB_SHA" --title "Melo $VNAME 中文版" --notes-file notes.md

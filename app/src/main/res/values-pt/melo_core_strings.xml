@@ -3,7 +3,6 @@
     <string name="pins_reorder">Reordenar itens fixados</string>
     <string name="local_no_album">Este arquivo local não tem página de álbum.</string>
     <string name="local_no_artist">Este arquivo local não tem página de artista.</string>
-    <string name="local_no_favorite">Os favoritos aplicam-se apenas a faixas do Spotify de uma conta conectada.</string>
     <string name="playlist_added">Adicionada à playlist</string>
     <string name="library_tab_local">Arquivos</string>
     <string name="local_permission_title">Acesso às músicas neste telefone</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Remover download</string>
     <string name="download_started">Download iniciado</string>
     <string name="download_failed">Não foi possível baixar “%1$s”.</string>
-    <string name="download_not_allowed">Esta conta do Spotify não permite downloads.</string>
     <string name="cast_local_only">O Google Cast recebe apenas arquivos locais: esta faixa permanece no telefone.</string>
     <string name="lib_unavailable">Biblioteca indisponível.</string>
     <string name="view_section">Exibição</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Arquivos neste dispositivo</string>
     <string name="settings_home_title">Início</string>
     <string name="settings_home_subtitle">Estantes, ordem, layout e tamanho</string>
-    <string name="settings_home_description">Escolha as estantes da tela inicial, a ordem, o layout e quantos itens elas mostram.</string>
-    <string name="shelf_style_carousel">Linha</string>
-    <string name="shelf_style_large">Linha grande</string>
-    <string name="shelf_style_grid">Grade</string>
-    <string name="shelf_style_list">Lista</string>
-    <string name="shelf_style_pills">Pílulas</string>
-    <string name="shelf_style_collage">Colagem</string>
-    <string name="shelf_style_card">Cartão</string>
-    <string name="shelf_items">Itens</string>
-    <string name="shelf_show_title">Mostrar o título</string>
     <string name="shelf_move_up">Mover para cima</string>
     <string name="shelf_move_down">Mover para baixo</string>
     <string name="shelf_reset">Restaurar o início padrão</string>

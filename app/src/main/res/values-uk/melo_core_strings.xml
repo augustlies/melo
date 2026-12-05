@@ -3,7 +3,6 @@
     <string name="pins_reorder">Змінити порядок закріплених</string>
     <string name="local_no_album">Цей локальний файл не має сторінки альбому.</string>
     <string name="local_no_artist">Цей локальний файл не має сторінки виконавця.</string>
-    <string name="local_no_favorite">Улюблене доступне лише для треків Spotify за умови входу в обліковий запис.</string>
     <string name="playlist_added">Додано до плейлиста</string>
     <string name="library_tab_local">Файли</string>
     <string name="local_permission_title">Доступ до музики на цьому телефоні</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Видалити завантаження</string>
     <string name="download_started">Завантаження розпочато</string>
     <string name="download_failed">Не вдалося завантажити «%1$s».</string>
-    <string name="download_not_allowed">Цей обліковий запис Spotify не дозволяє завантаження.</string>
     <string name="cast_local_only">Google Cast приймає лише локальні файли: цей трек залишається на телефоні.</string>
     <string name="lib_unavailable">Медіатека недоступна.</string>
     <string name="view_section">Вигляд</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Файли на цьому пристрої</string>
     <string name="settings_home_title">Головна</string>
     <string name="settings_home_subtitle">Розділи, порядок, вигляд і розмір</string>
-    <string name="settings_home_description">Виберіть розділи головного екрана, їхній порядок, спосіб відображення та кількість елементів.</string>
-    <string name="shelf_style_carousel">Ряд</string>
-    <string name="shelf_style_large">Великий ряд</string>
-    <string name="shelf_style_grid">Сітка</string>
-    <string name="shelf_style_list">Список</string>
-    <string name="shelf_style_pills">Теги</string>
-    <string name="shelf_style_collage">Колаж</string>
-    <string name="shelf_style_card">Картка</string>
-    <string name="shelf_items">Елементи</string>
-    <string name="shelf_show_title">Показувати заголовок</string>
     <string name="shelf_move_up">Перемістити вгору</string>
     <string name="shelf_move_down">Перемістити вниз</string>
     <string name="shelf_reset">Відновити стандартний головний екран</string>

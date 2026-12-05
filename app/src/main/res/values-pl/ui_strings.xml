@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Nie udało się automatycznie znaleźć tekstu. Możesz zmienić tytuł lub wykonawcę i wyszukać ręcznie.</string>
     <string name="lyrics_fetch_show_options_subtitle">Zawsze otwieraj wybór zamiast automatycznie stosować pierwsze dopasowanie</string>
     <string name="lyrics_fetch_show_options_title">Pokazuj opcje tekstu</string>
-    <string name="lyrics_found_n_matches_format">Znaleziono dopasowań: %d</string>
     <string name="lyrics_loading">Ładowanie tekstu…</string>
     <string name="lyrics_strip_open">Otwórz tekst</string>
     <string name="lyrics_instrumental">Utwór instrumentalny</string>
@@ -470,7 +469,6 @@
     <string name="settings_section_downloads">Pobrane</string>
     <string name="settings_section_cache">Pamięć podręczna</string>
     <string name="settings_section_home_style">Styl</string>
-    <string name="settings_section_shelves">Półki</string>
     <string name="settings_section_links">Linki</string>
     <string name="settings_downloads_clear_title">Usunąć wszystkie pobrane?</string>
     <string name="settings_downloads_clear_text">%1$d utworów (%2$s) zostanie usuniętych z tego urządzenia. Możesz je pobrać ponownie później.</string>

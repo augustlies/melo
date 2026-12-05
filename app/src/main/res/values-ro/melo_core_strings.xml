@@ -3,7 +3,6 @@
     <string name="pins_reorder">Reordonează elementele fixate</string>
     <string name="local_no_album">Acest fișier local nu are o pagină de album.</string>
     <string name="local_no_artist">Acest fișier local nu are o pagină de artist.</string>
-    <string name="local_no_favorite">Favoritele se aplică doar pieselor Spotify ale unui cont conectat.</string>
     <string name="playlist_added">Adăugat în playlist</string>
     <string name="library_tab_local">Fișiere</string>
     <string name="local_permission_title">Acces la muzica de pe acest telefon</string>
@@ -61,7 +60,6 @@
     <string name="download_remove">Elimină descărcarea</string>
     <string name="download_started">Descărcare pornită</string>
     <string name="download_failed">„%1$s” nu a putut fi descărcată.</string>
-    <string name="download_not_allowed">Acest cont Spotify nu permite descărcările.</string>
     <string name="cast_local_only">Google Cast primește doar fișiere locale: această piesă rămâne pe telefon.</string>
     <string name="lib_unavailable">Bibliotecă indisponibilă.</string>
     <string name="view_section">Vizualizare</string>
@@ -342,16 +340,6 @@
     <string name="home_local_files">Fișiere de pe acest dispozitiv</string>
     <string name="settings_home_title">Acasă</string>
     <string name="settings_home_subtitle">Secțiuni, ordine, aspect și dimensiune</string>
-    <string name="settings_home_description">Alege secțiunile ecranului Acasă, ordinea lor, modul de aranjare și câte elemente afișează.</string>
-    <string name="shelf_style_carousel">Rând</string>
-    <string name="shelf_style_large">Rând mare</string>
-    <string name="shelf_style_grid">Grilă</string>
-    <string name="shelf_style_list">Listă</string>
-    <string name="shelf_style_pills">Pastile</string>
-    <string name="shelf_style_collage">Colaj</string>
-    <string name="shelf_style_card">Card</string>
-    <string name="shelf_items">Elemente</string>
-    <string name="shelf_show_title">Afișează titlul</string>
     <string name="shelf_move_up">Mută în sus</string>
     <string name="shelf_move_down">Mută în jos</string>
     <string name="shelf_reset">Restabilește ecranul Acasă implicit</string>

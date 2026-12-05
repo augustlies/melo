@@ -187,7 +187,6 @@
     <string name="lyrics_custom_search_hint">Не вдалося знайти текст автоматично. Ви можете змінити назву або виконавця та спробувати пошукати вручну.</string>
     <string name="lyrics_fetch_show_options_subtitle">Завжди відкривати список вибору замість автоматичного застосування першого збігу</string>
     <string name="lyrics_fetch_show_options_title">Показувати варіанти тексту</string>
-    <string name="lyrics_found_n_matches_format">Знайдено збігів: %d</string>
     <string name="lyrics_loading">Завантаження тексту…</string>
     <string name="lyrics_strip_open">Відкрити текст пісні</string>
     <string name="lyrics_instrumental">Інструментальна композиція</string>
@@ -470,7 +469,6 @@
     <string name="settings_section_downloads">Завантаження</string>
     <string name="settings_section_cache">Кеш</string>
     <string name="settings_section_home_style">Стиль</string>
-    <string name="settings_section_shelves">Розділи</string>
     <string name="settings_section_links">Посилання</string>
     <string name="settings_downloads_clear_title">Видалити всі завантаження?</string>
     <string name="settings_downloads_clear_text">Із цього пристрою буде видалено %1$d треків (%2$s). Ви зможете завантажити їх знову пізніше.</string>
