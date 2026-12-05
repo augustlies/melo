@@ -1,35 +1,39 @@
+/*
+ * Copyright (C) 2026 Melo Project
+ *
+ * Licensed under the GNU General Public License, version 3 or later.
+ * You may obtain a copy of the License at
+ *
+ *      https://www.gnu.org/licenses/gpl-3.0.html
+ */
 package `in`.melo.utils
 
 import android.content.Context
-import android.content.res.Configuration
 import android.content.res.Resources
 import android.os.Build
 import `in`.melo.R
-import `in`.melo.data.preferences.AppSettings
 import `in`.melo.data.preferences.SettingsStore
 import java.util.Locale
 
+/** The app's resources in the language picked in Melo, for text built outside a screen. */
 object Formats {
-    @Volatile
-    private var appContext: Context? = null
+    @Volatile private var app: Context? = null
+    @Volatile private var picked: Pair<String, Resources>? = null
 
     fun init(context: Context) {
-        appContext = context.applicationContext
+        app = context.applicationContext
     }
 
     internal fun resources(): Resources? {
-        val ctx = appContext ?: return null
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) return ctx.resources
-        val language = SettingsStore.get(ctx).settings.value.language
-        if (language == AppSettings.LANGUAGE_SYSTEM) return ctx.resources
-        val configuration = Configuration(ctx.resources.configuration).apply {
-            setLocale(Locale.forLanguageTag(language))
-        }
-        return ctx.createConfigurationContext(configuration).resources
+        val context = app ?: return null
+        // From Android 13 the system applies the picked language to the whole app.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) return context.resources
+        val language = SettingsStore.get(context).settings.value.language
+        picked?.takeIf { it.first == language }?.let { return it.second }
+        return AppLocales.wrap(context).resources.also { picked = language to it }
     }
 
-    internal fun activeLocale(): Locale =
-        resources()?.configuration?.locales?.get(0) ?: Locale.getDefault()
+    internal fun locale(): Locale = resources()?.configuration?.locales?.get(0) ?: Locale.getDefault()
 }
 
 fun formatDuration(milliseconds: Long): String {
@@ -47,38 +51,26 @@ fun formatDuration(milliseconds: Long): String {
     }
 }
 
-fun formatSongCount(count: Int): String {
-    Formats.resources()?.let { res ->
-        return res.getQuantityString(R.plurals.track_count, count, count)
-    }
-    val french = Locale.getDefault().language == "fr"
-    return when {
-        french -> if (count > 1) "$count titres" else "$count titre"
-        count == 1 -> "1 track"
-        else -> "$count tracks"
-    }
-}
+fun formatSongCount(count: Int): String =
+    Formats.resources()?.getQuantityString(R.plurals.track_count, count, count)
+        ?: if (count == 1) "1 track" else "$count tracks"
 
-fun formatRadioTitle(name: String): String {
-    Formats.resources()?.let { res ->
-        return res.getString(R.string.radio_title, name)
-    }
-    return if (Locale.getDefault().language == "fr") "Radio de $name" else "$name Radio"
-}
+fun formatRadioTitle(name: String): String =
+    Formats.resources()?.getString(R.string.radio_title, name) ?: "$name Radio"
 
+/** A size in the units of the app's language, such as 512 KB, 48 MB, 1.2 GB or 1,2 Go. */
 fun formatByteSize(bytes: Long): String {
     val res = Formats.resources()
-    val locale = Formats.activeLocale()
-    val kb = res?.getString(R.string.unit_kb) ?: if (locale.language == "fr") "Ko" else "KB"
-    val mb = res?.getString(R.string.unit_mb) ?: if (locale.language == "fr") "Mo" else "MB"
-    val gb = res?.getString(R.string.unit_gb) ?: if (locale.language == "fr") "Go" else "GB"
+    val locale = Formats.locale()
+    fun unit(id: Int, english: String) = res?.getString(id) ?: english
     return when {
-        bytes >= 1L shl 30 -> String.format(locale, "%.1f %s", bytes / (1L shl 30).toDouble(), gb)
-        bytes >= 1L shl 20 -> String.format(locale, "%.0f %s", bytes / (1L shl 20).toDouble(), mb)
-        else -> "${bytes / 1024} $kb"
+        bytes >= 1L shl 30 -> String.format(locale, "%.1f %s", bytes / (1L shl 30).toDouble(), unit(R.string.unit_gb, "GB"))
+        bytes >= 1L shl 20 -> String.format(locale, "%.0f %s", bytes / (1L shl 20).toDouble(), unit(R.string.unit_mb, "MB"))
+        else -> "${bytes / 1024} ${unit(R.string.unit_kb, "KB")}"
     }
 }
 
+// The track-count words of every language Melo ships, since counts are stored as display text.
 private val storedTrackCount = Regex(
     """^(\d+)\s*(?:tracks?|titres?|canciones?|canción|pistas?|Titel|bran[io]|faixas?|nummers?|utwory|utworów|utwór|skladeb|skladby|skladba|dalok|dal|sange?|låtar|låt|spor|kappaletta|kappale|треков|трека|трек|пісень|пісні|пісня|треки|треків|parça|de piese|piesă|piese|κομμάτια|κομμάτι|τραγούδια|τραγούδι|lagu|bài hát|bài|เพลง|首歌曲|首歌|首|曲|곡|ट्रैक|গান|பாடல்கள்|பாடல்|مقاطع|مقطع|قطعه|آهنگ)$""",
     RegexOption.IGNORE_CASE,
