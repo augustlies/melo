@@ -126,9 +126,15 @@ jobs:
           sed -i -E "s/^(\s*versionCode = )[0-9]+/\1$VCODE/; s/^(\s*versionName = )\"[^\"]+\"/\1\"$VNAME\"/" app/build.gradle.kts
           grep -nE '^\s*version(Code|Name) =' app/build.gradle.kts
           mkdir -p .signing
-          printf '%s' "$KS_B64" | base64 -d > .signing/melo-release.p12
+          printf '%s' "$KS_B64" | tr -d ' \r\n' | base64 -d > .signing/melo-release.p12
+          KS_PASS=$(printf '%s' "$KS_PASS" | tr -d '\r\n')
+          # Fingerprints only (no secret is printed): keystore file hash and whether the password opens it.
+          echo "keystore sha256: $(sha256sum .signing/melo-release.p12 | cut -c1-16) (expected 4b8c6b37f42b621e)"
+          echo "password sha256: $(printf '%s' "$KS_PASS" | sha256sum | cut -c1-16) (expected 413bdcde4db6a12d)"
+          keytool -list -storetype PKCS12 -keystore .signing/melo-release.p12 -storepass "$KS_PASS" -alias melo > /dev/null \
+            || { echo "the keystore secret and password secret do not match"; exit 1; }
           { echo "storeFile=.signing/melo-release.p12"; echo "storePassword=$KS_PASS"; echo "keyAlias=melo"; echo "keyPassword=$KS_PASS"; } > .signing/melo-release.properties
-          ./gradlew --no-daemon :app:assemblePhoneRelease -PmeloUpdateRepository=${{ github.repository }}
+          ./gradlew --no-daemon --stacktrace :app:assemblePhoneRelease -PmeloUpdateRepository=${{ github.repository }}
           rm -rf .signing
           apk=$(ls app/build/outputs/apk/phone/release/*.apk | grep -v unsigned | head -1)
           bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
