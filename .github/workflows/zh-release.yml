@@ -134,7 +134,8 @@ jobs:
           keytool -list -storetype PKCS12 -keystore .signing/melo-release.p12 -storepass "$KS_PASS" -alias melo > /dev/null \
             || { echo "the keystore secret and password secret do not match"; exit 1; }
           { echo "storeFile=.signing/melo-release.p12"; echo "storePassword=$KS_PASS"; echo "keyAlias=melo"; echo "keyPassword=$KS_PASS"; } > .signing/melo-release.properties
-          ./gradlew --no-daemon --stacktrace :app:assemblePhoneRelease -PmeloUpdateRepository=${{ github.repository }}
+          # Packaging the ~190 MB universal APK needs more heap than gradle.properties' 2 GB.
+          ./gradlew --no-daemon --stacktrace "-Dorg.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" :app:assemblePhoneRelease -PmeloUpdateRepository=${{ github.repository }}
           rm -rf .signing
           apk=$(ls app/build/outputs/apk/phone/release/*.apk | grep -v unsigned | head -1)
           bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
