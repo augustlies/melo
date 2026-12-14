@@ -25,7 +25,6 @@
     <string name="scrobbling_username">用户名</string>
     <string name="scrobbling_password">密码</string>
     <string name="scrobbling_token">用户令牌</string>
-    <string name="scrobbling_token_message">粘贴你的 ListenBrainz 用户令牌，可在 ListenBrainz 设置中找到。令牌会加密保存在此设备上。</string>
     <string name="scrobbling_get_token">获取我的令牌</string>
     <string name="scrobbling_create_account">创建账号</string>
     <string name="scrobbling_api_key">API 密钥</string>

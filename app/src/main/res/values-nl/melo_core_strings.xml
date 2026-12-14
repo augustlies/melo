@@ -9,10 +9,7 @@
     <string name="local_permission_action">Toestaan</string>
     <string name="local_empty">Geen audiobestanden gevonden op dit apparaat.</string>
     <string name="badge_local">Meerdere diensten</string>
-    <string name="playlist_new">Nieuwe afspeellijst voor meerdere diensten</string>
     <string name="playlist_name">Naam van afspeellijst</string>
-    <string name="playlist_create">Maken</string>
-    <string name="playlist_rename">Naam wijzigen</string>
     <string name="playlist_delete">Afspeellijst verwijderen</string>
     <string name="playlist_delete_confirm">“%1$s” van dit apparaat verwijderen?</string>
     <string name="playlist_add_to">Toevoegen aan een afspeellijst</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">Geen voorbeeld</string>
     <string name="settings_carousel_one">Eén zijde</string>
     <string name="settings_carousel_two">Beide zijden</string>
-    <string name="settings_navbar_floating">Zwevend</string>
-    <string name="settings_navbar_full">Volledige breedte</string>
     <string name="settings_quality_lists_title">Kwaliteit in lijsten</string>
     <string name="settings_quality_lists_subtitle">Toon het formaat, zoals lossless, naast nummers waarvan de kwaliteit bekend is.</string>
     <string name="settings_lyrics_sources_section">Songtekstbronnen</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">Download verwijderen</string>
     <string name="download_started">Download gestart</string>
     <string name="download_failed">“%1$s” kon niet worden gedownload.</string>
-    <string name="cast_local_only">Google Cast ontvangt alleen lokale bestanden: dit nummer blijft op de telefoon.</string>
     <string name="lib_unavailable">Bibliotheek niet beschikbaar.</string>
     <string name="view_section">Weergave</string>
     <string name="view_as_list">Als lijst tonen</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">Jouw albums</string>
     <string name="home_artists">Jouw artiesten</string>
     <string name="home_for_you_title">Topkeuzes voor jou</string>
-    <string name="home_for_you_description">Persoonlijke mixen, nieuwe releases, stemmingen en stations op basis van wat je afspeelt.</string>
-    <string name="home_speed_dial_title">Snelkeuze</string>
     <string name="home_category_empty">Nog geen aanbevelingen voor deze categorie.</string>
     <string name="home_speed_dial_page">Pagina %1$d van %2$d</string>
     <string name="home_speed_dial_lucky">Ik doe een gok</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">Verbonden</string>
     <string name="home_account_not_connected">Niet verbonden</string>
     <string name="home_speed_dial_history_description">Onlangs afgespeeld.</string>
-    <string name="home_dial_page">%1$d van %2$d</string>
     <string name="home_personalized_feed_title">Jouw YouTube Music-feed</string>
     <string name="home_dial_customize">Snelkeuze aanpassen</string>
     <string name="home_dial_speed_dial">Snelkeuze tonen</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">Rijen per pagina</string>
-    <string name="home_dial_rows_value">%1$d rijen</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">Tegeltitels tonen</string>
     <string name="home_dial_pin_icon">Vastzeticonen tonen</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">Terug</string>
     <string name="home_recent_feed_title">Onlangs afgespeeld</string>
     <string name="home_recent_feed_open_all">Luistergeschiedenis openen</string>
-    <string name="home_spotify_mix_tag">Speciaal voor jou</string>
     <string name="home_new_music_tag">Nieuwe muziek</string>
-    <string name="home_radio_eyebrow">Gebaseerd op wat je luistert</string>
     <string name="home_new_release_tag">Nieuwe release van een artiest die je draait</string>
-    <string name="home_youtube_mix_tag">YouTube Music-mix</string>
-    <string name="home_youtube_radio_tag">YouTube Music-radio</string>
-    <string name="home_artist_radio_tag">Radio met vergelijkbare artiesten</string>
     <string name="home_find_your_mood">Vind je stemming</string>
-    <string name="home_find_your_mood_description">Speel een mix uit de stemmingssecties van YouTube Music.</string>
     <string name="home_mood_energy">Energie</string>
     <string name="home_mood_relax">Ontspannen</string>
     <string name="home_mood_feeling_blue">Somber</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">Alles tonen</string>
     <string name="home_close_moods">Sluiten</string>
     <string name="home_mood_offline">Maak verbinding met internet om een stemmingsmix af te spelen.</string>
-    <string name="home_radio_title">Geïnspireerd door %1$s</string>
-    <string name="home_radio_from">Door %1$s</string>
     <string name="code_prompt">Spotify-verificatiecode</string>
     <string name="code_label">Spotify-code</string>
     <string name="code_confirm">Code bevestigen</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">Omgekeerde volgorde</string>
     <string name="offline_mode_title">Offlinemodus</string>
     <string name="offline_mode_description">Muziek op dit apparaat afspelen en netwerkverbindingen van Melo pauzeren.</string>
-    <string name="audio_cache_entire_queue">Volledige wachtrij vooraf laden</string>
-    <string name="audio_cache_entire_queue_description">Bewaar volledige nummers binnen de cachelimiet. Downloads zijn beschermd tegen cache-opruiming.</string>
     <string name="audio_cache_mobile">Vooraf laden via mobiele data</string>
     <string name="audio_cache_mobile_description">Volledige nummers toestaan op verbindingen met datalimiet. Indien uitgeschakeld wordt alleen het huidige nummer voltooid.</string>
     <string name="spotify_playlist_edit">Spotify-afspeellijst bewerken</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">Deze link is geen YouTube-, YouTube Music- of Spotify-afspeellijst.</string>
     <string name="spotify_link_unavailable">Melo kon deze Spotify-link niet openen.</string>
     <string name="share_spotify_link">Spotify-link openen in Melo</string>
-    <string name="settings_link_handling_section">Linkverwerking</string>
     <string name="settings_spotify_links_title">Spotify-links</string>
     <string name="settings_spotify_links_subtitle">Bepaal of Spotify-links die je in andere apps aantikt in Melo worden geopend.</string>
     <string name="import_default_name">Geïmporteerde afspeellijst</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Spotify-afspeellijsten</string>
     <string name="home_local_files">Bestanden op dit apparaat</string>
     <string name="settings_home_title">Home</string>
-    <string name="settings_home_subtitle">Secties, volgorde, indeling en grootte</string>
     <string name="shelf_move_up">Omhoog verplaatsen</string>
     <string name="shelf_move_down">Omlaag verplaatsen</string>
     <string name="shelf_reset">Standaard Home herstellen</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">Sleep de nummers om ze opnieuw te ordenen.</string>
     <string name="playlist_reorder_done">Klaar</string>
     <string name="settings_pages_title">Album- en afspeellijstpagina\'s</string>
-    <string name="settings_pages_subtitle">Getoonde knoppen en hun volgorde</string>
     <string name="settings_pages_description">Ingeschakelde knoppen worden in deze volgorde op de pagina getoond. De overige staan in het menu ⋮. Een knop verschijnt alleen waar deze van toepassing is.</string>
     <string name="settings_pages_tint_title">Hoeskleuren</string>
     <string name="settings_pages_tint_subtitle">Kleur album-, afspeellijst- en artiestenpagina\'s in de kleuren van hun hoes</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">Laat de hoes doorlopen tot de randen van de speler in plaats van een vierkante kaart</string>
     <string name="settings_album_cover_mix_title">Albumhoesovergang</string>
     <string name="settings_album_cover_mix_subtitle">Laat de volgende hoes overvloeien in de vorige wanneer het nummer wisselt</string>
-    <string name="settings_full_screen_detail_cover_title">Schermvullende album- en afspeellijsthoes</string>
-    <string name="settings_full_screen_detail_cover_subtitle">Toont de volledige hoes over de pagina in plaats van een bijgesneden banner</string>
     <string name="settings_pages_album">Albums en artiesten</string>
     <string name="settings_pages_playlist">Afspeellijsten</string>
     <string name="settings_pages_in_bar">Op de pagina</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">Verwijderen uit afspeellijst (alleen bewerkbare afspeellijsten)</string>
     <string name="settings_quality_wifi_title">Via Wi-Fi</string>
     <string name="settings_quality_mobile_title">Via mobiele data</string>
-    <string name="settings_quality_download_title">Downloadkwaliteit</string>
     <string name="settings_quality_description">Laag gebruikt ongeveer 50 kbit/s en Normaal tot 128 kbit/s. Hoog speelt de best beschikbare stream af. Lossless schakelt ook over naar een lossless-kopie van een add-on wanneer er een wordt gevonden, en speelt anders af zoals Hoog.</string>
-    <string name="settings_quality_download_description">Geldt voor nieuwe downloads. Een nummer dat al op het apparaat staat, wordt afgespeeld vanaf de opgeslagen kopie.</string>
-    <string name="audio_quality_auto">Automatisch</string>
     <string name="audio_quality_normal">Normaal</string>
-    <string name="audio_quality_very_high">Zeer hoog (tot AAC 256 kbit/s)</string>
     <string name="history_title">Luistergeschiedenis</string>
     <string name="history_today">Vandaag</string>
     <string name="history_yesterday">Gisteren</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">Accounts</string>
     <string name="google_connect_title">Google-account koppelen</string>
     <string name="google_connect_subtitle">Je YouTube Music-afspeellijsten in Melo, gesynchroniseerd met het account.</string>
-    <string name="google_connected_subtitle">Google-account</string>
     <string name="google_disconnect_title">Google-account loskoppelen</string>
     <string name="google_disconnect_subtitle">Verwijdert de sessie van dit apparaat. Je afspeellijsten blijven op YouTube Music.</string>
     <string name="google_signin_title">Google-account</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">Album</string>
     <string name="search_history_kind_artist">Artiest</string>
     <string name="search_history_kind_playlist">Afspeellijst</string>
-    <string name="search_local_section">Op dit apparaat</string>
     <string name="artist_monthly_listeners">%1$s maandelijkse luisteraars</string>
     <string name="artist_popular">Populair</string>
     <string name="artist_popular_releases">Populaire releases</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">Verschijnt op</string>
     <string name="artist_about">Over</string>
     <string name="artist_world_rank">#%1$d in de wereld</string>
-    <string name="artist_show_all">Alles tonen (%1$d)</string>
     <string name="artist_show_less">Minder tonen</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$d nummer kon niet worden toegevoegd: YouTube Music heeft het geweigerd.</item>
@@ -488,7 +456,6 @@
     <string name="settings_search_sources_subtitle">Toon de rij met bronsnelkoppelingen boven de resultaten. Tik op het bronicoon in de koptekst om tussen bronnen te schakelen.</string>
     <string name="search_source_picker_cd">Momenteel zoeken in: %1$s. Tik om van bron te wisselen.</string>
     <string name="settings_privacy_title">Privacy</string>
-    <string name="settings_privacy_subtitle">Anonieme afspeelstatistieken</string>
     <string name="settings_discord_title">Word lid van de Melo-Discord</string>
     <string name="settings_discord_subtitle">Praat mee met de community en ontvang release-updates.</string>
     <string name="settings_analytics_title">Gebruiksstatistieken delen</string>

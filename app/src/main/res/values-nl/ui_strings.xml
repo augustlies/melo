@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="album_cover_for">Hoes van %1$s</string>
-    <string name="album_detail_meta_line">%1$s · %2$s</string>
     <string name="artist_picker_count_multiple">%1$d artiesten</string>
     <string name="artist_picker_count_single">1 artiest</string>
     <string name="artist_picker_primary_label">Hoofdartiest</string>
@@ -22,7 +20,6 @@
     <string name="cast_connecting_ellipsis">Verbinden…</string>
     <string name="cast_connectivity">Connectiviteit</string>
     <string name="cast_disconnect">Verbinding verbreken</string>
-    <string name="cast_local_playback">Lokaal afspelen</string>
     <string name="cast_nearby_devices">Apparaten in de buurt</string>
     <string name="cast_paused">Gepauzeerd</string>
     <string name="cast_perm_body">Sta Melo toe om apparaten in de buurt en je huidige Wi‑Fi te zien, zodat we je cast, Bluetooth-audio en luidsprekers synchroon kunnen houden.</string>
@@ -94,9 +91,7 @@
     <string name="common_settings">Instellingen</string>
     <string name="common_shuffle">Shuffle</string>
     <string name="common_shuffle_play">Shuffle afspelen</string>
-    <string name="common_shuffle_play_album">Album in shuffle afspelen</string>
     <string name="common_undo">Ongedaan maken</string>
-    <string name="common_unknown_album">Onbekend album</string>
     <string name="common_unknown_artist">Onbekende artiest</string>
     <string name="common_unknown_track">Onbekend nummer</string>
     <string name="equalizer_action_rename">Naam wijzigen</string>
@@ -147,7 +142,6 @@
     <string name="library_cd_create_new_playlist">Nieuwe afspeellijst maken</string>
     <string name="library_cd_import_m3u_playlist">Afspeellijst importeren</string>
     <string name="library_cd_locate_current_song">Huidig nummer zoeken</string>
-    <string name="library_cd_open_settings">Instellingen</string>
     <string name="library_search_open">Deze sectie doorzoeken</string>
     <string name="library_search_close">Zoeken sluiten</string>
     <string name="library_search_hint">Zoeken in %1$s</string>
@@ -248,9 +242,7 @@
     <string name="playlist_dismissed_message">Afspeellijst gesloten</string>
     <string name="playlist_empty_title">Deze afspeellijst is leeg.</string>
     <string name="queue_action_clear_queue">Wachtrij wissen</string>
-    <string name="queue_action_locate_current_song">Huidig nummer zoeken</string>
     <string name="queue_cd_dismiss_song">Nummer verwijderen</string>
-    <string name="queue_cd_more_action">Meer acties</string>
     <string name="queue_cd_remove_from_playlist">Verwijderen uit afspeellijst</string>
     <string name="queue_cd_reorder_song">Nummer opnieuw ordenen</string>
     <string name="queue_cd_sleep_timer_action">Slaaptimer</string>
@@ -261,7 +253,6 @@
     <string name="queue_dialog_clear_queue_title">Wachtrij wissen</string>
     <string name="queue_empty_label">Wachtrij is leeg.</string>
     <string name="queue_more_options_for_song">Meer opties voor %1$s</string>
-    <string name="queue_next_up_label">Hierna</string>
     <string name="queue_save_as_playlist_deselect_all">Alles deselecteren</string>
     <string name="queue_save_as_playlist_format">Opslaan als: %1$s</string>
     <plurals name="queue_save_as_playlist_n_songs_selected">
@@ -286,15 +277,11 @@
     </plurals>
     <string name="search_action_clear_all">Alles wissen</string>
     <string name="search_artist_kind">Artiest</string>
-    <string name="search_cd_clear_search_query">Zoekopdracht wissen</string>
     <string name="search_cd_artist_image_for_name">Artiestafbeelding voor %1$s</string>
     <string name="search_cd_delete_search_history_item">Item uit zoekgeschiedenis verwijderen</string>
-    <string name="search_cd_no_results">Geen resultaten</string>
     <string name="search_cd_play_artist">Artiest afspelen</string>
     <string name="search_cd_play_playlist">Afspeellijst afspelen</string>
     <string name="search_cd_playlist_art_for_name">Afspeellijsthoes voor %1$s</string>
-    <string name="search_cd_search_history_icon">Geschiedenis</string>
-    <string name="search_cd_search_icon">Zoeken</string>
     <string name="search_no_results_for_query">Geen resultaten voor \"%1$s\"</string>
     <string name="search_nothing_found">Niets gevonden</string>
     <string name="search_playlist_kind">Afspeellijst</string>
@@ -313,10 +300,7 @@
     <string name="settings_carousel_style_subtitle">Kies hoeveel aangrenzende hoezen zichtbaar zijn in de speler.</string>
     <string name="settings_category_appearance_subtitle">App-icoon, thema, speler, songteksten, lijsten en navigatiebalk</string>
     <string name="settings_category_appearance_title">Uiterlijk</string>
-    <string name="settings_category_backup_subtitle">Je gegevens back-uppen en herstellen</string>
     <string name="settings_category_backup_title">Back-up &amp; herstel</string>
-    <string name="settings_category_behavior_subtitle">Taal, starttabblad, gebaren en haptiek</string>
-    <string name="settings_category_behavior_title">Algemeen</string>
     <string name="settings_category_equalizer_subtitle">Geluid en presets</string>
     <string name="settings_category_equalizer_title">Equalizer</string>
     <string name="settings_category_playback_subtitle">Geluid, equalizer, wachtrij, afspelen op de achtergrond en songteksten</string>
@@ -343,8 +327,6 @@
     <string name="settings_keep_playing_title">Blijven afspelen na sluiten</string>
     <string name="settings_language_system">Systeemstandaard</string>
     <string name="settings_lyrics_screen_section">Songtekstscherm</string>
-    <string name="settings_navbar_style_title">Stijl van navigatiebalk</string>
-    <string name="settings_navbar_style_subtitle">Kies een zwevende balk of een balk over de volledige breedte.</string>
     <string name="settings_navigation_bar_section">Navigatiebalk</string>
     <string name="settings_now_playing_section">Nu aan het spelen</string>
     <string name="settings_player_artwork_gradient_title">Kleurverloop van hoes in speler</string>
@@ -368,23 +350,10 @@
     <string name="settings_show_player_file_info_title">Bestandsinfo in speler tonen</string>
     <string name="settings_show_queue_history_subtitle">Toon eerder afgespeelde nummers in de wachtrij.</string>
     <string name="settings_show_queue_history_title">Wachtrijgeschiedenis tonen</string>
-    <string name="settings_show_scrollbar_subtitle">Snel door lange lijsten bewegen.</string>
-    <string name="settings_show_scrollbar_title">Schuifbalk tonen</string>
     <string name="settings_tap_bg_closes_subtitle">Tik buiten de speler om deze te sluiten.</string>
     <string name="settings_tap_bg_closes_title">Tik op achtergrond sluit speler</string>
     <string name="settings_theme_dark">Donker thema</string>
     <string name="settings_theme_light">Licht thema</string>
-    <string name="sleep_timer_cancel_timer">Timer annuleren</string>
-    <string name="sleep_timer_cd_switch_on">Inschakelen</string>
-    <string name="sleep_timer_custom_time">Aangepaste tijd</string>
-    <string name="sleep_timer_end_of_current_track">Einde van huidig nummer</string>
-    <string name="sleep_timer_n_minutes_format">%1$d minuten</string>
-    <string name="sleep_timer_play_count_label">Aantal keer afspelen: %1$s</string>
-    <plurals name="sleep_timer_play_count_n_times">
-        <item quantity="one">%d keer</item>
-        <item quantity="other">%d keer</item>
-    </plurals>
-    <string name="sleep_timer_play_count_one_time">1 keer</string>
     <string name="sleep_timer_title">Slaaptimer</string>
     <string name="sleep_timer_after_song">Na dit nummer</string>
     <string name="sleep_timer_after_songs">Na %1$d nummers</string>
@@ -401,20 +370,16 @@
     <string name="sleep_timer_start">Timer starten</string>
     <string name="sleep_timer_less">Minder</string>
     <string name="sleep_timer_more">Meer</string>
-    <string name="sleep_timer_ui_set_custom_duration">Aangepaste duur instellen</string>
-    <string name="sleep_timer_zero_minutes_format">Timer</string>
     <string name="song_info_action_add_to_queue">In wachtrij</string>
     <string name="song_info_action_play">Afspelen</string>
     <string name="song_info_action_queue_next">Hierna</string>
     <string name="song_info_album_label">Album</string>
-    <string name="song_info_artist_label">Artiest</string>
     <string name="song_info_cd_add_to_favorites">Toevoegen aan favorieten</string>
     <string name="song_info_cd_add_to_queue">Toevoegen aan wachtrij</string>
     <string name="song_info_cd_play">Nummer afspelen</string>
     <string name="song_info_cd_queue_next">Hierna afspelen in wachtrij</string>
     <string name="song_info_cd_remove_from_favorites">Verwijderen uit favorieten</string>
     <string name="song_info_cd_share_song_file">Nummerbestand delen</string>
-    <string name="song_info_duration_label">Duur</string>
     <string name="sort_display_album">Album</string>
     <string name="sort_display_album_za">Album (Z-A)</string>
     <string name="sort_display_artist">Artiest</string>
@@ -462,7 +427,6 @@
     <string name="settings_section_background">Achtergrond en koptelefoon</string>
     <string name="settings_section_downloads">Downloads</string>
     <string name="settings_section_cache">Cache</string>
-    <string name="settings_section_home_style">Stijl</string>
     <string name="settings_section_links">Links</string>
     <string name="settings_downloads_clear_title">Alle downloads verwijderen?</string>
     <string name="settings_downloads_clear_text">%1$d nummers (%2$s) worden van dit apparaat verwijderd. Je kunt ze later opnieuw downloaden.</string>
@@ -470,7 +434,6 @@
     <string name="settings_logout_confirm">Uitloggen bij Spotify?</string>
     <string name="google_disconnect_confirm">Google-account loskoppelen?</string>
     <string name="google_disconnect_action">Loskoppelen</string>
-    <string name="settings_youtube_account_refresh">YouTube Music · Tik om de bibliotheek te vernieuwen</string>
     <string name="settings_logout_spotify">Uitloggen bij Spotify</string>
     <string name="settings_app_style_title">App-stijl</string>
     <string name="settings_app_style_subtitle">Het materiaal van balken, menu\'s en kaarten.</string>

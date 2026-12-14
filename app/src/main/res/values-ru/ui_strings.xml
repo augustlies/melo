@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="album_cover_for">Обложка %1$s</string>
-    <string name="album_detail_meta_line">%1$s · %2$s</string>
     <string name="artist_picker_count_multiple">Исполнителей: %1$d</string>
     <string name="artist_picker_count_single">1 исполнитель</string>
     <string name="artist_picker_primary_label">Основной исполнитель</string>
@@ -22,7 +20,6 @@
     <string name="cast_connecting_ellipsis">Подключение…</string>
     <string name="cast_connectivity">Подключения</string>
     <string name="cast_disconnect">Отключить</string>
-    <string name="cast_local_playback">Локальное воспроизведение</string>
     <string name="cast_nearby_devices">Устройства поблизости</string>
     <string name="cast_paused">Пауза</string>
     <string name="cast_perm_body">Разрешите Melo видеть устройства поблизости и текущую сеть Wi‑Fi, чтобы синхронизировать трансляцию, Bluetooth-аудио и колонки.</string>
@@ -94,9 +91,7 @@
     <string name="common_settings">Настройки</string>
     <string name="common_shuffle">Перемешать</string>
     <string name="common_shuffle_play">Вперемешку</string>
-    <string name="common_shuffle_play_album">Слушать альбом вперемешку</string>
     <string name="common_undo">Отменить</string>
-    <string name="common_unknown_album">Неизвестный альбом</string>
     <string name="common_unknown_artist">Неизвестный исполнитель</string>
     <string name="common_unknown_track">Неизвестный трек</string>
     <string name="equalizer_action_rename">Переименовать</string>
@@ -147,7 +142,6 @@
     <string name="library_cd_create_new_playlist">Создать новый плейлист</string>
     <string name="library_cd_import_m3u_playlist">Импортировать плейлист</string>
     <string name="library_cd_locate_current_song">Найти текущую песню</string>
-    <string name="library_cd_open_settings">Настройки</string>
     <string name="library_search_open">Поиск в этом разделе</string>
     <string name="library_search_close">Закрыть поиск</string>
     <string name="library_search_hint">Поиск в разделе «%1$s»</string>
@@ -248,9 +242,7 @@
     <string name="playlist_dismissed_message">Плейлист скрыт</string>
     <string name="playlist_empty_title">Этот плейлист пуст.</string>
     <string name="queue_action_clear_queue">Очистить очередь</string>
-    <string name="queue_action_locate_current_song">Найти текущую песню</string>
     <string name="queue_cd_dismiss_song">Убрать песню</string>
-    <string name="queue_cd_more_action">Ещё действия</string>
     <string name="queue_cd_remove_from_playlist">Удалить из плейлиста</string>
     <string name="queue_cd_reorder_song">Переместить песню</string>
     <string name="queue_cd_sleep_timer_action">Таймер сна</string>
@@ -261,7 +253,6 @@
     <string name="queue_dialog_clear_queue_title">Очистить очередь</string>
     <string name="queue_empty_label">Очередь пуста.</string>
     <string name="queue_more_options_for_song">Другие параметры для %1$s</string>
-    <string name="queue_next_up_label">Далее</string>
     <string name="queue_save_as_playlist_deselect_all">Снять выделение</string>
     <string name="queue_save_as_playlist_format">Сохранить как: %1$s</string>
     <plurals name="queue_save_as_playlist_n_songs_selected">
@@ -290,15 +281,11 @@
     </plurals>
     <string name="search_action_clear_all">Очистить все</string>
     <string name="search_artist_kind">Исполнитель</string>
-    <string name="search_cd_clear_search_query">Очистить поиск</string>
     <string name="search_cd_artist_image_for_name">Фотография исполнителя %1$s</string>
     <string name="search_cd_delete_search_history_item">Удалить элемент истории поиска</string>
-    <string name="search_cd_no_results">Нет результатов</string>
     <string name="search_cd_play_artist">Включить исполнителя</string>
     <string name="search_cd_play_playlist">Включить плейлист</string>
     <string name="search_cd_playlist_art_for_name">Обложка плейлиста %1$s</string>
-    <string name="search_cd_search_history_icon">История</string>
-    <string name="search_cd_search_icon">Поиск</string>
     <string name="search_no_results_for_query">Нет результатов для «%1$s»</string>
     <string name="search_nothing_found">Ничего не найдено</string>
     <string name="search_playlist_kind">Плейлист</string>
@@ -317,10 +304,7 @@
     <string name="settings_carousel_style_subtitle">Сколько соседних обложек выглядывает по краям в плеере.</string>
     <string name="settings_category_appearance_subtitle">Значок приложения, тема, плеер, текст песни, списки и панель навигации</string>
     <string name="settings_category_appearance_title">Внешний вид</string>
-    <string name="settings_category_backup_subtitle">Резервное копирование и восстановление данных</string>
     <string name="settings_category_backup_title">Резервная копия и восстановление</string>
-    <string name="settings_category_behavior_subtitle">Язык, стартовая вкладка, жесты и тактильный отклик</string>
-    <string name="settings_category_behavior_title">Общие</string>
     <string name="settings_category_equalizer_subtitle">Звук и пресеты</string>
     <string name="settings_category_equalizer_title">Эквалайзер</string>
     <string name="settings_category_playback_subtitle">Звук, эквалайзер, очередь, фоновое воспроизведение и текст песни</string>
@@ -347,8 +331,6 @@
     <string name="settings_keep_playing_title">Продолжать воспроизведение после закрытия</string>
     <string name="settings_language_system">Как в системе</string>
     <string name="settings_lyrics_screen_section">Экран текста</string>
-    <string name="settings_navbar_style_title">Стиль панели навигации</string>
-    <string name="settings_navbar_style_subtitle">Плавающая панель или панель на всю ширину экрана.</string>
     <string name="settings_navigation_bar_section">Панель навигации</string>
     <string name="settings_now_playing_section">Сейчас играет</string>
     <string name="settings_player_artwork_gradient_title">Градиент обложки в плеере</string>
@@ -372,25 +354,10 @@
     <string name="settings_show_player_file_info_title">Сведения о файле в плеере</string>
     <string name="settings_show_queue_history_subtitle">Показывать ранее прослушанные песни в очереди.</string>
     <string name="settings_show_queue_history_title">Показывать историю очереди</string>
-    <string name="settings_show_scrollbar_subtitle">Быстрая прокрутка длинных списков.</string>
-    <string name="settings_show_scrollbar_title">Показывать полосу прокрутки</string>
     <string name="settings_tap_bg_closes_subtitle">Нажатие за пределами плеера закрывает его.</string>
     <string name="settings_tap_bg_closes_title">Закрывать плеер нажатием на фон</string>
     <string name="settings_theme_dark">Тёмная тема</string>
     <string name="settings_theme_light">Светлая тема</string>
-    <string name="sleep_timer_cancel_timer">Отменить таймер</string>
-    <string name="sleep_timer_cd_switch_on">Включить</string>
-    <string name="sleep_timer_custom_time">Своё время</string>
-    <string name="sleep_timer_end_of_current_track">Конец текущего трека</string>
-    <string name="sleep_timer_n_minutes_format">%1$d минут</string>
-    <string name="sleep_timer_play_count_label">Количество проигрываний: %1$s</string>
-    <plurals name="sleep_timer_play_count_n_times">
-        <item quantity="one">%d раз</item>
-        <item quantity="few">%d раза</item>
-        <item quantity="many">%d раз</item>
-        <item quantity="other">%d раз</item>
-    </plurals>
-    <string name="sleep_timer_play_count_one_time">1 раз</string>
     <string name="sleep_timer_title">Таймер сна</string>
     <string name="sleep_timer_after_song">После этой песни</string>
     <string name="sleep_timer_after_songs">Через %1$d песен</string>
@@ -407,20 +374,16 @@
     <string name="sleep_timer_start">Запустить таймер</string>
     <string name="sleep_timer_less">Меньше</string>
     <string name="sleep_timer_more">Больше</string>
-    <string name="sleep_timer_ui_set_custom_duration">Установить своё время</string>
-    <string name="sleep_timer_zero_minutes_format">Таймер</string>
     <string name="song_info_action_add_to_queue">Добавить в очередь</string>
     <string name="song_info_action_play">Включить</string>
     <string name="song_info_action_queue_next">Следующим</string>
     <string name="song_info_album_label">Альбом</string>
-    <string name="song_info_artist_label">Исполнитель</string>
     <string name="song_info_cd_add_to_favorites">Добавить в избранное</string>
     <string name="song_info_cd_add_to_queue">Добавить в очередь</string>
     <string name="song_info_cd_play">Включить песню</string>
     <string name="song_info_cd_queue_next">Включить следующим в очереди</string>
     <string name="song_info_cd_remove_from_favorites">Удалить из избранного</string>
     <string name="song_info_cd_share_song_file">Поделиться файлом песни</string>
-    <string name="song_info_duration_label">Длительность</string>
     <string name="sort_display_album">Альбом</string>
     <string name="sort_display_album_za">Альбом (Я–А)</string>
     <string name="sort_display_artist">Исполнитель</string>
@@ -468,7 +431,6 @@
     <string name="settings_section_background">Фоновый режим и наушники</string>
     <string name="settings_section_downloads">Загрузки</string>
     <string name="settings_section_cache">Кэш</string>
-    <string name="settings_section_home_style">Стиль</string>
     <string name="settings_section_links">Ссылки</string>
     <string name="settings_downloads_clear_title">Удалить все загрузки?</string>
     <string name="settings_downloads_clear_text">С этого устройства будет удалено %1$d треков (%2$s). Вы сможете скачать их снова позже.</string>
@@ -476,7 +438,6 @@
     <string name="settings_logout_confirm">Выйти из Spotify?</string>
     <string name="google_disconnect_confirm">Отключить аккаунт Google?</string>
     <string name="google_disconnect_action">Отключить</string>
-    <string name="settings_youtube_account_refresh">YouTube Music · Нажмите, чтобы обновить медиатеку</string>
     <string name="settings_logout_spotify">Выйти из Spotify</string>
     <string name="settings_app_style_title">Стиль приложения</string>
     <string name="settings_app_style_subtitle">Материал панелей, меню и карточек.</string>

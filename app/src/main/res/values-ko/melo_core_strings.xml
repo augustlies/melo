@@ -9,10 +9,7 @@
     <string name="local_permission_action">허용</string>
     <string name="local_empty">이 기기에서 오디오 파일을 찾을 수 없습니다.</string>
     <string name="badge_local">멀티 서비스</string>
-    <string name="playlist_new">새 멀티 서비스 플레이리스트</string>
     <string name="playlist_name">플레이리스트 이름</string>
-    <string name="playlist_create">만들기</string>
-    <string name="playlist_rename">이름 바꾸기</string>
     <string name="playlist_delete">플레이리스트 삭제</string>
     <string name="playlist_delete_confirm">이 기기에서 \"%1$s\"을(를) 삭제할까요?</string>
     <string name="playlist_add_to">플레이리스트에 추가</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">미리보기 없음</string>
     <string name="settings_carousel_one">한쪽</string>
     <string name="settings_carousel_two">양쪽</string>
-    <string name="settings_navbar_floating">플로팅</string>
-    <string name="settings_navbar_full">전체 너비</string>
     <string name="settings_quality_lists_title">목록에 음질 표시</string>
     <string name="settings_quality_lists_subtitle">음질 정보를 알 수 있는 트랙 옆에 무손실 등의 형식을 표시합니다.</string>
     <string name="settings_lyrics_sources_section">가사 소스</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">다운로드 제거</string>
     <string name="download_started">다운로드 시작됨</string>
     <string name="download_failed">\"%1$s\"을(를) 다운로드할 수 없습니다.</string>
-    <string name="cast_local_only">Google Cast는 로컬 파일만 수신하므로 이 트랙은 휴대전화에서 유지됩니다.</string>
     <string name="lib_unavailable">라이브러리를 사용할 수 없습니다.</string>
     <string name="view_section">보기</string>
     <string name="view_as_list">목록으로 표시</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">내 앨범</string>
     <string name="home_artists">내 아티스트</string>
     <string name="home_for_you_title">회원님을 위한 추천</string>
-    <string name="home_for_you_description">재생 기록에 따라 구성된 맞춤 믹스, 최신 발매작, 분위기 및 스테이션.</string>
-    <string name="home_speed_dial_title">스피드 다이얼</string>
     <string name="home_category_empty">이 카테고리에 대한 추천이 아직 없습니다.</string>
     <string name="home_speed_dial_page">%1$d / %2$d 페이지</string>
     <string name="home_speed_dial_lucky">아무 곡이나 재생</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">연결됨</string>
     <string name="home_account_not_connected">연결되지 않음</string>
     <string name="home_speed_dial_history_description">최근 재생함.</string>
-    <string name="home_dial_page">%1$d / %2$d</string>
     <string name="home_personalized_feed_title">내 YouTube Music 피드</string>
     <string name="home_dial_customize">스피드 다이얼 사용자 지정</string>
     <string name="home_dial_speed_dial">스피드 다이얼 표시</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">페이지당 행 수</string>
-    <string name="home_dial_rows_value">%1$d행</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">타일 제목 표시</string>
     <string name="home_dial_pin_icon">고정 배지 표시</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">뒤로</string>
     <string name="home_recent_feed_title">최근 재생</string>
     <string name="home_recent_feed_open_all">감상 기록 열기</string>
-    <string name="home_spotify_mix_tag">맞춤 선곡</string>
     <string name="home_new_music_tag">최신 음악</string>
-    <string name="home_radio_eyebrow">감상 기록 기반</string>
     <string name="home_new_release_tag">자주 듣는 아티스트의 신곡</string>
-    <string name="home_youtube_mix_tag">YouTube Music 믹스</string>
-    <string name="home_youtube_radio_tag">YouTube Music 라디오</string>
-    <string name="home_artist_radio_tag">관련 아티스트 라디오</string>
     <string name="home_find_your_mood">분위기 찾기</string>
-    <string name="home_find_your_mood_description">YouTube Music의 분위기 선반에서 믹스를 재생합니다.</string>
     <string name="home_mood_energy">에너지</string>
     <string name="home_mood_relax">휴식</string>
     <string name="home_mood_feeling_blue">우울할 때</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">모두 보기</string>
     <string name="home_close_moods">닫기</string>
     <string name="home_mood_offline">분위기 믹스를 재생하려면 인터넷에 연결하세요.</string>
-    <string name="home_radio_title">%1$s 기반 추천</string>
-    <string name="home_radio_from">제작: %1$s</string>
     <string name="code_prompt">Spotify 인증 코드</string>
     <string name="code_label">Spotify 코드</string>
     <string name="code_confirm">코드 확인</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">역순</string>
     <string name="offline_mode_title">오프라인 모드</string>
     <string name="offline_mode_description">이 기기에서 음악을 재생하고 Melo 네트워크 연결을 일시 중지합니다.</string>
-    <string name="audio_cache_entire_queue">전체 대기열 미리 불러오기</string>
-    <string name="audio_cache_entire_queue_description">캐시 크기 제한 내에서 전체 트랙을 유지합니다. 다운로드는 캐시 정리에서 보호됩니다.</string>
     <string name="audio_cache_mobile">모바일 데이터에서 미리 불러오기</string>
     <string name="audio_cache_mobile_description">데이터 요금이 부과되는 연결에서도 전체 트랙을 허용합니다. 끄면 현재 트랙만 끝까지 불러옵니다.</string>
     <string name="spotify_playlist_edit">Spotify 플레이리스트 편집</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">이 링크는 YouTube, YouTube Music 또는 Spotify 플레이리스트가 아닙니다.</string>
     <string name="spotify_link_unavailable">Melo에서 이 Spotify 링크를 열 수 없습니다.</string>
     <string name="share_spotify_link">Melo에서 Spotify 링크 열기</string>
-    <string name="settings_link_handling_section">링크 처리</string>
     <string name="settings_spotify_links_title">Spotify 링크</string>
     <string name="settings_spotify_links_subtitle">다른 앱에서 탭한 Spotify 링크를 Melo에서 열지 관리합니다.</string>
     <string name="import_default_name">가져온 플레이리스트</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Spotify 플레이리스트</string>
     <string name="home_local_files">이 기기의 파일</string>
     <string name="settings_home_title">홈</string>
-    <string name="settings_home_subtitle">선반, 순서, 레이아웃 및 크기</string>
     <string name="shelf_move_up">위로 이동</string>
     <string name="shelf_move_down">아래로 이동</string>
     <string name="shelf_reset">기본 홈 복원</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">트랙을 드래그하여 순서를 변경하세요.</string>
     <string name="playlist_reorder_done">완료</string>
     <string name="settings_pages_title">앨범 및 플레이리스트 페이지</string>
-    <string name="settings_pages_subtitle">표시되는 버튼과 순서</string>
     <string name="settings_pages_description">켜진 버튼은 페이지에 이 순서대로 표시됩니다. 나머지는 ⋮ 메뉴에 들어갑니다. 버튼은 해당하는 경우에만 나타납니다.</string>
     <string name="settings_pages_tint_title">커버 색상</string>
     <string name="settings_pages_tint_subtitle">앨범, 플레이리스트 및 아티스트 페이지를 커버 색상으로 물들입니다</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">정사각형 카드 대신 플레이어 가장자리까지 커버를 채웁니다</string>
     <string name="settings_album_cover_mix_title">앨범 커버 믹스</string>
     <string name="settings_album_cover_mix_subtitle">트랙이 바뀔 때 다음 커버를 이전 커버와 자연스럽게 섞어 줍니다</string>
-    <string name="settings_full_screen_detail_cover_title">전체 화면 앨범 및 플레이리스트 커버</string>
-    <string name="settings_full_screen_detail_cover_subtitle">잘린 배너 대신 페이지 전체에 걸쳐 커버를 보여 줍니다</string>
     <string name="settings_pages_album">앨범 및 아티스트</string>
     <string name="settings_pages_playlist">플레이리스트</string>
     <string name="settings_pages_in_bar">페이지에 표시</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">플레이리스트에서 제거(편집 가능한 플레이리스트만)</string>
     <string name="settings_quality_wifi_title">Wi-Fi 사용 시</string>
     <string name="settings_quality_mobile_title">모바일 데이터 사용 시</string>
-    <string name="settings_quality_download_title">다운로드 음질</string>
     <string name="settings_quality_description">저음질은 약 50 kbit/s, 일반은 최대 128 kbit/s를 사용합니다. 고음질은 사용 가능한 최상위 스트림을 재생합니다. 무손실은 애드온에서 무손실 복사본을 찾으면 전환하고, 없으면 고음질처럼 재생합니다.</string>
-    <string name="settings_quality_download_description">새 다운로드에 적용됩니다. 기기에 이미 저장된 트랙은 저장된 파일로 재생됩니다.</string>
-    <string name="audio_quality_auto">자동</string>
     <string name="audio_quality_normal">일반</string>
-    <string name="audio_quality_very_high">매우 높음(최대 AAC 256 kbit/s)</string>
     <string name="history_title">감상 기록</string>
     <string name="history_today">오늘</string>
     <string name="history_yesterday">어제</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">계정</string>
     <string name="google_connect_title">Google 계정 연결</string>
     <string name="google_connect_subtitle">계정과 동기화된 내 YouTube Music 플레이리스트를 Melo에서 봅니다.</string>
-    <string name="google_connected_subtitle">Google 계정</string>
     <string name="google_disconnect_title">Google 계정 연결 해제</string>
     <string name="google_disconnect_subtitle">이 기기에서 세션을 제거합니다. 플레이리스트는 YouTube Music에 그대로 유지됩니다.</string>
     <string name="google_signin_title">Google 계정</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">앨범</string>
     <string name="search_history_kind_artist">아티스트</string>
     <string name="search_history_kind_playlist">플레이리스트</string>
-    <string name="search_local_section">이 기기에서</string>
     <string name="artist_monthly_listeners">월간 청취자 %1$s명</string>
     <string name="artist_popular">인기</string>
     <string name="artist_popular_releases">인기 발매작</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">참여 앨범</string>
     <string name="artist_about">소개</string>
     <string name="artist_world_rank">전 세계 #%1$d</string>
-    <string name="artist_show_all">모두 보기(%1$d)</string>
     <string name="artist_show_less">간략히 보기</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="other">YouTube Music에서 거부하여 %1$d곡을 추가하지 못했습니다.</item>
@@ -487,7 +455,6 @@
     <string name="settings_search_sources_subtitle">결과 위에 소스 바로가기 줄을 표시합니다. 헤더의 소스 아이콘을 탭하면 소스가 순환됩니다.</string>
     <string name="search_source_picker_cd">현재 검색 중: %1$s. 탭하여 소스를 전환하세요.</string>
     <string name="settings_privacy_title">개인정보 보호</string>
-    <string name="settings_privacy_subtitle">익명 재생 통계</string>
     <string name="settings_discord_title">Melo Discord 참여하기</string>
     <string name="settings_discord_subtitle">커뮤니티와 소통하고 릴리스 소식을 받아보세요.</string>
     <string name="settings_analytics_title">사용 통계 공유</string>

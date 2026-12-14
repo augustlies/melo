@@ -9,10 +9,7 @@
     <string name="local_permission_action">許可</string>
     <string name="local_empty">このデバイスにオーディオファイルが見つかりません。</string>
     <string name="badge_local">マルチサービス</string>
-    <string name="playlist_new">新しいマルチサービスプレイリスト</string>
     <string name="playlist_name">プレイリスト名</string>
-    <string name="playlist_create">作成</string>
-    <string name="playlist_rename">名前を変更</string>
     <string name="playlist_delete">プレイリストを削除</string>
     <string name="playlist_delete_confirm">「%1$s」をこのデバイスから削除しますか？</string>
     <string name="playlist_add_to">プレイリストに追加</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">プレビューなし</string>
     <string name="settings_carousel_one">片側</string>
     <string name="settings_carousel_two">両側</string>
-    <string name="settings_navbar_floating">フローティング</string>
-    <string name="settings_navbar_full">全幅</string>
     <string name="settings_quality_lists_title">リストに音質を表示</string>
     <string name="settings_quality_lists_subtitle">音質がわかっているトラックの横にロスレスなどの形式を表示します。</string>
     <string name="settings_lyrics_sources_section">歌詞ソース</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">ダウンロードを削除</string>
     <string name="download_started">ダウンロードを開始しました</string>
     <string name="download_failed">「%1$s」をダウンロードできませんでした。</string>
-    <string name="cast_local_only">Google Castが受信できるのはローカルファイルのみです。このトラックはスマートフォン上で再生されます。</string>
     <string name="lib_unavailable">ライブラリを利用できません。</string>
     <string name="view_section">表示</string>
     <string name="view_as_list">リストで表示</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">あなたのアルバム</string>
     <string name="home_artists">あなたのアーティスト</string>
     <string name="home_for_you_title">あなたへのおすすめ</string>
-    <string name="home_for_you_description">再生履歴に基づいたパーソナルミックス、新曲、ムード、ステーション。</string>
-    <string name="home_speed_dial_title">スピードダイヤル</string>
     <string name="home_category_empty">このカテゴリのおすすめはまだありません。</string>
     <string name="home_speed_dial_page">%1$d / %2$d ページ</string>
     <string name="home_speed_dial_lucky">おまかせ再生</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">接続済み</string>
     <string name="home_account_not_connected">未接続</string>
     <string name="home_speed_dial_history_description">最近の再生。</string>
-    <string name="home_dial_page">%1$d / %2$d</string>
     <string name="home_personalized_feed_title">あなたのYouTube Musicフィード</string>
     <string name="home_dial_customize">スピードダイヤルをカスタマイズ</string>
     <string name="home_dial_speed_dial">スピードダイヤルを表示</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">1ページあたりの行数</string>
-    <string name="home_dial_rows_value">%1$d行</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">タイルタイトルを表示</string>
     <string name="home_dial_pin_icon">ピンバッジを表示</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">戻る</string>
     <string name="home_recent_feed_title">最近の再生</string>
     <string name="home_recent_feed_open_all">再生履歴を開く</string>
-    <string name="home_spotify_mix_tag">あなたへのおすすめ</string>
     <string name="home_new_music_tag">新曲</string>
-    <string name="home_radio_eyebrow">再生履歴に基づくおすすめ</string>
     <string name="home_new_release_tag">よく聴くアーティストの新譜</string>
-    <string name="home_youtube_mix_tag">YouTube Music ミックス</string>
-    <string name="home_youtube_radio_tag">YouTube Music ラジオ</string>
-    <string name="home_artist_radio_tag">関連アーティストラジオ</string>
     <string name="home_find_your_mood">ムードを選ぶ</string>
-    <string name="home_find_your_mood_description">YouTube Musicのムードシェルフからミックスを再生します。</string>
     <string name="home_mood_energy">エナジー</string>
     <string name="home_mood_relax">リラックス</string>
     <string name="home_mood_feeling_blue">ブルーな気分</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">すべて表示</string>
     <string name="home_close_moods">閉じる</string>
     <string name="home_mood_offline">ムードミックスを再生するにはインターネットに接続してください。</string>
-    <string name="home_radio_title">%1$s に着想を得たミックス</string>
-    <string name="home_radio_from">作成: %1$s</string>
     <string name="code_prompt">Spotify確認コード</string>
     <string name="code_label">Spotifyコード</string>
     <string name="code_confirm">コードを確認</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">逆順</string>
     <string name="offline_mode_title">オフラインモード</string>
     <string name="offline_mode_description">このデバイス上の音楽を再生し、Meloのネットワーク接続を一時停止します。</string>
-    <string name="audio_cache_entire_queue">キュー全体を先読み</string>
-    <string name="audio_cache_entire_queue_description">キャッシュサイズ上限内で完全なトラックを保持します。ダウンロードはキャッシュ削除の対象外です。</string>
     <string name="audio_cache_mobile">モバイルデータで先読み</string>
     <string name="audio_cache_mobile_description">従量制接続でも完全なトラックの取得を許可します。オフの場合、現在のトラックのみ最後まで取得されます。</string>
     <string name="spotify_playlist_edit">Spotifyプレイリストを編集</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">このリンクはYouTube、YouTube Music、またはSpotifyのプレイリストではありません。</string>
     <string name="spotify_link_unavailable">MeloはこのSpotifyリンクを開けませんでした。</string>
     <string name="share_spotify_link">MeloでSpotifyリンクを開く</string>
-    <string name="settings_link_handling_section">リンクの処理</string>
     <string name="settings_spotify_links_title">Spotifyリンク</string>
     <string name="settings_spotify_links_subtitle">他のアプリでタップしたSpotifyリンクをMeloで開くかどうかを管理します。</string>
     <string name="import_default_name">インポートされたプレイリスト</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Spotifyプレイリスト</string>
     <string name="home_local_files">このデバイスのファイル</string>
     <string name="settings_home_title">ホーム</string>
-    <string name="settings_home_subtitle">シェルフ、順序、レイアウト、サイズ</string>
     <string name="shelf_move_up">上へ移動</string>
     <string name="shelf_move_down">下へ移動</string>
     <string name="shelf_reset">デフォルトのホームに戻す</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">トラックをドラッグして並べ替えます。</string>
     <string name="playlist_reorder_done">完了</string>
     <string name="settings_pages_title">アルバムとプレイリストのページ</string>
-    <string name="settings_pages_subtitle">表示するボタンとその順序</string>
     <string name="settings_pages_description">オンにしたボタンがこの順序でページに表示されます。それ以外は ⋮ メニューに入ります。ボタンは該当する場合にのみ表示されます。</string>
     <string name="settings_pages_tint_title">カバーカラー</string>
     <string name="settings_pages_tint_subtitle">アルバム、プレイリスト、アーティストのページをカバーの色で彩ります</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">正方形のカードではなく、プレーヤーの端までカバーを広げます</string>
     <string name="settings_album_cover_mix_title">アルバムカバーミックス</string>
     <string name="settings_album_cover_mix_subtitle">トラックが変わるときに前のカバーと次のカバーを滑らかにブレンドします</string>
-    <string name="settings_full_screen_detail_cover_title">全画面アルバム/プレイリストカバー</string>
-    <string name="settings_full_screen_detail_cover_subtitle">切り抜かれたバナーではなく、ページ全体にカバーを表示します</string>
     <string name="settings_pages_album">アルバムとアーティスト</string>
     <string name="settings_pages_playlist">プレイリスト</string>
     <string name="settings_pages_in_bar">ページ上に表示</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">プレイリストから削除（編集可能なプレイリストのみ）</string>
     <string name="settings_quality_wifi_title">Wi-Fi接続時</string>
     <string name="settings_quality_mobile_title">モバイルデータ通信時</string>
-    <string name="settings_quality_download_title">ダウンロード音質</string>
     <string name="settings_quality_description">「低」は約50 kbit/s、「標準」は最大128 kbit/sを使用します。「高」は利用可能な最高ストリームを再生します。「ロスレス」はアドオンでロスレス音源が見つかった場合に切り替え、見つからない場合は「高」と同様に再生します。</string>
-    <string name="settings_quality_download_description">新しいダウンロードに適用されます。すでにデバイスに保存されているトラックは保存済みデータから再生されます。</string>
-    <string name="audio_quality_auto">自動</string>
     <string name="audio_quality_normal">標準</string>
-    <string name="audio_quality_very_high">最高音質（最大 AAC 256 kbit/s）</string>
     <string name="history_title">再生履歴</string>
     <string name="history_today">今日</string>
     <string name="history_yesterday">昨日</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">アカウント</string>
     <string name="google_connect_title">Googleアカウントを接続</string>
     <string name="google_connect_subtitle">アカウントと同期されたYouTube MusicのプレイリストをMeloに表示します。</string>
-    <string name="google_connected_subtitle">Googleアカウント</string>
     <string name="google_disconnect_title">Googleアカウントの接続を解除</string>
     <string name="google_disconnect_subtitle">このデバイスからセッションを削除します。プレイリストはYouTube Musicに残ります。</string>
     <string name="google_signin_title">Googleアカウント</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">アルバム</string>
     <string name="search_history_kind_artist">アーティスト</string>
     <string name="search_history_kind_playlist">プレイリスト</string>
-    <string name="search_local_section">このデバイス内</string>
     <string name="artist_monthly_listeners">月間リスナー %1$s人</string>
     <string name="artist_popular">人気</string>
     <string name="artist_popular_releases">人気リリース</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">参加作品</string>
     <string name="artist_about">概要</string>
     <string name="artist_world_rank">世界 #%1$d</string>
-    <string name="artist_show_all">すべて表示（%1$d）</string>
     <string name="artist_show_less">一部を隠す</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="other">YouTube Musicに拒否されたため、%1$d曲を追加できませんでした。</item>
@@ -487,7 +455,6 @@
     <string name="settings_search_sources_subtitle">検索結果の上にソースショートカット行を表示します。ヘッダーのソースアイコンをタップするとソースが切り替わります。</string>
     <string name="search_source_picker_cd">現在の検索対象: %1$s。タップしてソースを切り替えます。</string>
     <string name="settings_privacy_title">プライバシー</string>
-    <string name="settings_privacy_subtitle">匿名の再生統計</string>
     <string name="settings_discord_title">MeloのDiscordに参加</string>
     <string name="settings_discord_subtitle">コミュニティと交流し、リリース情報を受け取ります。</string>
     <string name="settings_analytics_title">利用状況分析を共有</string>

@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="melo_home_eyebrow">ध्वनि चालू। दुनिया बंद।</string>
-    <string name="melo_home_title">आपका संगीत।\nऔर कुछ नहीं।</string>
-    <string name="melo_home_subtitle">थोड़ा कम शोर। ढेर सारा संगीत।</string>
     <string name="melo_discover">संगीत खोजें</string>
     <string name="melo_intro">सुनने के लिए बना।</string>
     <string name="melo_intro_sources">Spotify. YouTube Music. आपकी फ़ाइलें।\nसब एक शांत जगह पर।</string>
-    <string name="melo_edition">MELO / सरल संगीत</string>
     <string name="melo_updates_unavailable">इस बिल्ड के लिए Melo अपडेट कॉन्फ़िगर नहीं हैं।</string>
     <string name="melo_previous">पिछला ट्रैक</string>
     <string name="melo_next">अगला ट्रैक</string>
     <string name="melo_pause">रोकें</string>
     <string name="melo_player_description">Melo प्लेयर: %1$s</string>
     <string name="melo_home_compact_title">अभी सुनें</string>
-    <string name="melo_cover_of">%1$s का कवर</string>
-    <string name="melo_connecting">डिवाइस से कनेक्ट हो रहा है…</string>
     <string name="melo_preparing">प्लेबैक तैयार हो रहा है…</string>
-    <string name="melo_loading_audio">ऑडियो लोड हो रहा है…</string>
-    <string name="melo_audio_details">ऑडियो विवरण</string>
     <string name="melo_loading_library">आपका संगीत लोड हो रहा है…</string>
     <string name="melo_library_error_title">आपका संगीत रीफ़्रेश नहीं हो सका</string>
     <string name="melo_retry">पुनः प्रयास करें</string>

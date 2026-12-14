@@ -9,10 +9,7 @@
     <string name="local_permission_action">অনুমতি দিন</string>
     <string name="local_empty">এই ডিভাইসে কোনো অডিও ফাইল পাওয়া যায়নি।</string>
     <string name="badge_local">মাল্টি-সার্ভিস</string>
-    <string name="playlist_new">নতুন মাল্টি-সার্ভিস প্লেলিস্ট</string>
     <string name="playlist_name">প্লেলিস্টের নাম</string>
-    <string name="playlist_create">তৈরি করুন</string>
-    <string name="playlist_rename">নাম পরিবর্তন করুন</string>
     <string name="playlist_delete">প্লেলিস্ট মুছুন</string>
     <string name="playlist_delete_confirm">এই ডিভাইস থেকে “%1$s” মুছে ফেলবেন?</string>
     <string name="playlist_add_to">প্লেলিস্টে যোগ করুন</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">প্রিভিউ নেই</string>
     <string name="settings_carousel_one">এক পাশে</string>
     <string name="settings_carousel_two">দুই পাশে</string>
-    <string name="settings_navbar_floating">ভাসমান</string>
-    <string name="settings_navbar_full">সম্পূর্ণ প্রস্থ</string>
     <string name="settings_quality_lists_title">তালিকায় গুণমান</string>
     <string name="settings_quality_lists_subtitle">যেসব ট্র্যাকের গুণমান জানা আছে সেগুলোর পাশে ফরম্যাট (যেমন লসলেস) দেখান।</string>
     <string name="settings_lyrics_sources_section">গানের কথার উৎস</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">ডাউনলোড সরান</string>
     <string name="download_started">ডাউনলোড শুরু হয়েছে</string>
     <string name="download_failed">“%1$s” ডাউনলোড করা যায়নি।</string>
-    <string name="cast_local_only">Google Cast শুধুমাত্র স্থানীয় ফাইল গ্রহণ করে: এই ট্র্যাকটি ফোনেই থাকে।</string>
     <string name="lib_unavailable">লাইব্রেরি উপলব্ধ নয়।</string>
     <string name="view_section">দৃশ্য</string>
     <string name="view_as_list">তালিকা হিসেবে দেখান</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">আপনার অ্যালবাম</string>
     <string name="home_artists">আপনার শিল্পী</string>
     <string name="home_for_you_title">আপনার জন্য সেরা বাছাই</string>
-    <string name="home_for_you_description">আপনি যা শোনেন তার উপর ভিত্তি করে ব্যক্তিগত মিক্স, নতুন রিলিজ, মুড ও স্টেশন।</string>
-    <string name="home_speed_dial_title">স্পিড ডায়াল</string>
     <string name="home_category_empty">এই বিভাগের জন্য এখনো কোনো সুপারিশ নেই।</string>
     <string name="home_speed_dial_page">পৃষ্ঠা %1$d / %2$d</string>
     <string name="home_speed_dial_lucky">ভাগ্য পরীক্ষা করুন</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">সংযুক্ত</string>
     <string name="home_account_not_connected">সংযুক্ত নয়</string>
     <string name="home_speed_dial_history_description">সম্প্রতি শোনা।</string>
-    <string name="home_dial_page">%1$d / %2$d</string>
     <string name="home_personalized_feed_title">আপনার YouTube Music ফিড</string>
     <string name="home_dial_customize">স্পিড ডায়াল কাস্টমাইজ করুন</string>
     <string name="home_dial_speed_dial">স্পিড ডায়াল দেখান</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">প্রতি পৃষ্ঠায় সারি</string>
-    <string name="home_dial_rows_value">%1$dটি সারি</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">টাইলের শিরোনাম দেখান</string>
     <string name="home_dial_pin_icon">পিন ব্যাজ দেখান</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">পিছনে</string>
     <string name="home_recent_feed_title">সম্প্রতি শোনা</string>
     <string name="home_recent_feed_open_all">শোনার ইতিহাস খুলুন</string>
-    <string name="home_spotify_mix_tag">আপনার জন্য তৈরি</string>
     <string name="home_new_music_tag">নতুন সংগীত</string>
-    <string name="home_radio_eyebrow">আপনার শোনার উপর ভিত্তি করে</string>
     <string name="home_new_release_tag">আপনার শোনা এক শিল্পীর নতুন রিলিজ</string>
-    <string name="home_youtube_mix_tag">YouTube Music মিক্স</string>
-    <string name="home_youtube_radio_tag">YouTube Music রেডিও</string>
-    <string name="home_artist_radio_tag">সংশ্লিষ্ট শিল্পী রেডিও</string>
     <string name="home_find_your_mood">আপনার মুড খুঁজুন</string>
-    <string name="home_find_your_mood_description">YouTube Music-এর মুড শেলফ থেকে একটি মিক্স চালান।</string>
     <string name="home_mood_energy">উদ্যম</string>
     <string name="home_mood_relax">স্বস্তি</string>
     <string name="home_mood_feeling_blue">মন খারাপ</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">সব দেখান</string>
     <string name="home_close_moods">বন্ধ করুন</string>
     <string name="home_mood_offline">মুড মিক্স চালাতে ইন্টারনেটে সংযুক্ত হন।</string>
-    <string name="home_radio_title">%1$s থেকে অনুপ্রাণিত</string>
-    <string name="home_radio_from">%1$s দ্বারা</string>
     <string name="code_prompt">Spotify যাচাইকরণ কোড</string>
     <string name="code_label">Spotify কোড</string>
     <string name="code_confirm">কোড নিশ্চিত করুন</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">বিপরীত ক্রম</string>
     <string name="offline_mode_title">অফলাইন মোড</string>
     <string name="offline_mode_description">এই ডিভাইসে সংগীত চালান এবং Melo নেটওয়ার্ক সংযোগ স্থগিত রাখুন।</string>
-    <string name="audio_cache_entire_queue">সম্পূর্ণ সারি প্রিলোড করুন</string>
-    <string name="audio_cache_entire_queue_description">ক্যাশের আকার সীমার মধ্যে সম্পূর্ণ ট্র্যাক রাখুন। ডাউনলোডগুলো ক্যাশ পরিষ্কার থেকে সুরক্ষিত থাকে।</string>
     <string name="audio_cache_mobile">মোবাইল ডেটায় প্রিলোড করুন</string>
     <string name="audio_cache_mobile_description">মিটারড সংযোগে সম্পূর্ণ ট্র্যাকের অনুমতি দিন। বন্ধ থাকলে শুধুমাত্র বর্তমান ট্র্যাকটি সম্পূর্ণ হয়।</string>
     <string name="spotify_playlist_edit">Spotify প্লেলিস্ট সম্পাদনা করুন</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">এই লিঙ্কটি কোনো YouTube, YouTube Music বা Spotify প্লেলিস্ট নয়।</string>
     <string name="spotify_link_unavailable">Melo এই Spotify লিঙ্কটি খুলতে পারেনি।</string>
     <string name="share_spotify_link">Melo-তে Spotify লিঙ্ক খুলুন</string>
-    <string name="settings_link_handling_section">লিঙ্ক পরিচালনা</string>
     <string name="settings_spotify_links_title">Spotify লিঙ্ক</string>
     <string name="settings_spotify_links_subtitle">অন্য অ্যাপে ট্যাপ করা Spotify লিঙ্ক Melo-তে খুলবে কি না তা পরিচালনা করুন।</string>
     <string name="import_default_name">ইম্পোর্ট করা প্লেলিস্ট</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Spotify প্লেলিস্ট</string>
     <string name="home_local_files">এই ডিভাইসের ফাইল</string>
     <string name="settings_home_title">হোম</string>
-    <string name="settings_home_subtitle">শেলফ, ক্রম, বিন্যাস ও আকার</string>
     <string name="shelf_move_up">উপরে তুলুন</string>
     <string name="shelf_move_down">নিচে নামান</string>
     <string name="shelf_reset">ডিফল্ট হোম পুনরুদ্ধার করুন</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">ট্র্যাকগুলোর ক্রম পরিবর্তন করতে টেনে আনুন।</string>
     <string name="playlist_reorder_done">সম্পন্ন</string>
     <string name="settings_pages_title">অ্যালবাম ও প্লেলিস্ট পৃষ্ঠা</string>
-    <string name="settings_pages_subtitle">প্রদর্শিত বোতাম এবং তাদের ক্রম</string>
     <string name="settings_pages_description">চালু করা বোতামগুলো এই ক্রমে পৃষ্ঠায় দেখা যায়। বাকিগুলো ⋮ মেনুতে থাকে। কোনো বোতাম কেবল প্রযোজ্য স্থানেই দেখা যায়।</string>
     <string name="settings_pages_tint_title">কভারের রঙ</string>
     <string name="settings_pages_tint_subtitle">অ্যালবাম, প্লেলিস্ট এবং শিল্পী পৃষ্ঠাগুলোকে তাদের কভারের রঙে রাঙান</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">বর্গাকার কার্ডের পরিবর্তে প্লেয়ারের প্রান্ত পর্যন্ত কভার প্রসারিত করে</string>
     <string name="settings_album_cover_mix_title">অ্যালবাম কভার মিক্স</string>
     <string name="settings_album_cover_mix_subtitle">ট্র্যাক পরিবর্তনের সময় আগের কভারের সাথে পরবর্তী কভার মিশিয়ে দেয়</string>
-    <string name="settings_full_screen_detail_cover_title">পূর্ণ-স্ক্রিন অ্যালবাম ও প্লেলিস্ট কভার</string>
-    <string name="settings_full_screen_detail_cover_subtitle">ক্রপ করা ব্যানারের পরিবর্তে পৃষ্ঠাজুড়ে সম্পূর্ণ কভার দেখায়</string>
     <string name="settings_pages_album">অ্যালবাম ও শিল্পী</string>
     <string name="settings_pages_playlist">প্লেলিস্ট</string>
     <string name="settings_pages_in_bar">পৃষ্ঠায়</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">প্লেলিস্ট থেকে সরান (শুধুমাত্র সম্পাদনাযোগ্য প্লেলিস্ট)</string>
     <string name="settings_quality_wifi_title">Wi-Fi-এ</string>
     <string name="settings_quality_mobile_title">মোবাইল ডেটায়</string>
-    <string name="settings_quality_download_title">ডাউনলোড গুণমান</string>
     <string name="settings_quality_description">নিম্ন প্রায় 50 kbit/s এবং সাধারণ সর্বোচ্চ 128 kbit/s ব্যবহার করে। উচ্চ উপলব্ধ সেরা স্ট্রিম চালায়। লসলেস পাওয়া গেলে অ্যাড-অনের লসলেস কপিতেও স্যুইচ করে, অন্যথায় উচ্চের মতো চলে।</string>
-    <string name="settings_quality_download_description">নতুন ডাউনলোডের ক্ষেত্রে প্রযোজ্য। ডিভাইসে আগে থেকে থাকা ট্র্যাক তার সংরক্ষিত কপি থেকে চলে।</string>
-    <string name="audio_quality_auto">স্বয়ংক্রিয়</string>
     <string name="audio_quality_normal">সাধারণ</string>
-    <string name="audio_quality_very_high">অত্যন্ত উচ্চ (সর্বোচ্চ AAC 256 kbit/s)</string>
     <string name="history_title">শোনার ইতিহাস</string>
     <string name="history_today">আজ</string>
     <string name="history_yesterday">গতকাল</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">অ্যাকাউন্টসমূহ</string>
     <string name="google_connect_title">Google অ্যাকাউন্ট সংযুক্ত করুন</string>
     <string name="google_connect_subtitle">অ্যাকাউন্টের সাথে সিঙ্ক করা Melo-তে আপনার YouTube Music প্লেলিস্ট।</string>
-    <string name="google_connected_subtitle">Google অ্যাকাউন্ট</string>
     <string name="google_disconnect_title">Google অ্যাকাউন্ট সংযোগ বিচ্ছিন্ন করুন</string>
     <string name="google_disconnect_subtitle">এই ডিভাইস থেকে সেশন সরিয়ে দেয়। আপনার প্লেলিস্ট YouTube Music-এ থেকে যায়।</string>
     <string name="google_signin_title">Google অ্যাকাউন্ট</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">অ্যালবাম</string>
     <string name="search_history_kind_artist">শিল্পী</string>
     <string name="search_history_kind_playlist">প্লেলিস্ট</string>
-    <string name="search_local_section">এই ডিভাইসে</string>
     <string name="artist_monthly_listeners">মাসিক %1$s শ্রোতা</string>
     <string name="artist_popular">জনপ্রিয়</string>
     <string name="artist_popular_releases">জনপ্রিয় রিলিজ</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">অংশগ্রহণ</string>
     <string name="artist_about">পরিচিতি</string>
     <string name="artist_world_rank">বিশ্বে #%1$d</string>
-    <string name="artist_show_all">সব দেখান (%1$d)</string>
     <string name="artist_show_less">কম দেখান</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$dটি ট্র্যাক যোগ করা যায়নি: YouTube Music এটি প্রত্যাখ্যান করেছে।</item>
@@ -488,7 +456,6 @@
     <string name="settings_search_sources_subtitle">ফলাফলের উপরে উৎস শর্টকাট সারি দেখান। উৎস বদলাতে হেডারের উৎস আইকনে ট্যাপ করুন।</string>
     <string name="search_source_picker_cd">বর্তমানে খোঁজা হচ্ছে: %1$s। উৎস বদলাতে ট্যাপ করুন।</string>
     <string name="settings_privacy_title">গোপনীয়তা</string>
-    <string name="settings_privacy_subtitle">বেনামী প্লেব্যাক পরিসংখ্যান</string>
     <string name="settings_discord_title">Melo Discord-এ যোগ দিন</string>
     <string name="settings_discord_subtitle">কমিউনিটির সাথে কথা বলুন এবং রিলিজ আপডেট পান।</string>
     <string name="settings_analytics_title">ব্যবহার বিশ্লেষণ শেয়ার করুন</string>

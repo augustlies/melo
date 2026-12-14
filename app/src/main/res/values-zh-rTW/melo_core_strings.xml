@@ -9,10 +9,7 @@
     <string name="local_permission_action">允許</string>
     <string name="local_empty">在此裝置上找不到音訊檔案。</string>
     <string name="badge_local">跨平台</string>
-    <string name="playlist_new">新增跨平台播放清單</string>
     <string name="playlist_name">播放清單名稱</string>
-    <string name="playlist_create">建立</string>
-    <string name="playlist_rename">重新命名</string>
     <string name="playlist_delete">刪除播放清單</string>
     <string name="playlist_delete_confirm">要從此裝置刪除「%1$s」嗎？</string>
     <string name="playlist_add_to">加入播放清單</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">不顯示預覽</string>
     <string name="settings_carousel_one">單側</string>
     <string name="settings_carousel_two">兩側</string>
-    <string name="settings_navbar_floating">浮動</string>
-    <string name="settings_navbar_full">全寬</string>
     <string name="settings_quality_lists_title">清單音質標示</string>
     <string name="settings_quality_lists_subtitle">在已知音質的歌曲旁顯示無損音質等格式標示。</string>
     <string name="settings_lyrics_sources_section">歌詞來源</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">移除下載</string>
     <string name="download_started">已開始下載</string>
     <string name="download_failed">無法下載「%1$s」。</string>
-    <string name="cast_local_only">Google Cast 只能接收本機檔案：這首歌曲會繼續在手機上播放。</string>
     <string name="lib_unavailable">無法使用音樂庫。</string>
     <string name="view_section">顯示方式</string>
     <string name="view_as_list">以清單顯示</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">你的專輯</string>
     <string name="home_artists">你的藝人</string>
     <string name="home_for_you_title">為你精選</string>
-    <string name="home_for_you_description">依你的聆聽喜好，推薦專屬精選合輯、新發行作品、心情播放清單與電台。</string>
-    <string name="home_speed_dial_title">常用捷徑</string>
     <string name="home_category_empty">此分類尚無推薦內容。</string>
     <string name="home_speed_dial_page">第 %1$d 頁，共 %2$d 頁</string>
     <string name="home_speed_dial_lucky">好手氣</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">已連線</string>
     <string name="home_account_not_connected">未連線</string>
     <string name="home_speed_dial_history_description">最近播放。</string>
-    <string name="home_dial_page">%1$d / %2$d</string>
     <string name="home_personalized_feed_title">你的 YouTube Music 推薦</string>
     <string name="home_dial_customize">自訂常用捷徑</string>
     <string name="home_dial_speed_dial">顯示常用捷徑</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">每頁列數</string>
-    <string name="home_dial_rows_value">%1$d 列</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">顯示卡片標題</string>
     <string name="home_dial_pin_icon">顯示釘選標記</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">返回</string>
     <string name="home_recent_feed_title">最近播放</string>
     <string name="home_recent_feed_open_all">開啟聆聽紀錄</string>
-    <string name="home_spotify_mix_tag">為你打造</string>
     <string name="home_new_music_tag">新歌</string>
-    <string name="home_radio_eyebrow">根據你的聆聽喜好推薦</string>
     <string name="home_new_release_tag">你常聽藝人的最新作品</string>
-    <string name="home_youtube_mix_tag">YouTube Music 精選合輯</string>
-    <string name="home_youtube_radio_tag">YouTube Music 電台</string>
-    <string name="home_artist_radio_tag">相關藝人電台</string>
     <string name="home_find_your_mood">找到你的心情</string>
-    <string name="home_find_your_mood_description">播放 YouTube Music 心情專區的精選合輯。</string>
     <string name="home_mood_energy">活力</string>
     <string name="home_mood_relax">放鬆</string>
     <string name="home_mood_feeling_blue">憂鬱</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">顯示全部</string>
     <string name="home_close_moods">關閉</string>
     <string name="home_mood_offline">請連上網路以播放心情精選合輯。</string>
-    <string name="home_radio_title">靈感來自 %1$s</string>
-    <string name="home_radio_from">來自 %1$s</string>
     <string name="code_prompt">Spotify 驗證碼</string>
     <string name="code_label">Spotify 驗證碼</string>
     <string name="code_confirm">確認驗證碼</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">反向排序</string>
     <string name="offline_mode_title">離線模式</string>
     <string name="offline_mode_description">播放這部裝置上的音樂，並暫停 Melo 的網路連線。</string>
-    <string name="audio_cache_entire_queue">預先載入整個播放佇列</string>
-    <string name="audio_cache_entire_queue_description">在快取容量上限內保留完整歌曲。清理快取不會移除離線下載。</string>
     <string name="audio_cache_mobile">使用行動數據預先載入</string>
     <string name="audio_cache_mobile_description">允許在按用量計費的網路連線下完整載入歌曲。關閉後，僅完整載入目前播放的歌曲。</string>
     <string name="spotify_playlist_edit">編輯 Spotify 播放清單</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">這不是 YouTube、YouTube Music 或 Spotify 的播放清單連結。</string>
     <string name="spotify_link_unavailable">Melo 無法開啟此 Spotify 連結。</string>
     <string name="share_spotify_link">在 Melo 中開啟 Spotify 連結</string>
-    <string name="settings_link_handling_section">連結處理</string>
     <string name="settings_spotify_links_title">Spotify 連結</string>
     <string name="settings_spotify_links_subtitle">設定在其他 App 中點選 Spotify 連結時，是否以 Melo 開啟。</string>
     <string name="import_default_name">匯入的播放清單</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Spotify 播放清單</string>
     <string name="home_local_files">這部裝置上的檔案</string>
     <string name="settings_home_title">首頁</string>
-    <string name="settings_home_subtitle">漸層、拼貼樣式與預設版面配置</string>
     <string name="shelf_move_up">上移</string>
     <string name="shelf_move_down">下移</string>
     <string name="shelf_reset">還原預設首頁</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">拖曳歌曲以調整順序。</string>
     <string name="playlist_reorder_done">完成</string>
     <string name="settings_pages_title">專輯與播放清單頁面</string>
-    <string name="settings_pages_subtitle">顯示的按鈕與排列順序</string>
     <string name="settings_pages_description">已開啟的按鈕會依此順序顯示在頁面上，其餘按鈕則放在 ⋮ 選單中。按鈕只會顯示在適用的頁面。</string>
     <string name="settings_pages_tint_title">封面配色</string>
     <string name="settings_pages_tint_subtitle">以封面色彩為專輯、播放清單與藝人頁面配色</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">將封面從方形卡片延伸至播放器邊緣</string>
     <string name="settings_album_cover_mix_title">專輯封面融合</string>
     <string name="settings_album_cover_mix_subtitle">切換歌曲時，將下一張封面漸漸融入上一張封面</string>
-    <string name="settings_full_screen_detail_cover_title">全螢幕專輯與播放清單封面</string>
-    <string name="settings_full_screen_detail_cover_subtitle">在頁面中以全寬顯示完整封面，不裁切為橫幅</string>
     <string name="settings_pages_album">專輯與藝人</string>
     <string name="settings_pages_playlist">播放清單</string>
     <string name="settings_pages_in_bar">頁面中</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">從播放清單移除（僅限可編輯的播放清單）</string>
     <string name="settings_quality_wifi_title">使用 Wi-Fi 時</string>
     <string name="settings_quality_mobile_title">使用行動網路時</string>
-    <string name="settings_quality_download_title">下載音質</string>
     <string name="settings_quality_description">低音質約使用 50 kbit/s，標準音質最高為 128 kbit/s。高音質會播放目前可用的最佳串流音源。選擇無損音質時，若擴充功能提供該歌曲的無損版本，就會切換播放；否則會以高音質播放。</string>
-    <string name="settings_quality_download_description">適用於新下載的歌曲。裝置上已有的歌曲會使用已儲存的版本播放。</string>
-    <string name="audio_quality_auto">自動</string>
     <string name="audio_quality_normal">標準</string>
-    <string name="audio_quality_very_high">極高（最高 AAC 256 kbit/s）</string>
     <string name="history_title">聆聽紀錄</string>
     <string name="history_today">今天</string>
     <string name="history_yesterday">昨天</string>
@@ -397,7 +368,6 @@
     <string name="settings_accounts_title">帳號</string>
     <string name="google_connect_title">連結 Google 帳號</string>
     <string name="google_connect_subtitle">在 Melo 中顯示你的 YouTube Music 播放清單，並與帳號同步。</string>
-    <string name="google_connected_subtitle">Google 帳號</string>
     <string name="google_disconnect_title">解除 Google 帳號連結</string>
     <string name="google_disconnect_subtitle">移除這部裝置上的登入工作階段。你的播放清單仍會保留在 YouTube Music 中。</string>
     <string name="google_signin_title">Google 帳號</string>
@@ -472,7 +442,6 @@
     <string name="search_history_kind_album">專輯</string>
     <string name="search_history_kind_artist">藝人</string>
     <string name="search_history_kind_playlist">播放清單</string>
-    <string name="search_local_section">這部裝置上的音樂</string>
     <string name="artist_monthly_listeners">每月 %1$s 位聽眾</string>
     <string name="artist_popular">熱門歌曲</string>
     <string name="artist_popular_releases">熱門作品</string>
@@ -481,7 +450,6 @@
     <string name="artist_appears_on">參與作品</string>
     <string name="artist_about">簡介</string>
     <string name="artist_world_rank">全球第 %1$d 名</string>
-    <string name="artist_show_all">顯示全部（%1$d）</string>
     <string name="artist_show_less">收合</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="other">%1$d 首歌曲無法加入：YouTube Music 拒絕了加入要求。</item>
@@ -495,7 +463,6 @@
     <string name="settings_search_sources_subtitle">在搜尋結果上方顯示來源捷徑列。輕觸頂端的來源圖示可依序切換來源。</string>
     <string name="search_source_picker_cd">目前搜尋來源：%1$s。輕觸以切換來源。</string>
     <string name="settings_privacy_title">隱私權</string>
-    <string name="settings_privacy_subtitle">匿名播放統計</string>
     <string name="settings_discord_title">加入 Melo Discord 社群</string>
     <string name="settings_discord_subtitle">與社群交流，取得版本更新消息。</string>
     <string name="settings_analytics_title">分享使用分析資料</string>

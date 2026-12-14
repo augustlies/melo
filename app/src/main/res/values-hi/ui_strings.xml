@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="album_cover_for">%1$s का कवर</string>
-    <string name="album_detail_meta_line">%1$s · %2$s</string>
     <string name="artist_picker_count_multiple">%1$d कलाकार</string>
     <string name="artist_picker_count_single">1 कलाकार</string>
     <string name="artist_picker_primary_label">मुख्य कलाकार</string>
@@ -22,7 +20,6 @@
     <string name="cast_connecting_ellipsis">कनेक्ट हो रहा है...</string>
     <string name="cast_connectivity">कनेक्टिविटी</string>
     <string name="cast_disconnect">डिस्कनेक्ट करें</string>
-    <string name="cast_local_playback">स्थानीय प्लेबैक</string>
     <string name="cast_nearby_devices">आस-पास के डिवाइस</string>
     <string name="cast_paused">रुका हुआ</string>
     <string name="cast_perm_body">Melo को अपने आस-पास के डिवाइस और वर्तमान Wi‑Fi देखने की अनुमति दें ताकि हम आपके कास्ट, Bluetooth ऑडियो और स्पीकर को सिंक रख सकें।</string>
@@ -94,9 +91,7 @@
     <string name="common_settings">सेटिंग्स</string>
     <string name="common_shuffle">शफ़ल</string>
     <string name="common_shuffle_play">शफ़ल चलाएँ</string>
-    <string name="common_shuffle_play_album">एल्बम शफ़ल करके चलाएँ</string>
     <string name="common_undo">पूर्ववत करें</string>
-    <string name="common_unknown_album">अज्ञात एल्बम</string>
     <string name="common_unknown_artist">अज्ञात कलाकार</string>
     <string name="common_unknown_track">अज्ञात ट्रैक</string>
     <string name="equalizer_action_rename">नाम बदलें</string>
@@ -147,7 +142,6 @@
     <string name="library_cd_create_new_playlist">नई प्लेलिस्ट बनाएँ</string>
     <string name="library_cd_import_m3u_playlist">प्लेलिस्ट इम्पोर्ट करें</string>
     <string name="library_cd_locate_current_song">वर्तमान गाना खोजें</string>
-    <string name="library_cd_open_settings">सेटिंग्स</string>
     <string name="library_search_open">इस अनुभाग में खोजें</string>
     <string name="library_search_close">खोज बंद करें</string>
     <string name="library_search_hint">%1$s में खोजें</string>
@@ -248,9 +242,7 @@
     <string name="playlist_dismissed_message">प्लेलिस्ट खारिज की गई</string>
     <string name="playlist_empty_title">यह प्लेलिस्ट खाली है।</string>
     <string name="queue_action_clear_queue">कतार साफ़ करें</string>
-    <string name="queue_action_locate_current_song">वर्तमान गाना खोजें</string>
     <string name="queue_cd_dismiss_song">गाना हटाएँ</string>
-    <string name="queue_cd_more_action">अधिक क्रियाएँ</string>
     <string name="queue_cd_remove_from_playlist">प्लेलिस्ट से हटाएँ</string>
     <string name="queue_cd_reorder_song">गाना पुनर्व्यवस्थित करें</string>
     <string name="queue_cd_sleep_timer_action">स्लीप टाइमर</string>
@@ -261,7 +253,6 @@
     <string name="queue_dialog_clear_queue_title">कतार साफ़ करें</string>
     <string name="queue_empty_label">कतार खाली है।</string>
     <string name="queue_more_options_for_song">%1$s के लिए अधिक विकल्प</string>
-    <string name="queue_next_up_label">आगे</string>
     <string name="queue_save_as_playlist_deselect_all">सभी का चयन हटाएँ</string>
     <string name="queue_save_as_playlist_format">इस रूप में सहेजें: %1$s</string>
     <plurals name="queue_save_as_playlist_n_songs_selected">
@@ -286,15 +277,11 @@
     </plurals>
     <string name="search_action_clear_all">सभी साफ़ करें</string>
     <string name="search_artist_kind">कलाकार</string>
-    <string name="search_cd_clear_search_query">खोज साफ़ करें</string>
     <string name="search_cd_artist_image_for_name">%1$s की कलाकार छवि</string>
     <string name="search_cd_delete_search_history_item">खोज इतिहास आइटम हटाएँ</string>
-    <string name="search_cd_no_results">कोई परिणाम नहीं</string>
     <string name="search_cd_play_artist">कलाकार चलाएँ</string>
     <string name="search_cd_play_playlist">प्लेलिस्ट चलाएँ</string>
     <string name="search_cd_playlist_art_for_name">%1$s की प्लेलिस्ट कलाकृति</string>
-    <string name="search_cd_search_history_icon">इतिहास</string>
-    <string name="search_cd_search_icon">खोजें</string>
     <string name="search_no_results_for_query">\"%1$s\" के लिए कोई परिणाम नहीं</string>
     <string name="search_nothing_found">कुछ नहीं मिला</string>
     <string name="search_playlist_kind">प्लेलिस्ट</string>
@@ -313,10 +300,7 @@
     <string name="settings_carousel_style_subtitle">चुनें कि प्लेयर में कितने पड़ोसी कवर झाँकते हैं।</string>
     <string name="settings_category_appearance_subtitle">ऐप आइकन, थीम, प्लेयर, बोल, सूचियाँ और नेविगेशन बार</string>
     <string name="settings_category_appearance_title">दिखावट</string>
-    <string name="settings_category_backup_subtitle">अपना डेटा बैकअप और रीस्टोर करें</string>
     <string name="settings_category_backup_title">बैकअप और रीस्टोर</string>
-    <string name="settings_category_behavior_subtitle">भाषा, प्रारंभिक टैब, जेस्चर और हैप्टिक्स</string>
-    <string name="settings_category_behavior_title">सामान्य</string>
     <string name="settings_category_equalizer_subtitle">ध्वनि और प्रीसेट</string>
     <string name="settings_category_equalizer_title">इक्वलाइज़र</string>
     <string name="settings_category_playback_subtitle">ध्वनि, इक्वलाइज़र, कतार, पृष्ठभूमि प्लेबैक और बोल</string>
@@ -343,8 +327,6 @@
     <string name="settings_keep_playing_title">बंद करने के बाद भी चलाते रहें</string>
     <string name="settings_language_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="settings_lyrics_screen_section">बोल स्क्रीन</string>
-    <string name="settings_navbar_style_title">नेविगेशन बार शैली</string>
-    <string name="settings_navbar_style_subtitle">फ़्लोटिंग बार या पूरी स्क्रीन में फैला हुआ बार चुनें।</string>
     <string name="settings_navigation_bar_section">नेविगेशन बार</string>
     <string name="settings_now_playing_section">अभी चल रहा है</string>
     <string name="settings_player_artwork_gradient_title">प्लेयर कलाकृति ग्रेडिएंट</string>
@@ -368,23 +350,10 @@
     <string name="settings_show_player_file_info_title">प्लेयर फ़ाइल जानकारी दिखाएँ</string>
     <string name="settings_show_queue_history_subtitle">कतार में पहले चलाए गए गाने दिखाएँ।</string>
     <string name="settings_show_queue_history_title">कतार इतिहास दिखाएँ</string>
-    <string name="settings_show_scrollbar_subtitle">लंबी सूचियों में तेज़ी से आगे बढ़ें।</string>
-    <string name="settings_show_scrollbar_title">स्क्रॉलबार दिखाएँ</string>
     <string name="settings_tap_bg_closes_subtitle">प्लेयर बंद करने के लिए उसके बाहर टैप करें।</string>
     <string name="settings_tap_bg_closes_title">पृष्ठभूमि पर टैप से प्लेयर बंद हो</string>
     <string name="settings_theme_dark">डार्क थीम</string>
     <string name="settings_theme_light">लाइट थीम</string>
-    <string name="sleep_timer_cancel_timer">टाइमर रद्द करें</string>
-    <string name="sleep_timer_cd_switch_on">स्विच चालू</string>
-    <string name="sleep_timer_custom_time">कस्टम समय</string>
-    <string name="sleep_timer_end_of_current_track">वर्तमान ट्रैक के अंत में</string>
-    <string name="sleep_timer_n_minutes_format">%1$d मिनट</string>
-    <string name="sleep_timer_play_count_label">चलने की गिनती: %1$s</string>
-    <plurals name="sleep_timer_play_count_n_times">
-        <item quantity="one">%d बार</item>
-        <item quantity="other">%d बार</item>
-    </plurals>
-    <string name="sleep_timer_play_count_one_time">1 बार</string>
     <string name="sleep_timer_title">स्लीप टाइमर</string>
     <string name="sleep_timer_after_song">इस गाने के बाद</string>
     <string name="sleep_timer_after_songs">%1$d गानों के बाद</string>
@@ -401,20 +370,16 @@
     <string name="sleep_timer_start">टाइमर शुरू करें</string>
     <string name="sleep_timer_less">कम</string>
     <string name="sleep_timer_more">अधिक</string>
-    <string name="sleep_timer_ui_set_custom_duration">कस्टम अवधि सेट करें</string>
-    <string name="sleep_timer_zero_minutes_format">टाइमर</string>
     <string name="song_info_action_add_to_queue">कतार में जोड़ें</string>
     <string name="song_info_action_play">चलाएँ</string>
     <string name="song_info_action_queue_next">अगला</string>
     <string name="song_info_album_label">एल्बम</string>
-    <string name="song_info_artist_label">कलाकार</string>
     <string name="song_info_cd_add_to_favorites">पसंदीदा में जोड़ें</string>
     <string name="song_info_cd_add_to_queue">कतार में जोड़ें</string>
     <string name="song_info_cd_play">गाना चलाएँ</string>
     <string name="song_info_cd_queue_next">कतार में अगला चलाएँ</string>
     <string name="song_info_cd_remove_from_favorites">पसंदीदा से हटाएँ</string>
     <string name="song_info_cd_share_song_file">गाने की फ़ाइल साझा करें</string>
-    <string name="song_info_duration_label">अवधि</string>
     <string name="sort_display_album">एल्बम</string>
     <string name="sort_display_album_za">एल्बम (Z-A)</string>
     <string name="sort_display_artist">कलाकार</string>
@@ -462,7 +427,6 @@
     <string name="settings_section_background">पृष्ठभूमि और हेडफ़ोन</string>
     <string name="settings_section_downloads">डाउनलोड</string>
     <string name="settings_section_cache">कैश</string>
-    <string name="settings_section_home_style">शैली</string>
     <string name="settings_section_links">लिंक</string>
     <string name="settings_downloads_clear_title">सभी डाउनलोड हटाएँ?</string>
     <string name="settings_downloads_clear_text">इस डिवाइस से %1$d ट्रैक (%2$s) हटा दिए जाएँगे। आप इन्हें बाद में फिर से डाउनलोड कर सकते हैं।</string>
@@ -470,7 +434,6 @@
     <string name="settings_logout_confirm">Spotify से साइन आउट करें?</string>
     <string name="google_disconnect_confirm">Google खाता डिस्कनेक्ट करें?</string>
     <string name="google_disconnect_action">डिस्कनेक्ट करें</string>
-    <string name="settings_youtube_account_refresh">YouTube Music · लाइब्रेरी रीफ़्रेश करने के लिए टैप करें</string>
     <string name="settings_logout_spotify">Spotify से साइन आउट करें</string>
     <string name="settings_app_style_title">ऐप शैली</string>
     <string name="settings_app_style_subtitle">बार, मेनू और कार्ड की सामग्री।</string>

@@ -9,10 +9,7 @@
     <string name="local_permission_action">Povolit</string>
     <string name="local_empty">V tomto zařízení nebyly nalezeny žádné zvukové soubory.</string>
     <string name="badge_local">Více služeb</string>
-    <string name="playlist_new">Nový playlist pro více služeb</string>
     <string name="playlist_name">Název playlistu</string>
-    <string name="playlist_create">Vytvořit</string>
-    <string name="playlist_rename">Přejmenovat</string>
     <string name="playlist_delete">Smazat playlist</string>
     <string name="playlist_delete_confirm">Smazat „%1$s“ z tohoto zařízení?</string>
     <string name="playlist_add_to">Přidat do playlistu</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">Bez náhledu</string>
     <string name="settings_carousel_one">Jedna strana</string>
     <string name="settings_carousel_two">Obě strany</string>
-    <string name="settings_navbar_floating">Plovoucí</string>
-    <string name="settings_navbar_full">Na celou šířku</string>
     <string name="settings_quality_lists_title">Kvalita v seznamech</string>
     <string name="settings_quality_lists_subtitle">Zobrazovat formát, například bezztrátový, u skladeb se známou kvalitou.</string>
     <string name="settings_lyrics_sources_section">Zdroje textů</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">Odebrat stažené</string>
     <string name="download_started">Stahování spuštěno</string>
     <string name="download_failed">„%1$s“ se nepodařilo stáhnout.</string>
-    <string name="cast_local_only">Google Cast přijímá pouze místní soubory: tato skladba zůstává v telefonu.</string>
     <string name="lib_unavailable">Knihovna není dostupná.</string>
     <string name="view_section">Zobrazení</string>
     <string name="view_as_list">Zobrazit jako seznam</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">Vaše alba</string>
     <string name="home_artists">Vaši interpreti</string>
     <string name="home_for_you_title">To nejlepší pro vás</string>
-    <string name="home_for_you_description">Osobní mixy, novinky, nálady a stanice sestavené podle toho, co posloucháte.</string>
-    <string name="home_speed_dial_title">Rychlá volba</string>
     <string name="home_category_empty">Pro tuto kategorii zatím nejsou žádná doporučení.</string>
     <string name="home_speed_dial_page">Stránka %1$d z %2$d</string>
     <string name="home_speed_dial_lucky">Zkusím štěstí</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">Připojeno</string>
     <string name="home_account_not_connected">Nepřipojeno</string>
     <string name="home_speed_dial_history_description">Nedávno přehráno.</string>
-    <string name="home_dial_page">%1$d z %2$d</string>
     <string name="home_personalized_feed_title">Váš kanál YouTube Music</string>
     <string name="home_dial_customize">Přizpůsobit Rychlou volbu</string>
     <string name="home_dial_speed_dial">Zobrazit Rychlou volbu</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">Řádků na stránku</string>
-    <string name="home_dial_rows_value">%1$d řádky</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">Zobrazit názvy dlaždic</string>
     <string name="home_dial_pin_icon">Zobrazit odznaky připnutí</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">Zpět</string>
     <string name="home_recent_feed_title">Nedávno přehráno</string>
     <string name="home_recent_feed_open_all">Otevřít historii poslechu</string>
-    <string name="home_spotify_mix_tag">Vytvořeno pro vás</string>
     <string name="home_new_music_tag">Nová hudba</string>
-    <string name="home_radio_eyebrow">Podle vašeho poslechu</string>
     <string name="home_new_release_tag">Novinka od interpreta, kterého posloucháte</string>
-    <string name="home_youtube_mix_tag">Mix YouTube Music</string>
-    <string name="home_youtube_radio_tag">Rádio YouTube Music</string>
-    <string name="home_artist_radio_tag">Rádio souvisejícího interpreta</string>
     <string name="home_find_your_mood">Najděte svou náladu</string>
-    <string name="home_find_your_mood_description">Přehrajte mix ze sekcí nálad YouTube Music.</string>
     <string name="home_mood_energy">Energie</string>
     <string name="home_mood_relax">Relaxace</string>
     <string name="home_mood_feeling_blue">Smutná</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">Zobrazit vše</string>
     <string name="home_close_moods">Zavřít</string>
     <string name="home_mood_offline">Pro přehrání mixu nálady se připojte k internetu.</string>
-    <string name="home_radio_title">Inspirováno: %1$s</string>
-    <string name="home_radio_from">Od: %1$s</string>
     <string name="code_prompt">Ověřovací kód Spotify</string>
     <string name="code_label">Kód Spotify</string>
     <string name="code_confirm">Potvrdit kód</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">Obrácené pořadí</string>
     <string name="offline_mode_title">Offline režim</string>
     <string name="offline_mode_description">Přehrávejte hudbu v tomto zařízení a pozastavte síťová připojení Melo.</string>
-    <string name="audio_cache_entire_queue">Přednačíst celou frontu</string>
-    <string name="audio_cache_entire_queue_description">Uchovává úplné skladby v rámci limitu velikosti mezipaměti. Stažené položky jsou před čištěním chráněny.</string>
     <string name="audio_cache_mobile">Přednačítat přes mobilní data</string>
     <string name="audio_cache_mobile_description">Povolí stahování úplných skladeb na měřených připojeních. Pokud je vypnuto, dokončí se pouze aktuální skladba.</string>
     <string name="spotify_playlist_edit">Upravit playlist Spotify</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">Tento odkaz není playlist YouTube, YouTube Music ani Spotify.</string>
     <string name="spotify_link_unavailable">Melo nemohlo tento odkaz Spotify otevřít.</string>
     <string name="share_spotify_link">Otevřít odkaz Spotify v Melo</string>
-    <string name="settings_link_handling_section">Zpracování odkazů</string>
     <string name="settings_spotify_links_title">Odkazy Spotify</string>
     <string name="settings_spotify_links_subtitle">Spravujte, zda se odkazy Spotify klepnuté v jiných aplikacích otevřou v Melo.</string>
     <string name="import_default_name">Importovaný playlist</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Playlisty Spotify</string>
     <string name="home_local_files">Soubory v tomto zařízení</string>
     <string name="settings_home_title">Domů</string>
-    <string name="settings_home_subtitle">Sekce, pořadí, rozložení a velikost</string>
     <string name="shelf_move_up">Posunout nahoru</string>
     <string name="shelf_move_down">Posunout dolů</string>
     <string name="shelf_reset">Obnovit výchozí domovskou stránku</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">Přetažením skladeb změníte jejich pořadí.</string>
     <string name="playlist_reorder_done">Hotovo</string>
     <string name="settings_pages_title">Stránky alb a playlistů</string>
-    <string name="settings_pages_subtitle">Zobrazená tlačítka a jejich pořadí</string>
     <string name="settings_pages_description">Zapnutá tlačítka se zobrazují na stránce v tomto pořadí. Ostatní jsou v nabídce ⋮. Tlačítko se zobrazí jen tam, kde je použitelné.</string>
     <string name="settings_pages_tint_title">Barvy obalů</string>
     <string name="settings_pages_tint_subtitle">Obarví stránky alb, playlistů a interpretů barvami jejich obalu</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">Roztáhne obal až ke krajům přehrávače místo čtvercové karty</string>
     <string name="settings_album_cover_mix_title">Prolínání obalů alb</string>
     <string name="settings_album_cover_mix_subtitle">Při změně skladby plynule prolne další obal do předchozího</string>
-    <string name="settings_full_screen_detail_cover_title">Celý obal alba a playlistu</string>
-    <string name="settings_full_screen_detail_cover_subtitle">Zobrazí celý obal přes stránku místo oříznutého pruhu</string>
     <string name="settings_pages_album">Alba a interpreti</string>
     <string name="settings_pages_playlist">Playlisty</string>
     <string name="settings_pages_in_bar">Na stránce</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">Odebrat z playlistu (pouze upravitelné playlisty)</string>
     <string name="settings_quality_wifi_title">Přes Wi-Fi</string>
     <string name="settings_quality_mobile_title">Přes mobilní data</string>
-    <string name="settings_quality_download_title">Kvalita stahování</string>
     <string name="settings_quality_description">Nízká používá asi 50 kbit/s a Normální až 128 kbit/s. Vysoká přehrává nejlepší dostupný stream. Bezztrátová také přepne na bezztrátovou kopii z doplňku, pokud existuje, jinak hraje jako Vysoká.</string>
-    <string name="settings_quality_download_description">Platí pro nová stahování. Skladba již uložená v zařízení se přehrává ze své uložené kopie.</string>
-    <string name="audio_quality_auto">Automatická</string>
     <string name="audio_quality_normal">Normální</string>
-    <string name="audio_quality_very_high">Velmi vysoká (až AAC 256 kbit/s)</string>
     <string name="history_title">Historie poslechu</string>
     <string name="history_today">Dnes</string>
     <string name="history_yesterday">Včera</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">Účty</string>
     <string name="google_connect_title">Připojit účet Google</string>
     <string name="google_connect_subtitle">Vaše playlisty YouTube Music v Melo, synchronizované s účtem.</string>
-    <string name="google_connected_subtitle">Účet Google</string>
     <string name="google_disconnect_title">Odpojit účet Google</string>
     <string name="google_disconnect_subtitle">Odebere relaci z tohoto zařízení. Vaše playlisty zůstanou na YouTube Music.</string>
     <string name="google_signin_title">Účet Google</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">Album</string>
     <string name="search_history_kind_artist">Interpret</string>
     <string name="search_history_kind_playlist">Playlist</string>
-    <string name="search_local_section">V tomto zařízení</string>
     <string name="artist_monthly_listeners">%1$s posluchačů měsíčně</string>
     <string name="artist_popular">Populární</string>
     <string name="artist_popular_releases">Populární vydání</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">Objevuje se na</string>
     <string name="artist_about">O interpretovi</string>
     <string name="artist_world_rank">#%1$d na světě</string>
-    <string name="artist_show_all">Zobrazit vše (%1$d)</string>
     <string name="artist_show_less">Zobrazit méně</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$d skladbu se nepodařilo přidat: YouTube Music ji odmítl.</item>
@@ -490,7 +458,6 @@
     <string name="settings_search_sources_subtitle">Zobrazí řádek zkratek zdrojů nad výsledky. Klepnutím na ikonu zdroje v záhlaví zdroje přepnete.</string>
     <string name="search_source_picker_cd">Aktuální vyhledávání: %1$s. Klepnutím přepnete zdroj.</string>
     <string name="settings_privacy_title">Soukromí</string>
-    <string name="settings_privacy_subtitle">Anonymní statistiky přehrávání</string>
     <string name="settings_discord_title">Připojit se na Discord Melo</string>
     <string name="settings_discord_subtitle">Popovídejte si s komunitou a sledujte nová vydání.</string>
     <string name="settings_analytics_title">Sdílet statistiky používání</string>

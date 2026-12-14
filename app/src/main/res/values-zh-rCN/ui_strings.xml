@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="album_cover_for">%1$s 的封面</string>
-    <string name="album_detail_meta_line">%1$s · %2$s</string>
     <string name="artist_picker_count_multiple">%1$d 位歌手</string>
     <string name="artist_picker_count_single">1 位歌手</string>
     <string name="artist_picker_primary_label">主要歌手</string>
@@ -22,7 +20,6 @@
     <string name="cast_connecting_ellipsis">正在连接…</string>
     <string name="cast_connectivity">设备连接</string>
     <string name="cast_disconnect">断开连接</string>
-    <string name="cast_local_playback">本机播放</string>
     <string name="cast_nearby_devices">附近的设备</string>
     <string name="cast_paused">已暂停</string>
     <string name="cast_perm_body">允许 Melo 访问附近的设备和当前 Wi‑Fi 信息，以保持投放播放、蓝牙音频和音箱同步。</string>
@@ -90,9 +87,7 @@
     <string name="common_settings">设置</string>
     <string name="common_shuffle">随机播放</string>
     <string name="common_shuffle_play">随机播放</string>
-    <string name="common_shuffle_play_album">随机播放专辑</string>
     <string name="common_undo">撤销</string>
-    <string name="common_unknown_album">未知专辑</string>
     <string name="common_unknown_artist">未知歌手</string>
     <string name="common_unknown_track">未知歌曲</string>
     <string name="equalizer_action_rename">重命名</string>
@@ -143,7 +138,6 @@
     <string name="library_cd_create_new_playlist">新建歌单</string>
     <string name="library_cd_import_m3u_playlist">导入歌单</string>
     <string name="library_cd_locate_current_song">定位当前歌曲</string>
-    <string name="library_cd_open_settings">设置</string>
     <string name="library_search_open">搜索当前分类</string>
     <string name="library_search_close">关闭搜索</string>
     <string name="library_search_hint">在 %1$s 中搜索</string>
@@ -247,9 +241,7 @@
     <string name="playlist_dismissed_message">已移除歌单</string>
     <string name="playlist_empty_title">歌单为空。</string>
     <string name="queue_action_clear_queue">清空播放队列</string>
-    <string name="queue_action_locate_current_song">定位当前歌曲</string>
     <string name="queue_cd_dismiss_song">移除歌曲</string>
-    <string name="queue_cd_more_action">更多操作</string>
     <string name="queue_cd_remove_from_playlist">从歌单移除</string>
     <string name="queue_cd_reorder_song">调整歌曲顺序</string>
     <string name="queue_cd_sleep_timer_action">睡眠定时</string>
@@ -260,7 +252,6 @@
     <string name="queue_dialog_clear_queue_title">清空播放队列</string>
     <string name="queue_empty_label">播放队列为空。</string>
     <string name="queue_more_options_for_song">%1$s 的更多选项</string>
-    <string name="queue_next_up_label">接下来播放</string>
     <string name="queue_save_as_playlist_deselect_all">取消全选</string>
     <string name="queue_save_as_playlist_format">保存为：%1$s</string>
     <plurals name="queue_save_as_playlist_n_songs_selected">
@@ -283,15 +274,11 @@
     </plurals>
     <string name="search_action_clear_all">清空全部</string>
     <string name="search_artist_kind">歌手</string>
-    <string name="search_cd_clear_search_query">清空搜索</string>
     <string name="search_cd_artist_image_for_name">%1$s 的歌手图片</string>
     <string name="search_cd_delete_search_history_item">删除这条搜索记录</string>
-    <string name="search_cd_no_results">无搜索结果</string>
     <string name="search_cd_play_artist">播放歌手歌曲</string>
     <string name="search_cd_play_playlist">播放歌单</string>
     <string name="search_cd_playlist_art_for_name">%1$s 的歌单封面</string>
-    <string name="search_cd_search_history_icon">搜索历史</string>
-    <string name="search_cd_search_icon">搜索</string>
     <string name="search_no_results_for_query">未找到与 \"%1$s\" 相关的结果</string>
     <string name="search_nothing_found">未找到任何内容</string>
     <string name="search_playlist_kind">歌单</string>
@@ -310,10 +297,7 @@
     <string name="settings_carousel_style_subtitle">选择播放器中露出的相邻封面数量。</string>
     <string name="settings_category_appearance_subtitle">应用图标、主题、播放器、歌词、列表和导航栏</string>
     <string name="settings_category_appearance_title">外观</string>
-    <string name="settings_category_backup_subtitle">备份和恢复你的数据</string>
     <string name="settings_category_backup_title">备份与恢复</string>
-    <string name="settings_category_behavior_subtitle">启动页、手势与触感反馈</string>
-    <string name="settings_category_behavior_title">通用</string>
     <string name="settings_category_equalizer_subtitle">音效和预设</string>
     <string name="settings_category_equalizer_title">均衡器</string>
     <string name="settings_category_playback_subtitle">音效、均衡器、播放队列、后台播放和歌词</string>
@@ -340,8 +324,6 @@
     <string name="settings_keep_playing_title">关闭后继续播放</string>
     <string name="settings_language_system">跟随系统</string>
     <string name="settings_lyrics_screen_section">歌词页面</string>
-    <string name="settings_navbar_style_title">导航栏样式</string>
-    <string name="settings_navbar_style_subtitle">选择悬浮式或通栏式导航栏。</string>
     <string name="settings_navigation_bar_section">导航栏</string>
     <string name="settings_now_playing_section">正在播放</string>
     <string name="settings_player_artwork_gradient_title">播放器封面渐变</string>
@@ -369,22 +351,10 @@
     <string name="settings_show_player_file_info_title">显示音频文件信息</string>
     <string name="settings_show_queue_history_subtitle">在播放队列中显示已播放的歌曲。</string>
     <string name="settings_show_queue_history_title">显示播放队列历史</string>
-    <string name="settings_show_scrollbar_subtitle">快速浏览较长的列表。</string>
-    <string name="settings_show_scrollbar_title">显示滚动条</string>
     <string name="settings_tap_bg_closes_subtitle">点击播放器外的区域即可关闭。</string>
     <string name="settings_tap_bg_closes_title">点击背景关闭播放器</string>
     <string name="settings_theme_dark">深色主题</string>
     <string name="settings_theme_light">浅色主题</string>
-    <string name="sleep_timer_cancel_timer">取消定时</string>
-    <string name="sleep_timer_cd_switch_on">开启</string>
-    <string name="sleep_timer_custom_time">自定义时间</string>
-    <string name="sleep_timer_end_of_current_track">当前歌曲播放结束</string>
-    <string name="sleep_timer_n_minutes_format">%1$d 分钟</string>
-    <string name="sleep_timer_play_count_label">播放次数：%1$s</string>
-    <plurals name="sleep_timer_play_count_n_times">
-        <item quantity="other">%d 次</item>
-    </plurals>
-    <string name="sleep_timer_play_count_one_time">1 次</string>
     <string name="sleep_timer_title">睡眠定时</string>
     <string name="sleep_timer_after_song">这首歌结束后</string>
     <string name="sleep_timer_after_songs">播放 %1$d 首歌曲后</string>
@@ -401,20 +371,16 @@
     <string name="sleep_timer_start">开始计时</string>
     <string name="sleep_timer_less">减少</string>
     <string name="sleep_timer_more">增加</string>
-    <string name="sleep_timer_ui_set_custom_duration">设置自定义时长</string>
-    <string name="sleep_timer_zero_minutes_format">定时</string>
     <string name="song_info_action_add_to_queue">加入播放队列</string>
     <string name="song_info_action_play">播放</string>
     <string name="song_info_action_queue_next">下一首播放</string>
     <string name="song_info_album_label">专辑</string>
-    <string name="song_info_artist_label">艺人</string>
     <string name="song_info_cd_add_to_favorites">添加到收藏</string>
     <string name="song_info_cd_add_to_queue">加入播放队列</string>
     <string name="song_info_cd_play">播放歌曲</string>
     <string name="song_info_cd_queue_next">在播放队列中下一首播放</string>
     <string name="song_info_cd_remove_from_favorites">取消收藏</string>
     <string name="song_info_cd_share_song_file">分享歌曲文件</string>
-    <string name="song_info_duration_label">时长</string>
     <string name="sort_display_album">专辑</string>
     <string name="sort_display_album_za">专辑（Z-A）</string>
     <string name="sort_display_artist">艺人</string>
@@ -464,7 +430,6 @@
     <string name="settings_section_background">后台与耳机</string>
     <string name="settings_section_downloads">离线下载</string>
     <string name="settings_section_cache">缓存</string>
-    <string name="settings_section_home_style">风格</string>
     <string name="settings_section_links">链接</string>
     <string name="settings_downloads_clear_title">删除所有离线下载？</string>
     <string name="settings_downloads_clear_text">将从此设备删除 %1$d 首歌曲（%2$s）。之后可重新下载。</string>
@@ -472,7 +437,6 @@
     <string name="settings_logout_confirm">退出 Spotify 账号？</string>
     <string name="google_disconnect_confirm">断开 Google 账号连接？</string>
     <string name="google_disconnect_action">断开连接</string>
-    <string name="settings_youtube_account_refresh">YouTube Music · 点击刷新音乐库</string>
     <string name="settings_logout_spotify">退出 Spotify 账号</string>
     <string name="settings_app_style_title">应用风格</string>
     <string name="settings_app_style_subtitle">栏、菜单和卡片的材质。</string>

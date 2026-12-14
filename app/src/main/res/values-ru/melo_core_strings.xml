@@ -9,10 +9,7 @@
     <string name="local_permission_action">Разрешить</string>
     <string name="local_empty">Аудиофайлы на устройстве не найдены.</string>
     <string name="badge_local">Мультисервис</string>
-    <string name="playlist_new">Новый мультисервисный плейлист</string>
     <string name="playlist_name">Название плейлиста</string>
-    <string name="playlist_create">Создать</string>
-    <string name="playlist_rename">Переименовать</string>
     <string name="playlist_delete">Удалить плейлист</string>
     <string name="playlist_delete_confirm">Удалить «%1$s» с этого устройства?</string>
     <string name="playlist_add_to">Добавить в плейлист</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">Без предпросмотра</string>
     <string name="settings_carousel_one">С одной стороны</string>
     <string name="settings_carousel_two">С обеих сторон</string>
-    <string name="settings_navbar_floating">Плавающая</string>
-    <string name="settings_navbar_full">На всю ширину</string>
     <string name="settings_quality_lists_title">Качество в списках</string>
     <string name="settings_quality_lists_subtitle">Показывать формат, например Lossless, рядом с треками, качество которых известно.</string>
     <string name="settings_lyrics_sources_section">Источники текстов</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">Удалить загрузку</string>
     <string name="download_started">Загрузка началась</string>
     <string name="download_failed">Не удалось скачать «%1$s».</string>
-    <string name="cast_local_only">Google Cast принимает только локальные файлы: этот трек остаётся на телефоне.</string>
     <string name="lib_unavailable">Медиатека недоступна.</string>
     <string name="view_section">Вид</string>
     <string name="view_as_list">Показать списком</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">Ваши альбомы</string>
     <string name="home_artists">Ваши исполнители</string>
     <string name="home_for_you_title">Специально для вас</string>
-    <string name="home_for_you_description">Персональные миксы, новинки, настроения и станции на основе того, что вы слушаете.</string>
-    <string name="home_speed_dial_title">Быстрый доступ</string>
     <string name="home_category_empty">Для этой категории пока нет рекомендаций.</string>
     <string name="home_speed_dial_page">Страница %1$d из %2$d</string>
     <string name="home_speed_dial_lucky">Мне повезёт</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">Подключено</string>
     <string name="home_account_not_connected">Не подключено</string>
     <string name="home_speed_dial_history_description">Недавно прослушано.</string>
-    <string name="home_dial_page">%1$d из %2$d</string>
     <string name="home_personalized_feed_title">Ваша лента YouTube Music</string>
     <string name="home_dial_customize">Настроить быстрый доступ</string>
     <string name="home_dial_speed_dial">Показывать быстрый доступ</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">Рядов на странице</string>
-    <string name="home_dial_rows_value">Рядов: %1$d</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">Показывать названия плиток</string>
     <string name="home_dial_pin_icon">Показывать значки закрепления</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">Назад</string>
     <string name="home_recent_feed_title">Недавно прослушано</string>
     <string name="home_recent_feed_open_all">Открыть историю прослушивания</string>
-    <string name="home_spotify_mix_tag">Сделано для вас</string>
     <string name="home_new_music_tag">Новая музыка</string>
-    <string name="home_radio_eyebrow">На основе ваших прослушиваний</string>
     <string name="home_new_release_tag">Новый релиз исполнителя, которого вы слушаете</string>
-    <string name="home_youtube_mix_tag">Микс YouTube Music</string>
-    <string name="home_youtube_radio_tag">Радио YouTube Music</string>
-    <string name="home_artist_radio_tag">Радио похожего исполнителя</string>
     <string name="home_find_your_mood">Выберите настроение</string>
-    <string name="home_find_your_mood_description">Включите микс из подборок настроений YouTube Music.</string>
     <string name="home_mood_energy">Энергия</string>
     <string name="home_mood_relax">Расслабление</string>
     <string name="home_mood_feeling_blue">Грусть</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">Показать все</string>
     <string name="home_close_moods">Закрыть</string>
     <string name="home_mood_offline">Подключитесь к интернету, чтобы включить микс по настроению.</string>
-    <string name="home_radio_title">В стиле %1$s</string>
-    <string name="home_radio_from">От %1$s</string>
     <string name="code_prompt">Код подтверждения Spotify</string>
     <string name="code_label">Код Spotify</string>
     <string name="code_confirm">Подтвердить код</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">Обратный порядок</string>
     <string name="offline_mode_title">Офлайн-режим</string>
     <string name="offline_mode_description">Воспроизводить музыку с этого устройства и приостановить сетевые подключения Melo.</string>
-    <string name="audio_cache_entire_queue">Предзагружать всю очередь</string>
-    <string name="audio_cache_entire_queue_description">Хранить полные треки в пределах лимита кэша. Загрузки защищены от очистки кэша.</string>
     <string name="audio_cache_mobile">Предзагружать по мобильной сети</string>
     <string name="audio_cache_mobile_description">Разрешить загрузку полных треков при лимитном подключении. Если выключено, полностью загружается только текущий трек.</string>
     <string name="spotify_playlist_edit">Редактировать плейлист Spotify</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">Эта ссылка не является плейлистом YouTube, YouTube Music или Spotify.</string>
     <string name="spotify_link_unavailable">Melo не удалось открыть эту ссылку Spotify.</string>
     <string name="share_spotify_link">Открыть ссылку Spotify в Melo</string>
-    <string name="settings_link_handling_section">Обработка ссылок</string>
     <string name="settings_spotify_links_title">Ссылки Spotify</string>
     <string name="settings_spotify_links_subtitle">Управлять тем, открываются ли в Melo ссылки Spotify из других приложений.</string>
     <string name="import_default_name">Импортированный плейлист</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Плейлисты Spotify</string>
     <string name="home_local_files">Файлы на этом устройстве</string>
     <string name="settings_home_title">Главная</string>
-    <string name="settings_home_subtitle">Разделы, порядок, вид и размер</string>
     <string name="shelf_move_up">Переместить вверх</string>
     <string name="shelf_move_down">Переместить вниз</string>
     <string name="shelf_reset">Восстановить главный экран по умолчанию</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">Перетаскивайте треки, чтобы изменить порядок.</string>
     <string name="playlist_reorder_done">Готово</string>
     <string name="settings_pages_title">Страницы альбомов и плейлистов</string>
-    <string name="settings_pages_subtitle">Отображаемые кнопки и их порядок</string>
     <string name="settings_pages_description">Включённые кнопки отображаются на странице в указанном порядке. Остальные находятся в меню ⋮. Кнопка показывается только там, где применима.</string>
     <string name="settings_pages_tint_title">Цвета обложки</string>
     <string name="settings_pages_tint_subtitle">Оформлять страницы альбомов, плейлистов и исполнителей в цветах их обложки</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">Растягивает обложку до краёв плеера вместо квадратной карточки</string>
     <string name="settings_album_cover_mix_title">Смешивание обложек альбомов</string>
     <string name="settings_album_cover_mix_subtitle">Плавно переходит от предыдущей обложки к следующей при смене трека</string>
-    <string name="settings_full_screen_detail_cover_title">Полноэкранная обложка альбома и плейлиста</string>
-    <string name="settings_full_screen_detail_cover_subtitle">Показывает обложку целиком по всей ширине страницы вместо обрезанного баннера</string>
     <string name="settings_pages_album">Альбомы и исполнители</string>
     <string name="settings_pages_playlist">Плейлисты</string>
     <string name="settings_pages_in_bar">На странице</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">Удалить из плейлиста (только редактируемые плейлисты)</string>
     <string name="settings_quality_wifi_title">По Wi-Fi</string>
     <string name="settings_quality_mobile_title">По мобильной сети</string>
-    <string name="settings_quality_download_title">Качество загрузки</string>
     <string name="settings_quality_description">Низкое использует около 50 кбит/с, Обычное — до 128 кбит/с. Высокое воспроизводит лучший доступный поток. Lossless также переключается на копию без потерь из дополнения, если она найдена, а иначе звучит как Высокое.</string>
-    <string name="settings_quality_download_description">Применяется к новым загрузкам. Уже сохранённый на устройстве трек воспроизводится из локальной копии.</string>
-    <string name="audio_quality_auto">Автоматически</string>
     <string name="audio_quality_normal">Обычное</string>
-    <string name="audio_quality_very_high">Очень высокое (до AAC 256 кбит/с)</string>
     <string name="history_title">История прослушивания</string>
     <string name="history_today">Сегодня</string>
     <string name="history_yesterday">Вчера</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">Аккаунты</string>
     <string name="google_connect_title">Подключить аккаунт Google</string>
     <string name="google_connect_subtitle">Ваши плейлисты YouTube Music в Melo, синхронизированные с аккаунтом.</string>
-    <string name="google_connected_subtitle">Аккаунт Google</string>
     <string name="google_disconnect_title">Отключить аккаунт Google</string>
     <string name="google_disconnect_subtitle">Удаляет сессию с этого устройства. Ваши плейлисты остаются в YouTube Music.</string>
     <string name="google_signin_title">Аккаунт Google</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">Альбом</string>
     <string name="search_history_kind_artist">Исполнитель</string>
     <string name="search_history_kind_playlist">Плейлист</string>
-    <string name="search_local_section">На этом устройстве</string>
     <string name="artist_monthly_listeners">Слушателей в месяц: %1$s</string>
     <string name="artist_popular">Популярное</string>
     <string name="artist_popular_releases">Популярные релизы</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">Участвует в альбомах</string>
     <string name="artist_about">Об исполнителе</string>
     <string name="artist_world_rank">#%1$d в мире</string>
-    <string name="artist_show_all">Показать все (%1$d)</string>
     <string name="artist_show_less">Свернуть</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$d трек не удалось добавить: YouTube Music отклонил его.</item>
@@ -490,7 +458,6 @@
     <string name="settings_search_sources_subtitle">Показывать строку источников над результатами. Нажмите на значок источника в заголовке для переключения.</string>
     <string name="search_source_picker_cd">Текущий источник поиска: %1$s. Нажмите, чтобы переключить.</string>
     <string name="settings_privacy_title">Конфиденциальность</string>
-    <string name="settings_privacy_subtitle">Анонимная статистика воспроизведения</string>
     <string name="settings_discord_title">Присоединиться к Discord Melo</string>
     <string name="settings_discord_subtitle">Общайтесь с сообществом и узнавайте о новых релизах.</string>
     <string name="settings_analytics_title">Отправлять аналитику использования</string>

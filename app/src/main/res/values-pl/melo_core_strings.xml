@@ -9,10 +9,7 @@
     <string name="local_permission_action">Zezwól</string>
     <string name="local_empty">Nie znaleziono plików audio na tym urządzeniu.</string>
     <string name="badge_local">Wielousługowa</string>
-    <string name="playlist_new">Nowa playlista wielousługowa</string>
     <string name="playlist_name">Nazwa playlisty</string>
-    <string name="playlist_create">Utwórz</string>
-    <string name="playlist_rename">Zmień nazwę</string>
     <string name="playlist_delete">Usuń playlistę</string>
     <string name="playlist_delete_confirm">Usunąć „%1$s” z tego urządzenia?</string>
     <string name="playlist_add_to">Dodaj do playlisty</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">Bez podglądu</string>
     <string name="settings_carousel_one">Jedna strona</string>
     <string name="settings_carousel_two">Obie strony</string>
-    <string name="settings_navbar_floating">Pływający</string>
-    <string name="settings_navbar_full">Pełna szerokość</string>
     <string name="settings_quality_lists_title">Jakość na listach</string>
     <string name="settings_quality_lists_subtitle">Pokazuj format, np. bezstratny, obok utworów o znanej jakości.</string>
     <string name="settings_lyrics_sources_section">Źródła tekstów</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">Usuń pobrany</string>
     <string name="download_started">Rozpoczęto pobieranie</string>
     <string name="download_failed">Nie udało się pobrać „%1$s”.</string>
-    <string name="cast_local_only">Google Cast obsługuje tylko pliki lokalne: ten utwór pozostaje na telefonie.</string>
     <string name="lib_unavailable">Biblioteka jest niedostępna.</string>
     <string name="view_section">Widok</string>
     <string name="view_as_list">Pokaż jako listę</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">Twoje albumy</string>
     <string name="home_artists">Twoi wykonawcy</string>
     <string name="home_for_you_title">Wybrane dla Ciebie</string>
-    <string name="home_for_you_description">Spersonalizowane miksy, nowości, nastroje i stacje dopasowane do tego, czego słuchasz.</string>
-    <string name="home_speed_dial_title">Szybki wybór</string>
     <string name="home_category_empty">Brak rekomendacji dla tej kategorii.</string>
     <string name="home_speed_dial_page">Strona %1$d z %2$d</string>
     <string name="home_speed_dial_lucky">Szczęśliwy traf</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">Połączono</string>
     <string name="home_account_not_connected">Nie połączono</string>
     <string name="home_speed_dial_history_description">Ostatnio odtwarzane.</string>
-    <string name="home_dial_page">%1$d z %2$d</string>
     <string name="home_personalized_feed_title">Twój kanał YouTube Music</string>
     <string name="home_dial_customize">Dostosuj Szybki wybór</string>
     <string name="home_dial_speed_dial">Pokazuj Szybki wybór</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">Wiersze na stronę</string>
-    <string name="home_dial_rows_value">%1$d wiersze</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">Pokazuj tytuły kafelków</string>
     <string name="home_dial_pin_icon">Pokazuj ikony przypięcia</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">Wstecz</string>
     <string name="home_recent_feed_title">Ostatnio odtwarzane</string>
     <string name="home_recent_feed_open_all">Otwórz historię słuchania</string>
-    <string name="home_spotify_mix_tag">Stworzone dla Ciebie</string>
     <string name="home_new_music_tag">Nowa muzyka</string>
-    <string name="home_radio_eyebrow">Na podstawie Twoich odsłuchów</string>
     <string name="home_new_release_tag">Nowość od wykonawcy, którego słuchasz</string>
-    <string name="home_youtube_mix_tag">Miks YouTube Music</string>
-    <string name="home_youtube_radio_tag">Radio YouTube Music</string>
-    <string name="home_artist_radio_tag">Radio powiązanego wykonawcy</string>
     <string name="home_find_your_mood">Znajdź swój nastrój</string>
-    <string name="home_find_your_mood_description">Odtwórz miks z półek nastrojów YouTube Music.</string>
     <string name="home_mood_energy">Energia</string>
     <string name="home_mood_relax">Relaks</string>
     <string name="home_mood_feeling_blue">Chandra</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">Pokaż wszystkie</string>
     <string name="home_close_moods">Zamknij</string>
     <string name="home_mood_offline">Połącz się z internetem, aby odtworzyć miks nastroju.</string>
-    <string name="home_radio_title">Zainspirowane: %1$s</string>
-    <string name="home_radio_from">Od: %1$s</string>
     <string name="code_prompt">Kod weryfikacyjny Spotify</string>
     <string name="code_label">Kod Spotify</string>
     <string name="code_confirm">Potwierdź kod</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">Odwrócona kolejność</string>
     <string name="offline_mode_title">Tryb offline</string>
     <string name="offline_mode_description">Odtwarzaj muzykę z urządzenia i wstrzymaj połączenia sieciowe Melo.</string>
-    <string name="audio_cache_entire_queue">Wstępnie ładuj całą kolejkę</string>
-    <string name="audio_cache_entire_queue_description">Przechowuj pełne utwory w granicach limitu pamięci podręcznej. Pobrane są chronione przed czyszczeniem.</string>
     <string name="audio_cache_mobile">Ładuj z wyprzedzeniem w sieci komórkowej</string>
     <string name="audio_cache_mobile_description">Zezwalaj na pobieranie pełnych utworów przy połączeniu taryfowym. Po wyłączeniu kończony jest tylko bieżący utwór.</string>
     <string name="spotify_playlist_edit">Edytuj playlistę Spotify</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">Ten link nie jest playlistą YouTube, YouTube Music ani Spotify.</string>
     <string name="spotify_link_unavailable">Melo nie mogło otworzyć tego linku Spotify.</string>
     <string name="share_spotify_link">Otwórz link Spotify w Melo</string>
-    <string name="settings_link_handling_section">Obsługa linków</string>
     <string name="settings_spotify_links_title">Linki Spotify</string>
     <string name="settings_spotify_links_subtitle">Zarządzaj tym, czy linki Spotify kliknięte w innych aplikacjach otwierają się w Melo.</string>
     <string name="import_default_name">Zaimportowana playlista</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Playlisty Spotify</string>
     <string name="home_local_files">Pliki na tym urządzeniu</string>
     <string name="settings_home_title">Ekran główny</string>
-    <string name="settings_home_subtitle">Półki, kolejność, układ i rozmiar</string>
     <string name="shelf_move_up">Przesuń w górę</string>
     <string name="shelf_move_down">Przesuń w dół</string>
     <string name="shelf_reset">Przywróć domyślny ekran główny</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">Przeciągaj utwory, aby zmienić ich kolejność.</string>
     <string name="playlist_reorder_done">Gotowe</string>
     <string name="settings_pages_title">Strony albumów i playlist</string>
-    <string name="settings_pages_subtitle">Wyświetlane przyciski i ich kolejność</string>
     <string name="settings_pages_description">Włączone przyciski są widoczne na stronie w tej kolejności. Pozostałe znajdują się w menu ⋮. Przycisk pojawia się tylko tam, gdzie ma zastosowanie.</string>
     <string name="settings_pages_tint_title">Kolory okładek</string>
     <string name="settings_pages_tint_subtitle">Barwienie stron albumów, playlist i wykonawców kolorami ich okładki</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">Rozciąga okładkę do krawędzi odtwarzacza zamiast kwadratowej karty</string>
     <string name="settings_album_cover_mix_title">Przenikanie okładek</string>
     <string name="settings_album_cover_mix_subtitle">Płynnie przechodzi z poprzedniej okładki w następną przy zmianie utworu</string>
-    <string name="settings_full_screen_detail_cover_title">Pełnoekranowa okładka albumu i playlisty</string>
-    <string name="settings_full_screen_detail_cover_subtitle">Pokazuje całą okładkę na stronie zamiast przyciętego banera</string>
     <string name="settings_pages_album">Albumy i wykonawcy</string>
     <string name="settings_pages_playlist">Playlisty</string>
     <string name="settings_pages_in_bar">Na stronie</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">Usuń z playlisty (tylko edytowalne playlisty)</string>
     <string name="settings_quality_wifi_title">Przez Wi-Fi</string>
     <string name="settings_quality_mobile_title">Przez dane komórkowe</string>
-    <string name="settings_quality_download_title">Jakość pobierania</string>
     <string name="settings_quality_description">Niska używa ok. 50 kbit/s, a Normalna do 128 kbit/s. Wysoka odtwarza najlepszy dostępny strumień. Bezstratna przełącza także na bezstratną kopię z dodatku, jeśli istnieje, a w przeciwnym razie działa jak Wysoka.</string>
-    <string name="settings_quality_download_description">Dotyczy nowych pobrań. Utwór zapisany już na urządzeniu odtwarza się z lokalnej kopii.</string>
-    <string name="audio_quality_auto">Automatyczna</string>
     <string name="audio_quality_normal">Normalna</string>
-    <string name="audio_quality_very_high">Bardzo wysoka (do AAC 256 kbit/s)</string>
     <string name="history_title">Historia słuchania</string>
     <string name="history_today">Dzisiaj</string>
     <string name="history_yesterday">Wczoraj</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">Konta</string>
     <string name="google_connect_title">Połącz konto Google</string>
     <string name="google_connect_subtitle">Twoje playlisty YouTube Music w Melo, zsynchronizowane z kontem.</string>
-    <string name="google_connected_subtitle">Konto Google</string>
     <string name="google_disconnect_title">Odłącz konto Google</string>
     <string name="google_disconnect_subtitle">Usuwa sesję z tego urządzenia. Twoje playlisty zostają w YouTube Music.</string>
     <string name="google_signin_title">Konto Google</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">Album</string>
     <string name="search_history_kind_artist">Wykonawca</string>
     <string name="search_history_kind_playlist">Playlista</string>
-    <string name="search_local_section">Na tym urządzeniu</string>
     <string name="artist_monthly_listeners">%1$s słuchaczy miesięcznie</string>
     <string name="artist_popular">Popularne</string>
     <string name="artist_popular_releases">Popularne wydania</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">Występuje gościnnie</string>
     <string name="artist_about">Informacje</string>
     <string name="artist_world_rank">#%1$d na świecie</string>
-    <string name="artist_show_all">Pokaż wszystkie (%1$d)</string>
     <string name="artist_show_less">Pokaż mniej</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$d utwór nie został dodany: YouTube Music go odrzucił.</item>
@@ -490,7 +458,6 @@
     <string name="settings_search_sources_subtitle">Pokazuj pasek skrótów źródeł nad wynikami. Stuknij ikonę źródła w nagłówku, aby przełączać źródła.</string>
     <string name="search_source_picker_cd">Obecne wyszukiwanie: %1$s. Stuknij, aby przełączyć źródło.</string>
     <string name="settings_privacy_title">Prywatność</string>
-    <string name="settings_privacy_subtitle">Anonimowe statystyki odtwarzania</string>
     <string name="settings_discord_title">Dołącz do Discorda Melo</string>
     <string name="settings_discord_subtitle">Rozmawiaj ze społecznością i śledź aktualizacje wydań.</string>
     <string name="settings_analytics_title">Udostępniaj statystyki użycia</string>

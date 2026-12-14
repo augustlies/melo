@@ -9,10 +9,7 @@
     <string name="local_permission_action">Permite</string>
     <string name="local_empty">Nu s-au găsit fișiere audio pe acest dispozitiv.</string>
     <string name="badge_local">Multi-serviciu</string>
-    <string name="playlist_new">Playlist multi-serviciu nou</string>
     <string name="playlist_name">Numele playlistului</string>
-    <string name="playlist_create">Creează</string>
-    <string name="playlist_rename">Redenumește</string>
     <string name="playlist_delete">Șterge playlistul</string>
     <string name="playlist_delete_confirm">Ștergi „%1$s” de pe acest dispozitiv?</string>
     <string name="playlist_add_to">Adaugă într-un playlist</string>
@@ -27,8 +24,6 @@
     <string name="settings_carousel_none">Fără previzualizare</string>
     <string name="settings_carousel_one">O parte</string>
     <string name="settings_carousel_two">Ambele părți</string>
-    <string name="settings_navbar_floating">Plutitoare</string>
-    <string name="settings_navbar_full">Lățime completă</string>
     <string name="settings_quality_lists_title">Calitatea în liste</string>
     <string name="settings_quality_lists_subtitle">Afișează formatul, cum ar fi lossless, lângă piesele a căror calitate este cunoscută.</string>
     <string name="settings_lyrics_sources_section">Surse de versuri</string>
@@ -60,7 +55,6 @@
     <string name="download_remove">Elimină descărcarea</string>
     <string name="download_started">Descărcare pornită</string>
     <string name="download_failed">„%1$s” nu a putut fi descărcată.</string>
-    <string name="cast_local_only">Google Cast primește doar fișiere locale: această piesă rămâne pe telefon.</string>
     <string name="lib_unavailable">Bibliotecă indisponibilă.</string>
     <string name="view_section">Vizualizare</string>
     <string name="view_as_list">Afișează ca listă</string>
@@ -93,8 +87,6 @@
     <string name="home_albums">Albumele tale</string>
     <string name="home_artists">Artiștii tăi</string>
     <string name="home_for_you_title">Recomandări de top pentru tine</string>
-    <string name="home_for_you_description">Mixuri personale, lansări noi, stări de spirit și posturi modelate după ce asculți.</string>
-    <string name="home_speed_dial_title">Apelare rapidă</string>
     <string name="home_category_empty">Încă nu există recomandări pentru această categorie.</string>
     <string name="home_speed_dial_page">Pagina %1$d din %2$d</string>
     <string name="home_speed_dial_lucky">Mă simt norocos</string>
@@ -104,7 +96,6 @@
     <string name="home_account_connected">Conectat</string>
     <string name="home_account_not_connected">Neconectat</string>
     <string name="home_speed_dial_history_description">Ascultate recent.</string>
-    <string name="home_dial_page">%1$d din %2$d</string>
     <string name="home_personalized_feed_title">Feedul tău YouTube Music</string>
     <string name="home_dial_customize">Personalizează Apelarea rapidă</string>
     <string name="home_dial_speed_dial">Afișează Apelarea rapidă</string>
@@ -122,7 +113,6 @@
     <string name="home_dial_source_youtube">YT Music</string>
     <string name="home_dial_source_spotify">Spotify</string>
     <string name="home_dial_rows">Rânduri pe pagină</string>
-    <string name="home_dial_rows_value">%1$d rânduri</string>
     <string name="home_dial_grid_value">3 × %1$d</string>
     <string name="home_dial_labels">Afișează titlurile dalelor</string>
     <string name="home_dial_pin_icon">Afișează insignele de fixare</string>
@@ -168,15 +158,9 @@
     <string name="podcasts_back">Înapoi</string>
     <string name="home_recent_feed_title">Ascultate recent</string>
     <string name="home_recent_feed_open_all">Deschide istoricul de ascultare</string>
-    <string name="home_spotify_mix_tag">Creat pentru tine</string>
     <string name="home_new_music_tag">Muzică nouă</string>
-    <string name="home_radio_eyebrow">Pe baza ascultărilor tale</string>
     <string name="home_new_release_tag">Lansare nouă de la un artist pe care îl asculți</string>
-    <string name="home_youtube_mix_tag">Mix YouTube Music</string>
-    <string name="home_youtube_radio_tag">Radio YouTube Music</string>
-    <string name="home_artist_radio_tag">Radio artist asociat</string>
     <string name="home_find_your_mood">Găsește-ți starea de spirit</string>
-    <string name="home_find_your_mood_description">Redă un mix din secțiunile de stare de spirit YouTube Music.</string>
     <string name="home_mood_energy">Energie</string>
     <string name="home_mood_relax">Relaxare</string>
     <string name="home_mood_feeling_blue">Melancolie</string>
@@ -216,8 +200,6 @@
     <string name="home_show_all_moods">Afișează tot</string>
     <string name="home_close_moods">Închide</string>
     <string name="home_mood_offline">Conectează-te la internet pentru a reda un mix de stare de spirit.</string>
-    <string name="home_radio_title">Inspirat de %1$s</string>
-    <string name="home_radio_from">De %1$s</string>
     <string name="code_prompt">Cod de verificare Spotify</string>
     <string name="code_label">Cod Spotify</string>
     <string name="code_confirm">Confirmă codul</string>
@@ -260,8 +242,6 @@
     <string name="playlist_sort_reversed">Ordine inversă</string>
     <string name="offline_mode_title">Mod offline</string>
     <string name="offline_mode_description">Redă muzica de pe acest dispozitiv și pune în pauză conexiunile de rețea Melo.</string>
-    <string name="audio_cache_entire_queue">Preîncarcă întreaga coadă</string>
-    <string name="audio_cache_entire_queue_description">Păstrează piese complete în limita dimensiunii cache-ului. Descărcările sunt protejate împotriva curățării cache-ului.</string>
     <string name="audio_cache_mobile">Preîncarcă pe date mobile</string>
     <string name="audio_cache_mobile_description">Permite piese complete pe conexiuni contorizate. Când este dezactivat, se finalizează doar piesa curentă.</string>
     <string name="spotify_playlist_edit">Editează playlistul Spotify</string>
@@ -321,7 +301,6 @@
     <string name="import_unknown_link">Acest link nu este un playlist YouTube, YouTube Music sau Spotify.</string>
     <string name="spotify_link_unavailable">Melo nu a putut deschide acest link Spotify.</string>
     <string name="share_spotify_link">Deschide linkul Spotify în Melo</string>
-    <string name="settings_link_handling_section">Gestionarea linkurilor</string>
     <string name="settings_spotify_links_title">Linkuri Spotify</string>
     <string name="settings_spotify_links_subtitle">Gestionează dacă linkurile Spotify atinse în alte aplicații se deschid în Melo.</string>
     <string name="import_default_name">Playlist importat</string>
@@ -339,7 +318,6 @@
     <string name="home_spotify_playlists">Playlisturi Spotify</string>
     <string name="home_local_files">Fișiere de pe acest dispozitiv</string>
     <string name="settings_home_title">Acasă</string>
-    <string name="settings_home_subtitle">Secțiuni, ordine, aspect și dimensiune</string>
     <string name="shelf_move_up">Mută în sus</string>
     <string name="shelf_move_down">Mută în jos</string>
     <string name="shelf_reset">Restabilește ecranul Acasă implicit</string>
@@ -353,7 +331,6 @@
     <string name="playlist_reorder_hint">Trage piesele pentru a le reordona.</string>
     <string name="playlist_reorder_done">Gata</string>
     <string name="settings_pages_title">Pagini de album și playlist</string>
-    <string name="settings_pages_subtitle">Butoanele afișate și ordinea lor</string>
     <string name="settings_pages_description">Butoanele activate sunt afișate pe pagină, în această ordine. Celelalte se află în meniul ⋮. Un buton apare doar acolo unde se aplică.</string>
     <string name="settings_pages_tint_title">Culorile coperții</string>
     <string name="settings_pages_tint_subtitle">Colorează paginile de album, playlist și artist în culorile coperții lor</string>
@@ -361,8 +338,6 @@
     <string name="settings_full_screen_cover_art_subtitle">Întinde coperta până la marginile playerului în locul unui card pătrat</string>
     <string name="settings_album_cover_mix_title">Amestec copertă album</string>
     <string name="settings_album_cover_mix_subtitle">Îmbină coperta următoare cu precedenta când se schimbă piesa</string>
-    <string name="settings_full_screen_detail_cover_title">Copertă de album și playlist pe tot ecranul</string>
-    <string name="settings_full_screen_detail_cover_subtitle">Afișează întreaga copertă pe pagină în locul unui banner decupat</string>
     <string name="settings_pages_album">Albume și artiști</string>
     <string name="settings_pages_playlist">Playlisturi</string>
     <string name="settings_pages_in_bar">Pe pagină</string>
@@ -379,12 +354,8 @@
     <string name="swipe_action_remove">Elimină din playlist (doar playlisturi editabile)</string>
     <string name="settings_quality_wifi_title">Pe Wi-Fi</string>
     <string name="settings_quality_mobile_title">Pe date mobile</string>
-    <string name="settings_quality_download_title">Calitate descărcare</string>
     <string name="settings_quality_description">Scăzută folosește aproximativ 50 kbit/s, iar Normală până la 128 kbit/s. Ridicată redă cel mai bun flux disponibil. Lossless trece și la copia lossless a unei extensii atunci când este găsită una, iar altfel redă ca Ridicată.</string>
-    <string name="settings_quality_download_description">Se aplică descărcărilor noi. O piesă deja aflată pe dispozitiv este redată din copia sa stocată.</string>
-    <string name="audio_quality_auto">Automată</string>
     <string name="audio_quality_normal">Normală</string>
-    <string name="audio_quality_very_high">Foarte ridicată (până la AAC 256 kbit/s)</string>
     <string name="history_title">Istoric de ascultare</string>
     <string name="history_today">Astăzi</string>
     <string name="history_yesterday">Ieri</string>
@@ -398,7 +369,6 @@
     <string name="settings_accounts_title">Conturi</string>
     <string name="google_connect_title">Conectează un cont Google</string>
     <string name="google_connect_subtitle">Playlisturile tale YouTube Music în Melo, sincronizate cu contul.</string>
-    <string name="google_connected_subtitle">Cont Google</string>
     <string name="google_disconnect_title">Deconectează contul Google</string>
     <string name="google_disconnect_subtitle">Elimină sesiunea de pe acest dispozitiv. Playlisturile tale rămân pe YouTube Music.</string>
     <string name="google_signin_title">Cont Google</string>
@@ -464,7 +434,6 @@
     <string name="search_history_kind_album">Album</string>
     <string name="search_history_kind_artist">Artist</string>
     <string name="search_history_kind_playlist">Playlist</string>
-    <string name="search_local_section">Pe acest dispozitiv</string>
     <string name="artist_monthly_listeners">%1$s ascultători lunari</string>
     <string name="artist_popular">Populare</string>
     <string name="artist_popular_releases">Lansări populare</string>
@@ -473,7 +442,6 @@
     <string name="artist_appears_on">Apare pe</string>
     <string name="artist_about">Despre</string>
     <string name="artist_world_rank">#%1$d în lume</string>
-    <string name="artist_show_all">Afișează tot (%1$d)</string>
     <string name="artist_show_less">Afișează mai puțin</string>
     <plurals name="youtube_tracks_refused">
         <item quantity="one">%1$d piesă nu a putut fi adăugată: YouTube Music a refuzat-o.</item>
@@ -489,7 +457,6 @@
     <string name="settings_search_sources_subtitle">Afișează rândul cu scurtături pentru sursă deasupra rezultatelor. Atinge pictograma sursei din antet pentru a schimba sursa.</string>
     <string name="search_source_picker_cd">Se caută acum: %1$s. Atinge pentru a schimba sursa.</string>
     <string name="settings_privacy_title">Confidențialitate</string>
-    <string name="settings_privacy_subtitle">Statistici anonime de redare</string>
     <string name="settings_discord_title">Intră pe Discordul Melo</string>
     <string name="settings_discord_subtitle">Discută cu comunitatea și primește noutăți despre versiuni.</string>
     <string name="settings_analytics_title">Distribuie analize de utilizare</string>
