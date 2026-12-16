@@ -163,11 +163,13 @@ fun Modifier.meloPageGlass(shape: Shape): Modifier = composed {
 fun MeloPageScaffold(
     topBar: @Composable () -> Unit,
     modifier: Modifier = Modifier,
+    /** False keeps the bar in place while the page scrolls, for a page with something held under it. */
+    barScrollsAway: Boolean = true,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val scrolled = rememberScrolledUnder()
     Scaffold(
-        modifier = modifier.fillMaxSize().nestedScroll(scrolled.connection),
+        modifier = modifier.fillMaxSize().then(if (barScrollsAway) Modifier.nestedScroll(scrolled.connection) else Modifier),
         containerColor = pageBackground(),
         topBar = {
             Box(Modifier.offset { androidx.compose.ui.unit.IntOffset(0, scrolled.offsetPx.toInt()) }) { topBar() }

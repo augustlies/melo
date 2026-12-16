@@ -88,6 +88,7 @@ class BackupManager(
                 put("addons", JSONArray(AddonStore.get(app).exportJson()))
                 put("audiobooks", JSONArray(AudiobookProgress.exportJson(app)))
                 history?.let { put("listeningHistory", it.exportJson()) }
+                put("listeningStats", `in`.melo.data.stats.ListeningStats.store(app).exportJson())
                 // The lyrics screen's display options, and the songs rated down, playlist sorts and lyrics timing.
                 put("lyricsDisplay", BackupPrefs.encode(app.dataStore.data.first().asMap().mapKeys { it.key.name }))
                 put("uiSettings", BackupPrefs.encode(uiPrefs.all.filterKeys(BackupPrefs::isUiChoice)))
@@ -134,6 +135,7 @@ class BackupManager(
         restoredAddons?.let { AddonStore.get(app).replaceAll(it) }
         restoredBooks?.let { AudiobookProgress.restore(app, it) }
         restoredHistory?.let { history?.replaceAll(it) }
+        root.optJSONObject("listeningStats")?.let { `in`.melo.data.stats.ListeningStats.store(app).replaceAll(it) }
         // Backups from before the Library kept its arrangement leave the current one alone.
         root.optJSONObject("library")?.let { saved -> library?.update { decodeLibraryPrefs(saved.toString()) } }
         root.optJSONObject("lyricsDisplay")?.let { saved ->

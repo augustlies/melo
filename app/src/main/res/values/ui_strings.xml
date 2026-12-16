@@ -303,6 +303,7 @@
     <string name="settings_app_language_subtitle">Choose the language used across Melo.</string>
     <string name="settings_app_theme_title">Theme</string>
     <string name="settings_app_theme_subtitle">Use your system setting or choose light or dark mode.</string>
+    <string name="settings_app_theme_subtitle_vibrant">Use your system setting or choose light or dark mode. Vibrant colours the app from the song that is playing.</string>
     <string name="settings_auto_rotate_patterns_subtitle">Cycle through collage patterns each time you visit Home.</string>
     <string name="settings_auto_rotate_patterns_title">Rotate patterns</string>
     <string name="settings_carousel_style_title">Carousel style</string>
@@ -338,6 +339,14 @@
     <string name="settings_lyrics_screen_section">Lyrics Screen</string>
     <string name="settings_navigation_bar_section">Navigation Bar</string>
     <string name="settings_now_playing_section">Now Playing</string>
+    <string name="settings_preview_caption">Preview</string>
+    <string name="settings_preview_player_description">Preview of the player with these settings</string>
+    <string name="settings_preview_hide">Hide preview</string>
+    <string name="settings_preview_show">Show preview</string>
+    <string name="settings_preview_sample_title">Sample song</string>
+    <string name="settings_preview_sample_artist">Melo</string>
+    <string name="settings_preview_page_description">A Library page with these settings</string>
+    <string name="settings_preview_home_description">Home with these Speed Dial and tab bar settings</string>
     <string name="settings_player_artwork_gradient_title">Player artwork gradient</string>
     <string name="settings_player_artwork_gradient_subtitle">Blend the cover’s colors behind the player</string>
     <string name="settings_player_backdrop_title">Player background</string>
@@ -607,7 +616,7 @@
     <string name="settings_quick_theme_melo">Melo</string>
     <string name="settings_quick_theme_apple">Apple</string>
     <string name="settings_quick_theme_google">Google</string>
-    <string name="settings_quick_theme_brutalism">Neo-Brutalism</string>
+    <string name="settings_quick_theme_brutalism">Brutalist</string>
     <string name="settings_quick_theme_custom">Custom</string>
     <string name="mini_player_connecting_device">Connecting to device…</string>
     <string name="mini_player_cd_cover">Cover of %1$s</string>

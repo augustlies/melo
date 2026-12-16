@@ -139,13 +139,20 @@ internal fun rememberSheetThemeState(
     // accents on it; with no cover (or the player theme not set to the artwork) it uses its own
     // paper. The mini player stays the yellow bar.
     val brutal = `in`.melo.ui.theme.isBrutalDesign()
-    val rawAlbumColorScheme = if (brutal) brutalPlayerTargetScheme(
-        isAlbumArtTheme = isAlbumArtTheme,
-        hasAlbumArt = hasAlbumArt,
-        currentSongActiveScheme = currentSongActiveScheme,
-        lastAlbumScheme = lastAlbumSchemeSnapshot,
-        isDarkTheme = isDarkTheme,
-    ) else resolvePlayerSheetTargetScheme(
+    // Neo-Brutalism builds a new scheme for the player each time it is asked, so it is built once
+    // per change of what it depends on. A new scheme on every recomposition would restart the
+    // colour animation below from the start on every frame: the player would keep the colours it
+    // had before a theme or design change, and recompose without end.
+    val brutalAlbumScheme = if (brutal) remember(isAlbumArtTheme, hasAlbumArt, currentSongActiveScheme, lastAlbumSchemeSnapshot, isDarkTheme) {
+        brutalPlayerTargetScheme(
+            isAlbumArtTheme = isAlbumArtTheme,
+            hasAlbumArt = hasAlbumArt,
+            currentSongActiveScheme = currentSongActiveScheme,
+            lastAlbumScheme = lastAlbumSchemeSnapshot,
+            isDarkTheme = isDarkTheme,
+        )
+    } else null
+    val rawAlbumColorScheme = brutalAlbumScheme ?: resolvePlayerSheetTargetScheme(
         isAlbumArtTheme = isAlbumArtTheme,
         hasAlbumArt = hasAlbumArt,
         currentSongActiveScheme = currentSongActiveScheme,
@@ -153,7 +160,8 @@ internal fun rememberSheetThemeState(
         systemColorScheme = systemColorScheme
     )
 
-    val rawMiniPlayerScheme = if (brutal) `in`.melo.ui.theme.brutalMiniPlayerScheme() else resolvePlayerSheetTargetScheme(
+    val brutalMiniScheme = remember { `in`.melo.ui.theme.brutalMiniPlayerScheme() }
+    val rawMiniPlayerScheme = if (brutal) brutalMiniScheme else resolvePlayerSheetTargetScheme(
         isAlbumArtTheme = isAlbumArtTheme,
         hasAlbumArt = hasAlbumArt,
         currentSongActiveScheme = currentSongActiveScheme,

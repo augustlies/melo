@@ -329,6 +329,8 @@ internal fun HomeSpeedDial(
     onMissingArtwork: ((Music) -> Unit)? = null,
     loading: Boolean = false,
     onScrollToFeed: (() -> Unit)? = null,
+    /** False keeps the tiles still instead of rising in, and leaves the launch's first entrance to Home. */
+    entrance: Boolean = true,
     modifier: Modifier = Modifier,
 ) {
     if (!loading && entries.isEmpty() && categoryChips.isEmpty() && title == null && !hasLuckyTile && !showHistoryTile) return
@@ -347,8 +349,8 @@ internal fun HomeSpeedDial(
     // The first time a dial shows its tiles after launch they rise in row by row; after that
     // (tab switches, coming back from a page) they are simply there.
     val reducedMotion = LocalReducedMotion.current
-    val entering = remember(loading || slots.isEmpty()) { !loading && slots.isNotEmpty() && !reducedMotion && !dialEnteredThisLaunch }
-    if (!loading && slots.isNotEmpty()) SideEffect { dialEnteredThisLaunch = true }
+    val entering = remember(loading || slots.isEmpty()) { entrance && !loading && slots.isNotEmpty() && !reducedMotion && !dialEnteredThisLaunch }
+    if (entrance && !loading && slots.isNotEmpty()) SideEffect { dialEnteredThisLaunch = true }
 
     // Landscape lays a page's tiles out in more columns and fewer rows (12 as 6 by 2, 9 in one
     // row), so they keep a usable size in the little height there is. The order stays the same.

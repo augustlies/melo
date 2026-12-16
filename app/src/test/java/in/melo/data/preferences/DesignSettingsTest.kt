@@ -45,6 +45,27 @@ class DesignSettingsTest {
         assertEquals(AppSettings.PROGRESS_WAVE, DesignSettings.shownProgressStyle(AppSettings.PROGRESS_WAVE, AppSettings.DESIGN_MATERIAL))
     }
 
+    @Test fun brutalistOffersNoVibrant() {
+        assertEquals(
+            listOf(AppSettings.THEME_SYSTEM, AppSettings.THEME_LIGHT, AppSettings.THEME_DARK),
+            DesignSettings.themeModes(under(QuickTheme.NEO_BRUTALISM)),
+        )
+        for (theme in listOf(QuickTheme.MELO, QuickTheme.APPLE, QuickTheme.GOOGLE)) {
+            assertTrue(theme.name, AppSettings.THEME_VIBRANT in DesignSettings.themeModes(under(theme)))
+        }
+    }
+
+    @Test fun aSavedVibrantReadsAsDarkUnderBrutalistAndIsKeptElsewhere() {
+        assertEquals(AppSettings.THEME_DARK, DesignSettings.shownThemeMode(AppSettings.THEME_VIBRANT, AppSettings.DESIGN_BRUTAL))
+        assertEquals(AppSettings.THEME_VIBRANT, DesignSettings.shownThemeMode(AppSettings.THEME_VIBRANT, AppSettings.DESIGN_MELO))
+        assertEquals(AppSettings.THEME_VIBRANT, DesignSettings.shownThemeMode(AppSettings.THEME_VIBRANT, AppSettings.DESIGN_MATERIAL))
+    }
+
+    @Test fun anUnknownThemeModeIsLeftUnmarked() {
+        val shown = DesignSettings.shownThemeMode("sepia", AppSettings.DESIGN_MELO)
+        assertFalse(shown in DesignSettings.themeModes(AppSettings.DESIGN_MELO))
+    }
+
     @Test fun speedDialTilesAreDrawnPlainUnderGoogleOnly() {
         assertEquals(AppSettings.DIAL_TILE_STYLE_PLAIN, DesignSettings.drawnDialTileStyle(AppSettings.DIAL_TILE_STYLE_GLASS, AppSettings.DESIGN_MATERIAL))
         assertEquals(AppSettings.DIAL_TILE_STYLE_GLASS, DesignSettings.drawnDialTileStyle(AppSettings.DIAL_TILE_STYLE_GLASS, AppSettings.DESIGN_MELO))

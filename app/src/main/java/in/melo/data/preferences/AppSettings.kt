@@ -203,6 +203,14 @@ data class AppSettings(
     val scrobbleDelaySeconds: Int = 180,
     val scrobbleNowPlaying: Boolean = true,
     val scrobblePrimaryArtistOnly: Boolean = false,
+    /** Listening stats look up each top artist's genres on Last.fm, sending only the artist's name. */
+    val statsGenres: Boolean = false,
+    /**
+     * Keeps the next song loaded on a second player while one plays, so Next starts it at once.
+     * Off by default: it holds a second player open the whole time, which is being looked at for
+     * the sound cutting out in the background since 1.5.0.
+     */
+    val fasterSkips: Boolean = false,
     /** The language lyrics are translated into; blank follows the app language. */
     val lyricsTranslationLanguage: String = "",
     /** Translates each song's lyrics as soon as they show, without asking from the lyrics menu. */
@@ -285,7 +293,7 @@ data class AppSettings(
         .put("glassTint", glassTint).put("glassTintDarkness", glassTintDarkness.toDouble())
         .put("scrobbleMinDuration", scrobbleMinDuration).put("scrobbleDelayPercent", scrobbleDelayPercent.toDouble())
         .put("scrobbleDelaySeconds", scrobbleDelaySeconds).put("scrobbleNowPlaying", scrobbleNowPlaying)
-        .put("scrobblePrimaryArtistOnly", scrobblePrimaryArtistOnly)
+        .put("scrobblePrimaryArtistOnly", scrobblePrimaryArtistOnly).put("statsGenres", statsGenres).put("fasterSkips", fasterSkips)
         .put("lyricsTranslationLanguage", lyricsTranslationLanguage)
         .put("autoTranslateLyrics", autoTranslateLyrics)
         .put("discordRpcEnabled", discordRpcEnabled).put("discordUseDetails", discordUseDetails)
@@ -464,6 +472,8 @@ data class AppSettings(
                 scrobbleDelaySeconds = json.optInt("scrobbleDelaySeconds", d.scrobbleDelaySeconds).coerceIn(30, 600),
                 scrobbleNowPlaying = json.optBoolean("scrobbleNowPlaying", d.scrobbleNowPlaying),
                 scrobblePrimaryArtistOnly = json.optBoolean("scrobblePrimaryArtistOnly", d.scrobblePrimaryArtistOnly),
+                statsGenres = json.optBoolean("statsGenres", d.statsGenres),
+                fasterSkips = json.optBoolean("fasterSkips", d.fasterSkips),
                 lyricsTranslationLanguage = json.optString("lyricsTranslationLanguage", d.lyricsTranslationLanguage),
                 autoTranslateLyrics = json.optBoolean("autoTranslateLyrics", d.autoTranslateLyrics),
                 discordUseDetails = json.optBoolean("discordUseDetails", d.discordUseDetails),

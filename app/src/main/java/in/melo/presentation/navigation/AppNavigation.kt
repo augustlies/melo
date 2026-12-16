@@ -95,6 +95,7 @@ fun AppNavigation(
         }
         composable(Screen.Settings.route) { SettingsScreen(model, navController) }
         composable(Screen.History.route) { `in`.melo.presentation.screens.HistoryScreen(model, navController) }
+        composable(Screen.ListeningStats.route) { `in`.melo.presentation.screens.ListeningStatsScreen(model, navController) }
         composable(Screen.GoogleSignIn.route) { `in`.melo.presentation.screens.GoogleSignInScreen(model, navController) }
         composable(Screen.DiscordLogin.route) { `in`.melo.presentation.screens.DiscordLoginScreen(model, navController) }
         composable(

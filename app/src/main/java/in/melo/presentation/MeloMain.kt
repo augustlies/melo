@@ -172,19 +172,7 @@ fun MeloMain(model: MeloModel, pendingSharedLink: String? = null, onSharedLinkHa
     // The bar's tabs as chosen in the settings: their order, the ones switched off, and the
     // spoken-word tab as Audiobooks alone when podcasts are off.
     val commonNavItems = remember(settings.navTabOrder, settings.hiddenNavTabs, settings.podcastsEnabled, settings.audiobooksEnabled) {
-        settings.navBarTabs().map { tab ->
-            when (tab) {
-                AppSettings.TAB_EXPLORE -> BottomNavItem("Explore", R.string.nav_bar_explore, R.drawable.ic_explore_24, R.drawable.ic_explore_24, Screen.Explore)
-                AppSettings.TAB_SEARCH -> BottomNavItem("Search", R.string.nav_bar_search, R.drawable.rounded_search_24, R.drawable.rounded_search_24, Screen.Search)
-                AppSettings.TAB_LIBRARY -> BottomNavItem("Library", R.string.nav_bar_library, R.drawable.rounded_library_music_24, R.drawable.round_library_music_24, Screen.Library)
-                AppSettings.TAB_PODCASTS -> if (settings.podcastsEnabled) {
-                    BottomNavItem("Podcasts", R.string.nav_bar_podcasts, R.drawable.rounded_headphones_24, R.drawable.rounded_headphones_24, Screen.Podcasts)
-                } else {
-                    BottomNavItem("Audiobooks", R.string.audiobooks_title, R.drawable.rounded_headphones_24, R.drawable.rounded_headphones_24, Screen.Podcasts)
-                }
-                else -> BottomNavItem("Home", R.string.nav_bar_home, R.drawable.rounded_home_24, R.drawable.home_24_rounded_filled, Screen.Home)
-            }
-        }.toPersistentList()
+        navBarItems(settings)
     }
     SideEffect { `in`.melo.presentation.navigation.mainRootOrder = commonNavItems.map { it.screen.route } }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
@@ -372,15 +360,7 @@ fun MeloMain(model: MeloModel, pendingSharedLink: String? = null, onSharedLinkHa
     val ambientDark = `in`.melo.ui.theme.LocalMeloDarkTheme.current
     val nowPlayingTint = `in`.melo.ui.theme.rememberNowPlayingTint(playingArt, ambientDark)
     val ambientSongTint = nowPlayingTint.takeIf { ambientOn && playingArt != null }
-    val ambientArtColors = if (ambientSongTint != null) {
-        `in`.melo.presentation.components.player.rememberMeshPalette(playingArt).colors
-    } else null
-    val appIconContext = androidx.compose.ui.platform.LocalContext.current
-    val appIcon by remember(appIconContext) { `in`.melo.data.AppIcon.live(appIconContext) }.collectAsStateWithLifecycle()
-    val ambientPrimary = ambientSongTint ?: (appIcon ?: `in`.melo.data.AppIcon.Default).ambient
-    val ambientSecondary = if (ambientSongTint != null && !ambientArtColors.isNullOrEmpty()) {
-        ambientArtColors[0]
-    } else `in`.melo.presentation.components.ambientCompanion(ambientPrimary)
+    val (ambientPrimary, ambientSecondary) = `in`.melo.presentation.components.rememberAmbientColours(ambientSongTint, playingArt)
     // The pages are hidden under the open player, so the blobs behind them hold still there.
     val playerCoversPages by remember {
         derivedStateOf { playerViewModel.playerContentExpansionFraction.value > 0.99f }
@@ -854,6 +834,22 @@ private class BlurEffectCache {
     }
 }
 
+/** The tab bar's tabs as [settings] choose them: their order, the ones switched off, and the spoken-word tab as Audiobooks alone when podcasts are off. */
+internal fun navBarItems(settings: AppSettings): kotlinx.collections.immutable.ImmutableList<BottomNavItem> =
+    settings.navBarTabs().map { tab ->
+        when (tab) {
+            AppSettings.TAB_EXPLORE -> BottomNavItem("Explore", R.string.nav_bar_explore, R.drawable.ic_explore_24, R.drawable.ic_explore_24, Screen.Explore)
+            AppSettings.TAB_SEARCH -> BottomNavItem("Search", R.string.nav_bar_search, R.drawable.rounded_search_24, R.drawable.rounded_search_24, Screen.Search)
+            AppSettings.TAB_LIBRARY -> BottomNavItem("Library", R.string.nav_bar_library, R.drawable.rounded_library_music_24, R.drawable.round_library_music_24, Screen.Library)
+            AppSettings.TAB_PODCASTS -> if (settings.podcastsEnabled) {
+                BottomNavItem("Podcasts", R.string.nav_bar_podcasts, R.drawable.rounded_headphones_24, R.drawable.rounded_headphones_24, Screen.Podcasts)
+            } else {
+                BottomNavItem("Audiobooks", R.string.audiobooks_title, R.drawable.rounded_headphones_24, R.drawable.rounded_headphones_24, Screen.Podcasts)
+            }
+            else -> BottomNavItem("Home", R.string.nav_bar_home, R.drawable.rounded_home_24, R.drawable.home_24_rounded_filled, Screen.Home)
+        }
+    }.toPersistentList()
+
 /**
  * Returns a cached Shape instance for a quantized (top, bottom) radius pair.
  * Because the instance identity is stable while the radii don't move past a
@@ -900,7 +896,7 @@ private class NavBarShapeCache {
  * unchanged regardless of which delegate is active. The resulting Outline is
  * cached per (size, layoutDirection) so repeated draws are cheap.
  */
-private class DynamicSmoothCornerShape(
+internal class DynamicSmoothCornerShape(
     private val useSmoothCorners: Boolean,
     private val topRadius: androidx.compose.ui.unit.Dp,
     private val bottomRadius: androidx.compose.ui.unit.Dp

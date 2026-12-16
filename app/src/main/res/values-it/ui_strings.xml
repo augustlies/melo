@@ -303,6 +303,7 @@
     <string name="settings_app_language_subtitle">Scegli la lingua usata in Melo.</string>
     <string name="settings_app_theme_title">Tema</string>
     <string name="settings_app_theme_subtitle">Usa l\’impostazione di sistema o scegli la modalità chiara o scura.</string>
+    <string name="settings_app_theme_subtitle_vibrant">Usa l\’impostazione di sistema o scegli la modalità chiara o scura. Vivace colora l\’app in base al brano in riproduzione.</string>
     <string name="settings_auto_rotate_patterns_subtitle">Alterna i motivi del collage ogni volta che visiti la Home.</string>
     <string name="settings_auto_rotate_patterns_title">Ruota motivi</string>
     <string name="settings_carousel_style_title">Stile carosello</string>
@@ -338,6 +339,14 @@
     <string name="settings_lyrics_screen_section">Schermata testi</string>
     <string name="settings_navigation_bar_section">Barra di navigazione</string>
     <string name="settings_now_playing_section">In riproduzione</string>
+    <string name="settings_preview_caption">Anteprima</string>
+    <string name="settings_preview_player_description">Anteprima del player con queste impostazioni</string>
+    <string name="settings_preview_hide">Nascondi anteprima</string>
+    <string name="settings_preview_show">Mostra anteprima</string>
+    <string name="settings_preview_sample_title">Brano di esempio</string>
+    <string name="settings_preview_sample_artist">Melo</string>
+    <string name="settings_preview_page_description">Una pagina Libreria con queste impostazioni</string>
+    <string name="settings_preview_home_description">La Home con queste impostazioni di Speed Dial e della barra delle schede</string>
     <string name="settings_player_artwork_gradient_title">Sfumatura copertina del lettore</string>
     <string name="settings_player_artwork_gradient_subtitle">Fondi i colori della copertina dietro il lettore</string>
     <string name="settings_player_backdrop_title">Sfondo del lettore</string>
@@ -607,7 +616,7 @@
     <string name="settings_quick_theme_melo">Melo</string>
     <string name="settings_quick_theme_apple">Apple</string>
     <string name="settings_quick_theme_google">Google</string>
-    <string name="settings_quick_theme_brutalism">Neobrutalismo</string>
+    <string name="settings_quick_theme_brutalism">Brutalista</string>
     <string name="settings_quick_theme_custom">Personalizzato</string>
     <string name="mini_player_connecting_device">Connessione al dispositivo…</string>
     <string name="mini_player_cd_cover">Copertina di %1$s</string>

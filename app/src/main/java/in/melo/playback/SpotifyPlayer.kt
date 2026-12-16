@@ -80,8 +80,29 @@ class SpotifyPlayer(context: Context, scope: CoroutineScope) : AutoCloseable {
     private val listener = object : Player.Listener {
         override fun onEvents(player: Player, events: Player.Events) {
             if (events.contains(Player.EVENT_TIMELINE_CHANGED)) { queueChanged = true; adoptAutoLoad(player) }
+            if (events.contains(Player.EVENT_REPEAT_MODE_CHANGED) && player.repeatMode == Player.REPEAT_MODE_ALL) dropAutoplayTail(player)
             update(player)
         }
+    }
+    /**
+     * Repeat all starts the list over at its end, so the autoplay songs already added after it (autoplay
+     * adds them a few songs before the end) come out again. Left in, they played before the list came
+     * back round, as if Repeat all had not been pressed. Nothing changes while an autoplay song or a
+     * radio station plays: Repeat all then loops what is playing, and the user's own queue stays.
+     */
+    private fun dropAutoplayTail(player: Player) {
+        if (!hasRadioRecommendations) return
+        val radio = { id: String -> id in seenRadioRecommendationIds }
+        val current = player.currentMediaItem ?: return
+        if (radio(current.mediaId)) return
+        after = after.filterNot { radio(it.id) }
+        // Back to front, so the indexes still to be read do not move.
+        for (i in player.mediaItemCount - 1 downTo player.currentMediaItemIndex + 1) {
+            val item = player.getMediaItemAt(i)
+            if (!item.isQueued() && radio(item.mediaId)) player.removeMediaItem(i)
+        }
+        ShuffleMemory.original = ShuffleMemory.original?.filterNot { radio(it.id) }
+        queueChanged = true
     }
     /** The last list a car or another media browser started, once this player has taken it over. */
     private var adoptedAutoLoad: String? = null

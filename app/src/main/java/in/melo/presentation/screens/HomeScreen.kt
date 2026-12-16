@@ -521,6 +521,17 @@ fun HomeScreen(model: MeloModel, navController: NavHostController, paddingValues
         listState.firstVisibleItemIndex == 0 && listState.firstVisibleItemScrollOffset == 0
     }
     LaunchedEffect(chipsInList) { if (atTopBeforeChipsMoved) listState.scrollToItem(0) }
+    // Home fills in a piece at a time, and a row added above the one at the top (the loading
+    // shelf, then the mood chips and Speed Dial) would push the page down by its height: the list
+    // keeps the row it showed where it was. Until the list is scrolled away from its top, it is
+    // held there, so the page opens on the chips whatever order its parts arrive in.
+    var keepHomeTop by remember { mutableStateOf(true) }
+    LaunchedEffect(listState) {
+        snapshotFlow { listState.isScrollInProgress }.collect { scrolling ->
+            keepHomeTop = !scrolling && listState.firstVisibleItemIndex == 0 && listState.firstVisibleItemScrollOffset == 0
+        }
+    }
+    if (keepHomeTop && !listState.isScrollInProgress) listState.requestScrollToItem(0)
     val selectHomeCategory: (YouTubeHomeChip) -> Unit = { chip ->
         model.selectYouTubeHomeCategory(chip)
         homeScope.launch { listState.animateScrollToItem(0) }
@@ -651,10 +662,14 @@ fun HomeScreen(model: MeloModel, navController: NavHostController, paddingValues
             else (listState.firstVisibleItemScrollOffset / foldPx).coerceIn(0f, 1f)
         }
     }
+    // The fling is made once, but where the speed dial rests changes once the mood chips load:
+    // it reads the current answer, or a Home opened before the chips came would settle the dial
+    // where the chips should be and leave them scrolled away above it.
+    val currentDialRestFor by rememberUpdatedState(dialRestFor)
     val dialFling = remember(listState, decay) {
         DialPageFling(
             listState, decay,
-            restOffsetPx = dialRestFor,
+            restOffsetPx = { key -> currentDialRestFor(key) },
             nextOffsetPx = homeFeedRestPx,
             artistPageFollows = { hasArtistPageState.value },
         )
@@ -1474,7 +1489,7 @@ private fun Modifier.pullUnderChips(by: androidx.compose.ui.unit.Dp): Modifier =
 }
 
 /** The names Home's dials are saved under for the next launch. */
-private const val SAVED_SPEED_DIAL = "speed"
+internal const val SAVED_SPEED_DIAL = "speed"
 private const val SAVED_MIXES_DIAL = "mixes"
 
 /** Which page of Home the large title names. */

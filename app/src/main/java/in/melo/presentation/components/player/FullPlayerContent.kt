@@ -306,30 +306,16 @@ fun FullPlayerContent(
     // OPTIMIZATION: Use passed provider instead of collecting flow
     val totalDurationValue = totalDurationProvider()
 
-    // Over the artwork backdrop the ink is white with a cast of the cover's hue, changing
-    // with each cover; on a plain theme it is the scheme's own.
-    val playerOnBaseColor = if (artworkGradient) rememberPlayerInk()
-        else LocalMaterialTheme.current.onPrimaryContainer
-    val playerAccentColor = LocalMaterialTheme.current.primary
-    // The top buttons wear the dock's glass and its ink.
-    val chromeDark = LocalMaterialTheme.current.surface.luminance() < 0.5f
-    val chromeContent = when {
-        // Google's buttons sit on a tonal container of the player scheme, so they take its ink.
-        `in`.melo.ui.theme.isMaterialDesign() -> LocalMaterialTheme.current.onSurface
-        artworkGradient -> playerOnBaseColor
-        else -> LocalMaterialTheme.current.onSurface
-    }
-    val playerOnAccentColor = LocalMaterialTheme.current.onPrimary
-    val transportPlayPauseColors = expressivePlayPauseButtonColors(LocalMaterialTheme.current)
-    val transportSkipColors = expressiveSkipButtonColors(LocalMaterialTheme.current)
-    val transportSkipButtonColors = TransportButtonColors(
-        container = playerAccentColor,
-        content = playerOnAccentColor
-    )
-    val progressActiveColor = playerOnBaseColor
-
-    val placeholderColor = playerOnBaseColor.copy(alpha = 0.1f)
-    val placeholderOnColor = playerOnBaseColor.copy(alpha = 0.2f)
+    val palette = playerPalette(artworkGradient)
+    val playerOnBaseColor = palette.onBase
+    val chromeDark = palette.chromeDark
+    val chromeContent = palette.chromeContent
+    val playerOnAccentColor = palette.onAccent
+    val transportPlayPauseColors = palette.playPause
+    val transportSkipButtonColors = palette.skip
+    val progressActiveColor = palette.onBase
+    val placeholderColor = palette.placeholder
+    val placeholderOnColor = palette.placeholderOn
 
     val window = `in`.melo.sharedui.adaptive.currentWindowLayout
     val isLandscape = window.isWide
@@ -766,119 +752,23 @@ fun FullPlayerContent(
                            animationSpec = tween(MeloMotion.Standard, easing = FastOutSlowInEasing)
                        )
             ) {
-                TopAppBar(
-                    modifier = Modifier.graphicsLayer {
-                        val fraction = expansionFractionProvider()
-                        // TopBar should always fade in smoothly, ignoring delayAll to avoid empty UI
-                        val startThreshold = 0f
-                        val endThreshold = 1f
-                        alpha = ((fraction - startThreshold) / (endThreshold - startThreshold)).coerceIn(0f, 1f)
+                val togetherRoom by `in`.melo.together.Together.state.collectAsStateWithLifecycle()
+                PlayerTopBar(
+                    alpha = { expansionFractionProvider().coerceIn(0f, 1f) },
+                    collapseIcon = collapseButton.first,
+                    collapseDescription = collapseButton.second,
+                    chromeDark = chromeDark,
+                    chromeContent = chromeContent,
+                    chromeVeil = chromeVeil,
+                    inTogetherRoom = togetherRoom.inRoom,
+                    onCollapse = onCollapse,
+                    onTogether = { `in`.melo.presentation.screens.TogetherUi.show() },
+                    onCast = { showOutputSheet = true },
+                    onQueue = {
+                        showSongInfoBottomSheet = true
+                        onShowQueueClicked()
                     },
-                    colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = Color.Transparent,
-                        titleContentColor = LocalMaterialTheme.current.onPrimaryContainer,
-                    ),
-                    title = {
-                        Text(
-                            modifier = Modifier.padding(start = 18.dp),
-                            text = stringResource(R.string.player_now_playing),
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            style = MaterialTheme.typography.labelLargeEmphasized,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                    },
-                    navigationIcon = {
-                        Box(
-                            modifier = Modifier
-                                // Ancho total = 14dp de padding + 42dp del botón
-                                .width(56.dp)
-                                .height(42.dp),
-                            // 2. Alinea el contenido (el botón) al final (derecha) y centrado verticalmente
-                            contentAlignment = Alignment.CenterEnd
-                        ) {
-                            // 3. Tu botón circular original, sin cambios
-                            Box(
-                                modifier = Modifier
-                                    .size(42.dp)
-                                    .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
-                                    .clickable(onClick = onCollapse),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    painter = meloPainter(collapseButton.first),
-                                    contentDescription = stringResource(collapseButton.second),
-                                    tint = chromeContent
-                                )
-                            }
-                        }
-                    },
-                    actions = {
-                        Row(
-                            modifier = Modifier
-                                .padding(end = 14.dp),
-                            horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            // Melo Together: listening in a room shows here, a tap away from the room.
-                            val togetherRoom by `in`.melo.together.Together.state.collectAsStateWithLifecycle()
-                            if (togetherRoom.inRoom) Box(
-                                modifier = Modifier
-                                    .size(height = 42.dp, width = 50.dp)
-                                    .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
-                                    .clickable { `in`.melo.presentation.screens.TogetherUi.show() },
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    painter = meloPainter(R.drawable.rounded_group_24),
-                                    contentDescription = stringResource(R.string.together_title),
-                                    tint = `in`.melo.ui.theme.meloPositiveColor
-                                )
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .size(height = 42.dp, width = 50.dp)
-                                    .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
-                                    .clickable { showOutputSheet = true },
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    painter = meloPainter(R.drawable.rounded_cast_24),
-                                    contentDescription = stringResource(R.string.player_cd_cast),
-                                    tint = chromeContent
-                                )
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .size(height = 42.dp, width = 50.dp)
-                                    .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
-                                    .clickable {
-                                        showSongInfoBottomSheet = true
-                                        onShowQueueClicked()
-                                    },
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    painter = meloPainter(R.drawable.rounded_queue_music_24),
-                                    contentDescription = stringResource(R.string.player_cd_open_queue),
-                                    tint = chromeContent
-                                )
-                            }
-                            if (appSettings.showPlayerMenuButton) Box(
-                                modifier = Modifier
-                                    .size(42.dp)
-                                    .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
-                                    .clickable { onShowSongOptions(song.copy(duration = totalDurationProvider().takeIf { it > 0 } ?: song.duration)) },
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    imageVector = MeloIcons.MoreVert,
-                                    contentDescription = stringResource(R.string.player_cd_more_options),
-                                    tint = chromeContent
-                                )
-                            }
-                        }
-                    }
+                    onMenu = if (appSettings.showPlayerMenuButton) ({ onShowSongOptions(song.copy(duration = totalDurationProvider().takeIf { it > 0 } ?: song.duration)) }) else null,
                 )
             }
         }
@@ -1302,9 +1192,11 @@ private fun PlayerDeck(
         Box(Modifier.fillMaxWidth().graphicsLayer { alpha = 1f - `in`.melo.presentation.components.QueueDeck.shown }) {
             lyricStripSection()
         }
-        androidx.compose.runtime.DisposableEffect(Unit) { onDispose { `in`.melo.presentation.components.QueueDeck.topPx = 0f } }
+        // A preview in Settings is not the player: it leaves the queue's line where the player put it.
+        val preview = LocalPlayerPreview.current
+        if (!preview) androidx.compose.runtime.DisposableEffect(Unit) { onDispose { `in`.melo.presentation.components.QueueDeck.topPx = 0f } }
         Box(
-            Modifier.fillMaxWidth().onGloballyPositioned {
+            if (preview) Modifier.fillMaxWidth() else Modifier.fillMaxWidth().onGloballyPositioned {
                 `in`.melo.presentation.components.QueueDeck.topPx = it.positionInRoot().y
             },
         ) { playerProgressSection() }
@@ -1314,6 +1206,9 @@ private fun PlayerDeck(
         }
     }
 }
+
+/** True inside the player preview in Settings, which must not touch the real player's shared state. */
+internal val LocalPlayerPreview = androidx.compose.runtime.staticCompositionLocalOf { false }
 
 /** Widest screen, as a share of its height, on which the cover can run full width. */
 private const val FULL_BLEED_MAX_ASPECT = 0.62f
@@ -1331,9 +1226,9 @@ private val FULL_BLEED_SPREAD_MAX = 48.dp
 private val FULL_BLEED_DECK_FOOT = 12.dp
 
 /** Height a tall screen hands the deck: around the transport, and under the title. */
-private data class DeckSpread(val transport: Dp = 0.dp, val title: Dp = 0.dp)
+internal data class DeckSpread(val transport: Dp = 0.dp, val title: Dp = 0.dp)
 
-private val LocalDeckSpread = compositionLocalOf { DeckSpread() }
+internal val LocalDeckSpread = compositionLocalOf { DeckSpread() }
 
 /**
  * The cover as a full-width square under the top bar, never stretched, so nothing is cut off its
@@ -1480,3 +1375,163 @@ private val BANDED_CHROME_ALLOWANCE = 120.dp
  */
 internal fun isBandedLandscape(width: Dp, height: Dp): Boolean =
     (width - 48.dp - LANDSCAPE_PANE_GAP) / 2 + LANDSCAPE_COVER_PADDING * 2 + BANDED_CHROME_ALLOWANCE <= height
+
+
+/** The player's inks and button colours, from the player scheme in [LocalMaterialTheme]. */
+internal data class PlayerPalette(
+    val onBase: Color,
+    val chromeDark: Boolean,
+    val chromeContent: Color,
+    val onAccent: Color,
+    val playPause: TransportButtonColors,
+    val skip: TransportButtonColors,
+    val placeholder: Color,
+    val placeholderOn: Color,
+)
+
+/**
+ * The player's colours. Over the artwork backdrop the ink is white with a cast of the cover's
+ * hue, changing with each cover; on a plain theme it is the scheme's own. The top buttons wear
+ * the dock's glass and its ink.
+ */
+@Composable
+internal fun playerPalette(artworkGradient: Boolean): PlayerPalette {
+    val scheme = LocalMaterialTheme.current
+    val onBase = if (artworkGradient) rememberPlayerInk() else scheme.onPrimaryContainer
+    return PlayerPalette(
+        onBase = onBase,
+        chromeDark = scheme.surface.luminance() < 0.5f,
+        chromeContent = when {
+            // Google's buttons sit on a tonal container of the player scheme, so they take its ink.
+            `in`.melo.ui.theme.isMaterialDesign() -> scheme.onSurface
+            artworkGradient -> onBase
+            else -> scheme.onSurface
+        },
+        onAccent = scheme.onPrimary,
+        playPause = expressivePlayPauseButtonColors(scheme),
+        skip = TransportButtonColors(container = scheme.primary, content = scheme.onPrimary),
+        placeholder = onBase.copy(alpha = 0.1f),
+        placeholderOn = onBase.copy(alpha = 0.2f),
+    )
+}
+
+/**
+ * The player's top bar: the collapse button, "Now playing", and the Together, cast, queue and
+ * options buttons. [onMenu] null leaves the options button out.
+ */
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+internal fun PlayerTopBar(
+    alpha: () -> Float,
+    collapseIcon: Int,
+    collapseDescription: Int,
+    chromeDark: Boolean,
+    chromeContent: Color,
+    chromeVeil: Color,
+    inTogetherRoom: Boolean,
+    onCollapse: () -> Unit,
+    onTogether: () -> Unit,
+    onCast: () -> Unit,
+    onQueue: () -> Unit,
+    onMenu: (() -> Unit)?,
+) {
+    TopAppBar(
+        modifier = Modifier.graphicsLayer { this.alpha = alpha() },
+        colors = TopAppBarDefaults.topAppBarColors(
+            containerColor = Color.Transparent,
+            titleContentColor = LocalMaterialTheme.current.onPrimaryContainer,
+        ),
+        title = {
+            Text(
+                modifier = Modifier.padding(start = 18.dp),
+                text = stringResource(R.string.player_now_playing),
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                style = MaterialTheme.typography.labelLargeEmphasized,
+                fontWeight = FontWeight.SemiBold
+            )
+        },
+        navigationIcon = {
+            // 14dp of padding before the 42dp button, the button at the end.
+            Box(
+                modifier = Modifier.width(56.dp).height(42.dp),
+                contentAlignment = Alignment.CenterEnd
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(42.dp)
+                        .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
+                        .clickable(onClick = onCollapse),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        painter = meloPainter(collapseIcon),
+                        contentDescription = stringResource(collapseDescription),
+                        tint = chromeContent
+                    )
+                }
+            }
+        },
+        actions = {
+            Row(
+                modifier = Modifier.padding(end = 14.dp),
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                // Melo Together: listening in a room shows here, a tap away from the room.
+                if (inTogetherRoom) Box(
+                    modifier = Modifier
+                        .size(height = 42.dp, width = 50.dp)
+                        .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
+                        .clickable(onClick = onTogether),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        painter = meloPainter(R.drawable.rounded_group_24),
+                        contentDescription = stringResource(R.string.together_title),
+                        tint = `in`.melo.ui.theme.meloPositiveColor
+                    )
+                }
+                Box(
+                    modifier = Modifier
+                        .size(height = 42.dp, width = 50.dp)
+                        .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
+                        .clickable(onClick = onCast),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        painter = meloPainter(R.drawable.rounded_cast_24),
+                        contentDescription = stringResource(R.string.player_cd_cast),
+                        tint = chromeContent
+                    )
+                }
+                Box(
+                    modifier = Modifier
+                        .size(height = 42.dp, width = 50.dp)
+                        .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
+                        .clickable(onClick = onQueue),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        painter = meloPainter(R.drawable.rounded_queue_music_24),
+                        contentDescription = stringResource(R.string.player_cd_open_queue),
+                        tint = chromeContent
+                    )
+                }
+                if (onMenu != null) Box(
+                    modifier = Modifier
+                        .size(42.dp)
+                        .playerDockGlass(CircleShape, chromeDark, veil = chromeVeil)
+                        .clickable(onClick = onMenu),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = MeloIcons.MoreVert,
+                        contentDescription = stringResource(R.string.player_cd_more_options),
+                        tint = chromeContent
+                    )
+                }
+            }
+        }
+    )
+}

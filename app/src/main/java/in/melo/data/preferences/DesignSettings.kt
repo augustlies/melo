@@ -68,6 +68,21 @@ object DesignSettings {
     fun shownProgressStyle(saved: String, designSystem: String): String =
         if (saved in progressStyles(designSystem)) saved else AppSettings.PROGRESS_PLAIN
 
+    /**
+     * The Theme choices offered. Neo-Brutalism keeps its own paper and accents, so Vibrant there
+     * would only be Dark under another name: it offers System, Light and Dark.
+     */
+    fun themeModes(designSystem: String): List<String> =
+        if (brutal(designSystem)) listOf(AppSettings.THEME_SYSTEM, AppSettings.THEME_LIGHT, AppSettings.THEME_DARK)
+        else listOf(AppSettings.THEME_SYSTEM, AppSettings.THEME_LIGHT, AppSettings.THEME_DARK, AppSettings.THEME_VIBRANT)
+
+    /**
+     * The Theme shown as chosen: a saved Vibrant reads as Dark under Neo-Brutalism, which is what
+     * it draws, and is kept. A value no design knows is returned as it is, so nothing is marked.
+     */
+    fun shownThemeMode(saved: String, designSystem: String): String =
+        if (saved == AppSettings.THEME_VIBRANT && saved !in themeModes(designSystem)) AppSettings.THEME_DARK else saved
+
     /** The Speed Dial tile style drawn: always plain under Material and Neo-Brutalism, whatever is saved. */
     fun drawnDialTileStyle(saved: String, designSystem: String): String =
         if (material(designSystem) || brutal(designSystem)) AppSettings.DIAL_TILE_STYLE_PLAIN else saved

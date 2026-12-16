@@ -101,12 +101,26 @@ class QuickThemesTest {
     }
 
     @Test fun neoBrutalismInDarkIsKeptToo() {
-        // Changing the light/dark setting leaves the preset (shown as Custom) but keeps the design.
+        // Changing the light/dark setting keeps the design, and the Quick theme still names it.
         val dark = QuickThemes.apply(AppSettings(), QuickTheme.NEO_BRUTALISM).copy(themeMode = AppSettings.THEME_DARK)
         val restored = AppSettings.fromJson(JSONObject(dark.toJson().toString()))
         assertEquals(AppSettings.DESIGN_BRUTAL, restored.designSystem)
         assertEquals(AppSettings.THEME_DARK, restored.themeMode)
-        assertNull(QuickThemes.matching(restored))
+        assertEquals(QuickTheme.NEO_BRUTALISM, QuickThemes.matching(restored))
+    }
+
+    @Test fun theThemeModeNeverLeavesAQuickTheme() {
+        val modes = listOf(AppSettings.THEME_SYSTEM, AppSettings.THEME_LIGHT, AppSettings.THEME_DARK, AppSettings.THEME_VIBRANT)
+        for (theme in QuickTheme.entries) {
+            for (mode in modes) {
+                assertEquals("$theme $mode", theme, QuickThemes.matching(QuickThemes.apply(AppSettings(), theme).copy(themeMode = mode)))
+            }
+        }
+    }
+
+    @Test fun themesStayDistinctWithoutTheThemeMode() {
+        val all = QuickTheme.entries.map { QuickThemes.values(it).copy(themeMode = "") }
+        assertEquals(all.size, all.toSet().size)
     }
 
     @Test fun leavingNeoBrutalismRestoresEachThemesOwnDesign() {

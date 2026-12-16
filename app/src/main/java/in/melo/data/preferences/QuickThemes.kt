@@ -10,7 +10,8 @@ package `in`.melo.data.preferences
 
 /**
  * One-tap looks: each sets the handful of appearance settings that together make a style,
- * and Settings shows which one the settings are in now (or none, once one of them is changed).
+ * and Settings shows which one the settings are in now (or none, once one of them other than
+ * the Theme is changed).
  *
  * - Melo: the app as it ships. Dark, liquid glass, the glowing progress bar.
  * - Apple: follows the phone's light or dark, glass, a plain progress line, a floating tab bar.
@@ -101,10 +102,15 @@ object QuickThemes {
         playerBackdropStyle = settings.playerBackdropStyle,
     )
 
-    /** The Quick Theme [settings] are in, or null once any of its settings has been changed. */
+    /**
+     * The Quick Theme [settings] are in, or null once any of its settings has been changed. The
+     * Theme (system, light, dark, vibrant) is left out: it is picked on top of a style, and Quick
+     * Theme is the only place that names the design, so turning Google or Neo-Brutalism dark keeps
+     * saying which one is on rather than Custom.
+     */
     fun matching(settings: AppSettings): QuickTheme? {
-        val now = current(settings)
-        return QuickTheme.entries.firstOrNull { values(it) == now }
+        val now = current(settings).copy(themeMode = "")
+        return QuickTheme.entries.firstOrNull { values(it).copy(themeMode = "") == now }
     }
 
     /** [settings] with [theme] applied; everything a Quick Theme does not hold is left as it was. */

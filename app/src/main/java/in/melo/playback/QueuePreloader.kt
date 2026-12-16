@@ -111,6 +111,9 @@ internal class QueuePreloader(
                 val items = if (current in 0 until player.mediaItemCount) {
                     preloadRange(current, player.mediaItemCount, s.preloadTracks).map { player.getMediaItemAt(it) }
                 } else emptyList()
+                // Read ahead here or by AutoMix's analysis, a coming track is listed in the cache by name.
+                val coming = items.drop(1).map(::musicOf).filterNot(Music::isLocalTrack)
+                withContext(Dispatchers.IO) { coming.forEach(index::describeIfUnnamed) }
                 fillYouTube(items.drop(1).filter { YouTubeUris.isYouTube(it.localConfiguration?.uri) }.take(MAX_YOUTUBE_AHEAD), s)
                 withContext(Dispatchers.IO) { index.flush() }
             } while (revision != observed && currentCoroutineContext().isActive)

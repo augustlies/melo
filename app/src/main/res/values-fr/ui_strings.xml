@@ -303,6 +303,7 @@
     <string name="settings_app_language_subtitle">Choisissez la langue de l’interface de Melo.</string>
     <string name="settings_app_theme_title">Thème de l\'application</string>
     <string name="settings_app_theme_subtitle">Utilisez le thème du système ou choisissez le mode clair ou sombre.</string>
+    <string name="settings_app_theme_subtitle_vibrant">Utilisez le thème du système ou choisissez le mode clair ou sombre. Vibrant colore l’app selon le morceau en cours.</string>
     <string name="settings_auto_rotate_patterns_subtitle">Changer de motif de pêle-mêle à chaque visite de l\'Accueil.</string>
     <string name="settings_auto_rotate_patterns_title">Rotation auto des motifs</string>
     <string name="settings_carousel_style_title">Style du carrousel</string>
@@ -338,6 +339,14 @@
     <string name="settings_lyrics_screen_section">Écran des paroles</string>
     <string name="settings_navigation_bar_section">Barre de navigation</string>
     <string name="settings_now_playing_section">En cours de lecture</string>
+    <string name="settings_preview_caption">Aperçu</string>
+    <string name="settings_preview_player_description">Aperçu du lecteur avec ces réglages</string>
+    <string name="settings_preview_hide">Masquer l\'aperçu</string>
+    <string name="settings_preview_show">Afficher l\'aperçu</string>
+    <string name="settings_preview_sample_title">Morceau d\'exemple</string>
+    <string name="settings_preview_sample_artist">Melo</string>
+    <string name="settings_preview_page_description">Une page Bibliothèque avec ces réglages</string>
+    <string name="settings_preview_home_description">L\'accueil avec ces réglages de Speed Dial et de barre d\'onglets</string>
     <string name="settings_player_artwork_gradient_title">Dégradé de la pochette</string>
     <string name="settings_player_artwork_gradient_subtitle">Diffuser les couleurs de la pochette derrière le lecteur</string>
     <string name="settings_player_backdrop_title">Arrière-plan du lecteur</string>
@@ -607,7 +616,7 @@
     <string name="settings_quick_theme_melo">Melo</string>
     <string name="settings_quick_theme_apple">Apple</string>
     <string name="settings_quick_theme_google">Google</string>
-    <string name="settings_quick_theme_brutalism">Néo-brutalisme</string>
+    <string name="settings_quick_theme_brutalism">Brutaliste</string>
     <string name="settings_quick_theme_custom">Personnalisé</string>
     <string name="mini_player_connecting_device">Connexion à l’appareil…</string>
     <string name="mini_player_cd_cover">Pochette de %1$s</string>

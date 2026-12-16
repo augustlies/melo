@@ -27,6 +27,8 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.ui.unit.sp
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -225,6 +227,7 @@ fun MeloSegmentedControl(
     val brutalTrack = MaterialTheme.colorScheme.surfaceContainerHighest
     val brutalThumb = `in`.melo.ui.theme.BrutalPalette.Yellow
     val labelStyle = MaterialTheme.typography.labelMedium
+    val labelFit = segmentLabelFit(labelStyle.fontSize)
     val idleColor = MaterialTheme.colorScheme.onSurfaceVariant
     val chosenColor = if (brutal) `in`.melo.ui.theme.BrutalPalette.Ink else Color.Black.copy(alpha = 0.87f)
 
@@ -378,7 +381,7 @@ fun MeloSegmentedControl(
                                 onSelect(index)
                             }
                         }
-                        .padding(vertical = 9.dp),
+                        .padding(vertical = 9.dp, horizontal = 4.dp),
                     contentAlignment = Alignment.Center,
                 ) {
                     // The label twice, one colour over the other, so its change
@@ -388,6 +391,7 @@ fun MeloSegmentedControl(
                         style = labelStyle,
                         color = idleColor,
                         maxLines = 1,
+                        autoSize = labelFit,
                         modifier = Modifier.graphicsLayer {
                             alpha = (1f - cover(index)) * (if (optionEnabled(index)) 1f else 0.38f)
                             compositingStrategy = CompositingStrategy.ModulateAlpha
@@ -400,6 +404,7 @@ fun MeloSegmentedControl(
                         // Neo-Brutalism's yellow).
                         color = chosenColor,
                         maxLines = 1,
+                        autoSize = labelFit,
                         modifier = Modifier.graphicsLayer {
                             alpha = cover(index)
                             compositingStrategy = CompositingStrategy.ModulateAlpha
@@ -544,11 +549,34 @@ private fun MaterialSegmentedControl(
                 onClick = { onSelect(index) },
                 shape = androidx.compose.material3.SegmentedButtonDefaults.itemShape(index, options.size),
                 enabled = enabled && optionEnabled(index),
-                label = { androidx.compose.material3.Text(label, maxLines = 1) },
+                // Material's own 12dp each side leaves a long label too little room among four.
+                contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp),
+                // No tick: the filled segment already marks the choice, and the tick took
+                // the label's room.
+                icon = {},
+                // With the fill the only mark of the choice, its label is as bright as the others:
+                // Material's own on-container colour read greyer, as if the choice were disabled.
+                colors = androidx.compose.material3.SegmentedButtonDefaults.colors(
+                    activeContentColor = MaterialTheme.colorScheme.onSurface,
+                ),
+                label = {
+                    androidx.compose.material3.Text(
+                        label,
+                        maxLines = 1,
+                        autoSize = segmentLabelFit(androidx.compose.material3.LocalTextStyle.current.fontSize),
+                    )
+                },
             )
         }
     }
 }
+
+/**
+ * A label shrinks to fit its segment rather than being cut off (a longer translation, or a
+ * large font setting); one that fits keeps its size.
+ */
+private fun segmentLabelFit(full: androidx.compose.ui.unit.TextUnit): TextAutoSize =
+    TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = if (full != androidx.compose.ui.unit.TextUnit.Unspecified) full else 14.sp, stepSize = 0.5.sp)
 
 /** Neo-Brutalism's thumb slide: quick and straight, eased in and out, with no overshoot. */
 private val BrutalSlideSpec = androidx.compose.animation.core.tween<Float>(
