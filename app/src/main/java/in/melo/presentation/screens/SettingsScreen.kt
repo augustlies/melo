@@ -973,6 +973,7 @@ private fun PlayerSettings(model: MeloModel, navController: NavHostController) {
                 )
             }
             SwitchSettingItem(stringResource(R.string.settings_auto_translate_lyrics_title), stringResource(R.string.settings_auto_translate_lyrics_subtitle), s.autoTranslateLyrics, { v -> update { it.copy(autoTranslateLyrics = v) } }, leadingIcon = { Icon(MeloIcons.Translate, null, tint = MaterialTheme.colorScheme.secondary) })
+            SwitchSettingItem(stringResource(R.string.settings_car_lyrics_title), stringResource(R.string.settings_car_lyrics_subtitle), s.carLyrics, { v -> update { it.copy(carLyrics = v) } }, leadingIcon = { Icon(meloPainter(R.drawable.rounded_lyrics_24), null, tint = MaterialTheme.colorScheme.secondary) })
         }
         SettingsSection(title = stringResource(R.string.settings_lyrics_sources_section)) {
             val enabled = s.lyricsProviderList()
