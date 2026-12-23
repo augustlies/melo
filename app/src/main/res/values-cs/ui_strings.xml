@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Skrýt ovládání synchronizace</string>
     <string name="lyrics_controls_keep_screen_on">Ponechat obrazovku zapnutou</string>
     <string name="lyrics_controls_section">Ovládání</string>
-    <string name="lyrics_controls_show_romanization">Zobrazovat přepis do latinky</string>
     <string name="lyrics_controls_show_translations">Zobrazovat překlady</string>
     <string name="lyrics_custom_search_field_artist">Interpret (volitelné)</string>
     <string name="lyrics_custom_search_field_title">Název skladby</string>

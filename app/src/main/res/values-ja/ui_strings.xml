@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">同期コントロールを隠す</string>
     <string name="lyrics_controls_keep_screen_on">画面を常にオンにする</string>
     <string name="lyrics_controls_section">コントロール</string>
-    <string name="lyrics_controls_show_romanization">ローマ字表記を表示</string>
     <string name="lyrics_controls_show_translations">翻訳を表示</string>
     <string name="lyrics_custom_search_field_artist">アーティスト（任意）</string>
     <string name="lyrics_custom_search_field_title">曲名</string>

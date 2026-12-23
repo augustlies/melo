@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Приховати керування синхронізацією</string>
     <string name="lyrics_controls_keep_screen_on">Не вимикати екран</string>
     <string name="lyrics_controls_section">Керування</string>
-    <string name="lyrics_controls_show_romanization">Показувати романізацію</string>
     <string name="lyrics_controls_show_translations">Показувати переклади</string>
     <string name="lyrics_custom_search_field_artist">Виконавець (необов’язково)</string>
     <string name="lyrics_custom_search_field_title">Назва пісні</string>

@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">সিঙ্ক নিয়ন্ত্রণ লুকান</string>
     <string name="lyrics_controls_keep_screen_on">স্ক্রিন চালু রাখুন</string>
     <string name="lyrics_controls_section">নিয়ন্ত্রণ</string>
-    <string name="lyrics_controls_show_romanization">রোমানাইজেশন দেখান</string>
     <string name="lyrics_controls_show_translations">অনুবাদ দেখান</string>
     <string name="lyrics_custom_search_field_artist">শিল্পী (ঐচ্ছিক)</string>
     <string name="lyrics_custom_search_field_title">গানের শিরোনাম</string>

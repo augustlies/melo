@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Ocultar controles de sincronização</string>
     <string name="lyrics_controls_keep_screen_on">Manter tela ligada</string>
     <string name="lyrics_controls_section">Controles</string>
-    <string name="lyrics_controls_show_romanization">Mostrar romanização</string>
     <string name="lyrics_controls_show_translations">Mostrar traduções</string>
     <string name="lyrics_custom_search_field_artist">Artista (opcional)</string>
     <string name="lyrics_custom_search_field_title">Título da música</string>

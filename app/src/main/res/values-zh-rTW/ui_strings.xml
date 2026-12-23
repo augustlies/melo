@@ -170,7 +170,6 @@
     <string name="lyrics_controls_hide_sync">隱藏同步控制項</string>
     <string name="lyrics_controls_keep_screen_on">保持螢幕開啟</string>
     <string name="lyrics_controls_section">控制</string>
-    <string name="lyrics_controls_show_romanization">顯示羅馬拼音</string>
     <string name="lyrics_controls_show_translations">顯示翻譯</string>
     <string name="lyrics_custom_search_field_artist">藝人（選填）</string>
     <string name="lyrics_custom_search_field_title">歌曲名稱</string>

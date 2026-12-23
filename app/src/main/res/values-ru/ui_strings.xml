@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Скрыть элементы синхронизации</string>
     <string name="lyrics_controls_keep_screen_on">Не выключать экран</string>
     <string name="lyrics_controls_section">Управление</string>
-    <string name="lyrics_controls_show_romanization">Показывать романизацию</string>
     <string name="lyrics_controls_show_translations">Показывать переводы</string>
     <string name="lyrics_custom_search_field_artist">Исполнитель (необязательно)</string>
     <string name="lyrics_custom_search_field_title">Название песни</string>

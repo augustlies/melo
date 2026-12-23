@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">싱크 제어 숨기기</string>
     <string name="lyrics_controls_keep_screen_on">화면 켜짐 유지</string>
     <string name="lyrics_controls_section">제어</string>
-    <string name="lyrics_controls_show_romanization">발음 표기 표시</string>
     <string name="lyrics_controls_show_translations">번역 표시</string>
     <string name="lyrics_custom_search_field_artist">아티스트(선택 사항)</string>
     <string name="lyrics_custom_search_field_title">곡 제목</string>

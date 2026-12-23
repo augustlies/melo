@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Synchronisatiebediening verbergen</string>
     <string name="lyrics_controls_keep_screen_on">Scherm aan houden</string>
     <string name="lyrics_controls_section">Bediening</string>
-    <string name="lyrics_controls_show_romanization">Romanisatie tonen</string>
     <string name="lyrics_controls_show_translations">Vertalingen tonen</string>
     <string name="lyrics_custom_search_field_artist">Artiest (optioneel)</string>
     <string name="lyrics_custom_search_field_title">Titel van nummer</string>

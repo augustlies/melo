@@ -174,7 +174,6 @@
     <string name="lyrics_controls_hide_sync">Ukryj synchronizację</string>
     <string name="lyrics_controls_keep_screen_on">Ekran zawsze włączony</string>
     <string name="lyrics_controls_section">Sterowanie</string>
-    <string name="lyrics_controls_show_romanization">Pokazuj transkrypcję</string>
     <string name="lyrics_controls_show_translations">Pokazuj tłumaczenia</string>
     <string name="lyrics_custom_search_field_artist">Wykonawca (opcjonalnie)</string>
     <string name="lyrics_custom_search_field_title">Tytuł utworu</string>
